@@ -3,26 +3,56 @@
     "eyebrow": "PRIVACY",
     "title": "Your information, in plain terms.",
     "sections": [
-      { "heading": "What I keep", "body": "Only what you send me: your name and message if you write to me or book a call. I use it only to reply to you." },
-      { "heading": "What I don’t keep", "body": "Your check-in answers aren’t saved or sent anywhere. They stay in your browser and disappear when you close the page. The site has no accounts and no ads." },
-      { "heading": "I don’t sell your data", "body": "I never sell, rent, or share your information with anyone for advertising." },
-      { "heading": "Other websites", "body": "Some links go to other sites, like the booking page or medical sources. Each one has its own privacy policy." },
-      { "heading": "Deleting your data", "body": "If you want your information deleted, email me and I’ll take care of it." }
+      {
+        "heading": "What I keep",
+        "body": "Only what you send me: your name and message if you write to me or book a call. I use it only to reply to you."
+      },
+      {
+        "heading": "What I don’t keep",
+        "body": "Your check-in answers aren’t saved or sent anywhere. They stay in your browser and disappear when you close the page. The site has no accounts and no ads."
+      },
+      {
+        "heading": "I don’t sell your data",
+        "body": "I never sell, rent, or share your information with anyone for advertising."
+      },
+      {
+        "heading": "Other websites",
+        "body": "Some links go to other sites, like the booking page or medical sources. Each one has its own privacy policy."
+      },
+      {
+        "heading": "Deleting your data",
+        "body": "If you want your information deleted, email me and I’ll take care of it."
+      }
     ],
-    "contactLabel": "Questions: ",
+    "contactLabel": "Questions:",
     "updated": "Updated October 2026"
   },
   "es": {
     "eyebrow": "PRIVACIDAD",
     "title": "Tu información, en pocas palabras.",
     "sections": [
-      { "heading": "Lo que guardo", "body": "Solo lo que tú me mandas: tu nombre y mensaje si me escribes o haces una cita. Lo uso únicamente para contestarte." },
-      { "heading": "Lo que no guardo", "body": "Tus respuestas del cuestionario no se guardan ni se envían a ningún lado. Se quedan en tu navegador y desaparecen cuando cierras la página. El sitio no tiene cuentas ni publicidad." },
-      { "heading": "No vendo tus datos", "body": "Nunca vendo, rento ni comparto tu información con nadie para fines de publicidad." },
-      { "heading": "Sitios externos", "body": "Algunos enlaces llevan a otros sitios, como la página de citas o fuentes médicas. Cada uno tiene su propia política de privacidad." },
-      { "heading": "Borrar tus datos", "body": "Si quieres que borre tu información, escríbeme y lo hago." }
+      {
+        "heading": "Lo que guardo",
+        "body": "Solo lo que tú me mandas: tu nombre y mensaje si me escribes o haces una cita. Lo uso únicamente para contestarte."
+      },
+      {
+        "heading": "Lo que no guardo",
+        "body": "Tus respuestas del cuestionario no se guardan ni se envían a ningún lado. Se quedan en tu navegador y desaparecen cuando cierras la página. El sitio no tiene cuentas ni publicidad."
+      },
+      {
+        "heading": "No vendo tus datos",
+        "body": "Nunca vendo, rento ni comparto tu información con nadie para fines de publicidad."
+      },
+      {
+        "heading": "Sitios externos",
+        "body": "Algunos enlaces llevan a otros sitios, como la página de citas o fuentes médicas. Cada uno tiene su propia política de privacidad."
+      },
+      {
+        "heading": "Borrar tus datos",
+        "body": "Si quieres que borre tu información, escríbeme y lo hago."
+      }
     ],
-    "contactLabel": "Dudas: ",
+    "contactLabel": "Dudas:",
     "updated": "Actualizado en octubre de 2026"
   }
 }

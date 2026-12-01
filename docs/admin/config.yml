@@ -75,13 +75,14 @@
                     }
                   ],
                   "hint": "Drag to reorder. Each section is a heading with a short paragraph.",
-                  "summary": "{{fields.heading}}"
+                  "summary": "{{fields.heading}}",
+                  "label_singular": "section"
                 },
                 {
                   "name": "contactLabel",
                   "label": "Words before the email address",
                   "widget": "string",
-                  "hint": "For example \"Questions: \". The email itself is set in Settings → Contact & booking."
+                  "hint": "For example \"Questions:\". The email itself is set in Settings → Contact & booking."
                 },
                 {
                   "name": "updated",
@@ -128,13 +129,14 @@
                     }
                   ],
                   "hint": "Drag to reorder. Each section is a heading with a short paragraph.",
-                  "summary": "{{fields.heading}}"
+                  "summary": "{{fields.heading}}",
+                  "label_singular": "section"
                 },
                 {
                   "name": "contactLabel",
                   "label": "Words before the email address",
                   "widget": "string",
-                  "hint": "For example \"Questions: \". The email itself is set in Settings → Contact & booking."
+                  "hint": "For example \"Questions:\". The email itself is set in Settings → Contact & booking."
                 },
                 {
                   "name": "updated",

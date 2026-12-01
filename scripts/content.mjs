@@ -46,7 +46,19 @@ async function readDir(dir) {
 }
 
 export async function loadContent() {
-  return readDir(CONTENT_DIR);
+  const c = await readDir(CONTENT_DIR);
+  checkEdges(c, 'content');
+  return c;
+}
+
+// The dashboard trims spaces at the start and end of every text field when it
+// saves, so content must never depend on them: put spacing in the code instead.
+function checkEdges(v, path) {
+  if (typeof v === 'string') {
+    if (v !== v.trim()) throw new Error(`${path} starts or ends with spaces (${JSON.stringify(v)}). The dashboard would strip them on the next save: trim it and add the spacing in code.`);
+  } else if (v && typeof v === 'object') {
+    for (const k of Object.keys(v)) checkEdges(v[k], path + (Array.isArray(v) ? `[${k}]` : '.' + k));
+  }
 }
 
 // JS that defines window.ELLA_CONTENT. `</` is escaped so it is safe inside <script>.

@@ -9,8 +9,8 @@ export default {
       list('sections', 'Sections', [
         text('heading', 'Heading'),
         longText('body', 'Text', RICH_HINT),
-      ], 'Drag to reorder. Each section is a heading with a short paragraph.', { summary: '{{fields.heading}}' }),
-      text('contactLabel', 'Words before the email address', 'For example "Questions: ". The email itself is set in Settings → Contact & booking.'),
+      ], 'Drag to reorder. Each section is a heading with a short paragraph.', { summary: '{{fields.heading}}', label_singular: 'section' }),
+      text('contactLabel', 'Words before the email address', 'For example "Questions:". The email itself is set in Settings → Contact & booking.'),
       text('updated', 'Last updated note', 'For example "Updated October 2026". Leave empty to hide it.', { required: false }),
     ]), { description: 'The privacy note linked from the footer.' }),
   ],

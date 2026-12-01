@@ -23,7 +23,7 @@ export function Privacy({ lang, setRoute }) {
               ))}
             </div>
             <p className="ella-privacy-contact">
-              {c.contactLabel}
+              {c.contactLabel + ' '}
               <a href={'mailto:' + email}>{email}</a>
             </p>
             {c.updated ? <p className="ella-privacy-updated">{c.updated}</p> : null}
