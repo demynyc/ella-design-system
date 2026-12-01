@@ -1,0 +1,645 @@
+{
+  "en": {
+    "progress": "Question {n} of {total}",
+    "back": "Back",
+    "next": "Next",
+    "finish": "See what to read next",
+    "resultsEyebrow": "YOUR RESULTS",
+    "resultsTitle": "Here's where to start.",
+    "introDismissed": "Being brushed off by a doctor happens a lot, and it's not your fault. Start with these so your next appointment goes better.",
+    "introHardToIgnore": "That sounds like a lot to deal with. These are good places to start.",
+    "introNoSymptoms": "You didn't pick any symptoms, so this is a good time to learn what's coming. Start here.",
+    "introDefault": "Based on your answers, start here. This isn't a diagnosis, just a next step.",
+    "symptomCountOne": "{n} symptom",
+    "symptomCountMany": "{n} symptoms",
+    "safetyNote": "One important note: any bleeding after menopause is worth a call to your doctor, even though it is usually nothing serious. It is worth getting checked.",
+    "retake": "Retake the check-in",
+    "browseAll": "Browse all articles",
+    "disclaimer": "This is general information, not medical advice or a diagnosis. For your specific situation, talk with your own doctor."
+  },
+  "es": {
+    "progress": "Pregunta {n} de {total}",
+    "back": "Atrás",
+    "next": "Siguiente",
+    "finish": "Ver qué leer",
+    "resultsEyebrow": "GRACIAS POR CONTARME",
+    "resultsTitle": "Por aquí puedes empezar.",
+    "introDismissed": "Que no te hagan caso pasa más de lo que debería, y no es tu culpa. Empecemos con herramientas para que la próxima cita sea diferente.",
+    "introHardToIgnore": "Suena a que estás cargando con mucho. Estas lecturas te pueden ayudar a sentir que tienes más control.",
+    "introNoSymptoms": "No marcaste síntomas, y es buen momento para informarte antes de que las cosas cambien. Por aquí puedes empezar.",
+    "introDefault": "Según lo que me contaste, por aquí puedes empezar. No es un diagnóstico, solo un siguiente paso.",
+    "symptomCountOne": "{n} síntoma",
+    "symptomCountMany": "{n} síntomas",
+    "safetyNote": "Algo importante: cualquier sangrado después de la menopausia es motivo para llamar a tu médico, aunque casi siempre no sea nada grave.",
+    "retake": "Volver a hacer el cuestionario",
+    "browseAll": "Ver todos los artículos",
+    "disclaimer": "Esto es información general, no consejo médico ni un diagnóstico. Para tu caso, habla con tu médico."
+  },
+  "questions": {
+    "stage": {
+      "en": {
+        "text": "Where are you in your journey?",
+        "help": "No need to be certain. Pick whatever feels closest."
+      },
+      "es": {
+        "text": "¿En qué etapa estás?",
+        "help": "No tienes que estar segura. Elige lo que más se parezca."
+      },
+      "options": [
+        {
+          "key": "regular",
+          "card": "foundations",
+          "en": {
+            "label": "My periods are still regular",
+            "recap": "Regular periods"
+          },
+          "es": {
+            "label": "Mi regla sigue siendo regular",
+            "recap": "Regla regular"
+          }
+        },
+        {
+          "key": "changing",
+          "card": "foundations",
+          "en": {
+            "label": "My periods are changing or irregular",
+            "recap": "Periods changing"
+          },
+          "es": {
+            "label": "Mi regla está cambiando o es irregular",
+            "recap": "Regla cambiando"
+          }
+        },
+        {
+          "key": "post",
+          "card": "postLife",
+          "en": {
+            "label": "It's been 12+ months since my last period",
+            "recap": "Postmenopause"
+          },
+          "es": {
+            "label": "Llevo 12 meses o más sin regla",
+            "recap": "Posmenopausia"
+          }
+        },
+        {
+          "key": "surgical",
+          "card": "postLife",
+          "en": {
+            "label": "I've had surgical or medical menopause",
+            "recap": "Medical menopause"
+          },
+          "es": {
+            "label": "Tuve menopausia por cirugía o tratamiento",
+            "recap": "Menopausia por tratamiento"
+          }
+        },
+        {
+          "key": "unsure",
+          "card": "foundations",
+          "en": {
+            "label": "I'm not sure where I am",
+            "recap": "Stage to be determined"
+          },
+          "es": {
+            "label": "No sé en qué etapa estoy",
+            "recap": "Etapa sin definir"
+          }
+        }
+      ]
+    },
+    "symptoms": {
+      "en": {
+        "text": "Which of these have you noticed lately?",
+        "help": "Choose all that apply. It is okay to leave it blank."
+      },
+      "es": {
+        "text": "¿Cuáles de estos has notado últimamente?",
+        "help": "Marca todas las que apliquen. También puedes dejarlo en blanco."
+      },
+      "options": [
+        {
+          "key": "hot",
+          "card": "hot",
+          "exclusive": false,
+          "en": {
+            "label": "Hot flashes or night sweats"
+          },
+          "es": {
+            "label": "Bochornos o sudores nocturnos"
+          }
+        },
+        {
+          "key": "sleep",
+          "card": "sleep",
+          "exclusive": false,
+          "en": {
+            "label": "Sleep changes or insomnia"
+          },
+          "es": {
+            "label": "Duermes mal o tienes insomnio"
+          }
+        },
+        {
+          "key": "mood",
+          "card": "mood",
+          "exclusive": false,
+          "en": {
+            "label": "Mood shifts, anxiety, or low mood"
+          },
+          "es": {
+            "label": "Cambios de humor, ansiedad o tristeza"
+          }
+        },
+        {
+          "key": "fog",
+          "card": "fog",
+          "exclusive": false,
+          "en": {
+            "label": "Brain fog or memory lapses"
+          },
+          "es": {
+            "label": "Mente nublada u olvidos"
+          }
+        },
+        {
+          "key": "periods",
+          "card": "periods",
+          "exclusive": false,
+          "en": {
+            "label": "Irregular or heavy periods"
+          },
+          "es": {
+            "label": "Reglas irregulares o muy abundantes"
+          }
+        },
+        {
+          "key": "intimacy",
+          "card": "intimacy",
+          "exclusive": false,
+          "en": {
+            "label": "Vaginal dryness or changes in libido"
+          },
+          "es": {
+            "label": "Resequedad vaginal o cambios en el deseo sexual"
+          }
+        },
+        {
+          "key": "body",
+          "card": "body",
+          "exclusive": false,
+          "en": {
+            "label": "Joint aches or weight changes"
+          },
+          "es": {
+            "label": "Dolor en las articulaciones o cambios de peso"
+          }
+        },
+        {
+          "key": "none",
+          "card": "",
+          "exclusive": true,
+          "en": {
+            "label": "None of these right now"
+          },
+          "es": {
+            "label": "Ninguno por ahora"
+          }
+        }
+      ]
+    },
+    "impact": {
+      "en": {
+        "text": "How much is this affecting your daily life?",
+        "help": ""
+      },
+      "es": {
+        "text": "¿Qué tanto te está afectando en tu día a día?",
+        "help": ""
+      },
+      "options": [
+        {
+          "key": "curious",
+          "en": {
+            "label": "Barely, I'm mostly curious",
+            "recap": "Curious"
+          },
+          "es": {
+            "label": "Apenas, tengo curiosidad",
+            "recap": "Por curiosidad"
+          }
+        },
+        {
+          "key": "some",
+          "en": {
+            "label": "Some days are harder than others",
+            "recap": "Some hard days"
+          },
+          "es": {
+            "label": "Hay días más difíciles",
+            "recap": "Algunos días difíciles"
+          }
+        },
+        {
+          "key": "lot",
+          "en": {
+            "label": "A lot, it's hard to ignore",
+            "recap": "Hard to ignore"
+          },
+          "es": {
+            "label": "Mucho, ya no lo puedo ignorar",
+            "recap": "Ya no lo puedo ignorar"
+          }
+        },
+        {
+          "key": "unsure",
+          "en": {
+            "label": "I'm honestly not sure",
+            "recap": "Not sure yet"
+          },
+          "es": {
+            "label": "Honestamente, no estoy segura",
+            "recap": "No estoy segura"
+          }
+        }
+      ]
+    },
+    "goals": {
+      "en": {
+        "text": "What would feel most helpful right now?",
+        "help": "Choose all that apply."
+      },
+      "es": {
+        "text": "¿Qué te ayudaría más ahora?",
+        "help": "Marca todas las que apliquen."
+      },
+      "options": [
+        {
+          "key": "understand",
+          "card": "foundations",
+          "en": {
+            "label": "Understanding what's happening to my body"
+          },
+          "es": {
+            "label": "Entender qué le está pasando a mi cuerpo"
+          }
+        },
+        {
+          "key": "nutrition",
+          "card": "nutrition",
+          "en": {
+            "label": "Nutrition and exercise that fit this stage"
+          },
+          "es": {
+            "label": "Alimentación y ejercicio para esta etapa"
+          }
+        },
+        {
+          "key": "supplements",
+          "card": "supplements",
+          "en": {
+            "label": "Knowing which supplements are worth it"
+          },
+          "es": {
+            "label": "Saber qué suplementos sí valen la pena"
+          }
+        },
+        {
+          "key": "hormones",
+          "card": "hormones",
+          "en": {
+            "label": "Learning about hormone therapy options"
+          },
+          "es": {
+            "label": "Conocer las opciones de terapia hormonal"
+          }
+        },
+        {
+          "key": "doctor",
+          "card": "doctor",
+          "en": {
+            "label": "Knowing what to ask my doctor"
+          },
+          "es": {
+            "label": "Saber qué preguntarle a mi médico"
+          }
+        },
+        {
+          "key": "support",
+          "card": "support",
+          "en": {
+            "label": "Feeling less alone in it"
+          },
+          "es": {
+            "label": "Sentirme menos sola"
+          }
+        }
+      ]
+    },
+    "care": {
+      "en": {
+        "text": "Have you talked to a doctor about this?",
+        "help": ""
+      },
+      "es": {
+        "text": "¿Ya hablaste de esto con un médico?",
+        "help": ""
+      },
+      "options": [
+        {
+          "key": "helpful",
+          "en": {
+            "label": "Yes, and it was helpful"
+          },
+          "es": {
+            "label": "Sí, y me ayudó"
+          }
+        },
+        {
+          "key": "dismissed",
+          "en": {
+            "label": "Yes, but I felt dismissed"
+          },
+          "es": {
+            "label": "Sí, pero no me hizo caso"
+          }
+        },
+        {
+          "key": "notyet",
+          "en": {
+            "label": "Not yet"
+          },
+          "es": {
+            "label": "Todavía no"
+          }
+        },
+        {
+          "key": "how",
+          "en": {
+            "label": "No, I'm not sure how to bring it up"
+          },
+          "es": {
+            "label": "No, no sé cómo sacar el tema"
+          }
+        }
+      ]
+    }
+  },
+  "cards": [
+    {
+      "key": "foundations",
+      "link": "article",
+      "article": "menopause-vs-perimenopause",
+      "icon": "sparkle",
+      "tone": "plum",
+      "en": {
+        "title": "Start here: menopause vs. perimenopause",
+        "desc": "The difference, and why it changes what you do. 4 minutes.",
+        "cta": "Read"
+      },
+      "es": {
+        "title": "Para empezar: menopausia y perimenopausia",
+        "desc": "La diferencia, y por qué importa. 4 minutos.",
+        "cta": "Leer"
+      }
+    },
+    {
+      "key": "postLife",
+      "link": "article",
+      "article": "heart-health-menopause",
+      "icon": "heart",
+      "tone": "rose",
+      "en": {
+        "title": "Heart health after menopause",
+        "desc": "The most important long-term change, and what to do.",
+        "cta": "Read"
+      },
+      "es": {
+        "title": "Salud del corazón después de la menopausia",
+        "desc": "El cambio más importante a largo plazo, y qué hacer.",
+        "cta": "Leer"
+      }
+    },
+    {
+      "key": "hot",
+      "link": "article",
+      "article": "hrt-and-alternatives",
+      "icon": "heart",
+      "tone": "rose",
+      "en": {
+        "title": "Hot flashes: HRT and natural alternatives",
+        "desc": "Your options, explained.",
+        "cta": "Read"
+      },
+      "es": {
+        "title": "Bochornos: terapia hormonal y alternativas naturales",
+        "desc": "Las opciones que sí tienes, explicadas.",
+        "cta": "Leer"
+      }
+    },
+    {
+      "key": "sleep",
+      "link": "supplements",
+      "article": "",
+      "icon": "moon",
+      "tone": "plum",
+      "en": {
+        "title": "Sleep: magnesium and other support",
+        "desc": "What I researched, and the form to look for.",
+        "cta": "See supplements"
+      },
+      "es": {
+        "title": "Sueño: el magnesio y otras ayudas",
+        "desc": "Lo que investigué, y qué buscar en la etiqueta.",
+        "cta": "Ver suplementos"
+      }
+    },
+    {
+      "key": "mood",
+      "link": "article",
+      "article": "estrogen-explained",
+      "icon": "brain",
+      "tone": "plum",
+      "en": {
+        "title": "Mood and estrogen: the connection",
+        "desc": "It's not just stress. What estrogen does across the whole body.",
+        "cta": "Read"
+      },
+      "es": {
+        "title": "El estado de ánimo y el estrógeno",
+        "desc": "No es solo estrés. Todo lo que hace el estrógeno en el cuerpo.",
+        "cta": "Leer"
+      }
+    },
+    {
+      "key": "fog",
+      "link": "article",
+      "article": "inflammation",
+      "icon": "brain",
+      "tone": "plum",
+      "en": {
+        "title": "Brain fog and inflammation",
+        "desc": "The mechanism behind almost every symptom.",
+        "cta": "Read"
+      },
+      "es": {
+        "title": "Mente nublada e inflamación",
+        "desc": "Lo que está detrás de casi todos los síntomas.",
+        "cta": "Leer"
+      }
+    },
+    {
+      "key": "periods",
+      "link": "resources",
+      "article": "",
+      "icon": "download",
+      "tone": "rose",
+      "en": {
+        "title": "When to talk to your OB-GYN",
+        "desc": "Trusted sources to prepare for your visit.",
+        "cta": "See resources"
+      },
+      "es": {
+        "title": "Cuándo hablar con tu ginecólogo",
+        "desc": "Fuentes confiables para preparar tu cita.",
+        "cta": "Ver recursos"
+      }
+    },
+    {
+      "key": "intimacy",
+      "link": "article",
+      "article": "hrt-and-alternatives",
+      "icon": "heart",
+      "tone": "rose",
+      "en": {
+        "title": "Intimacy & dryness: your options",
+        "desc": "Including why vaginal estrogen is different.",
+        "cta": "Read"
+      },
+      "es": {
+        "title": "Intimidad y resequedad: tus opciones",
+        "desc": "Incluye por qué el estrógeno vaginal es diferente.",
+        "cta": "Leer"
+      }
+    },
+    {
+      "key": "body",
+      "link": "article",
+      "article": "bones-and-estrogen",
+      "icon": "dumbbell",
+      "tone": "sage",
+      "en": {
+        "title": "Bones, muscle & strength",
+        "desc": "Why the body shifts, and the two things that reliably help.",
+        "cta": "Read"
+      },
+      "es": {
+        "title": "Huesos, músculo y fuerza",
+        "desc": "Por qué cambia el cuerpo y las dos cosas que sí funcionan.",
+        "cta": "Leer"
+      }
+    },
+    {
+      "key": "nutrition",
+      "link": "nutrition",
+      "article": "",
+      "icon": "leaf",
+      "tone": "sage",
+      "en": {
+        "title": "Eating for hormonal change",
+        "desc": "Simple swaps that matter more at this stage.",
+        "cta": "Explore"
+      },
+      "es": {
+        "title": "Qué comer en esta etapa",
+        "desc": "Cambios sencillos que importan más ahora.",
+        "cta": "Explorar"
+      }
+    },
+    {
+      "key": "supplements",
+      "link": "supplements",
+      "article": "",
+      "icon": "droplet",
+      "tone": "rose",
+      "en": {
+        "title": "The supplements worth knowing",
+        "desc": "Which ones are worth taking, and the evidence behind them.",
+        "cta": "See the list"
+      },
+      "es": {
+        "title": "Los suplementos que vale la pena conocer",
+        "desc": "Cuáles sí vale la pena tomar, y qué dice la evidencia.",
+        "cta": "Ver suplementos"
+      }
+    },
+    {
+      "key": "hormones",
+      "link": "article",
+      "article": "hrt-and-alternatives",
+      "icon": "heart",
+      "tone": "rose",
+      "en": {
+        "title": "Hormone therapy, in plain language",
+        "desc": "Your options, explained.",
+        "cta": "Explore options"
+      },
+      "es": {
+        "title": "Terapia hormonal, en lenguaje claro",
+        "desc": "Las opciones, explicadas con claridad.",
+        "cta": "Explorar opciones"
+      }
+    },
+    {
+      "key": "doctor",
+      "link": "resources",
+      "article": "",
+      "icon": "download",
+      "tone": "rose",
+      "en": {
+        "title": "Resources for your next appointment",
+        "desc": "Trusted links so you walk in prepared.",
+        "cta": "See resources"
+      },
+      "es": {
+        "title": "Recursos para tu próxima cita",
+        "desc": "Enlaces confiables para que llegues preparada.",
+        "cta": "Ver recursos"
+      }
+    },
+    {
+      "key": "specialist",
+      "link": "resources",
+      "article": "",
+      "icon": "arrow",
+      "tone": "plum",
+      "en": {
+        "title": "How to find a menopause specialist",
+        "desc": "What to look for when your doctor isn't listening.",
+        "cta": "Learn how"
+      },
+      "es": {
+        "title": "Cómo encontrar un especialista en menopausia",
+        "desc": "Qué buscar cuando sientes que no te escuchan.",
+        "cta": "Aprender"
+      }
+    },
+    {
+      "key": "support",
+      "link": "symptoms",
+      "article": "",
+      "icon": "users",
+      "tone": "sage",
+      "en": {
+        "title": "You're not alone in this",
+        "desc": "What you’re feeling is common. See what helps.",
+        "cta": "See symptoms"
+      },
+      "es": {
+        "title": "No estás sola en esto",
+        "desc": "Lo que sientes es común. Mira qué ayuda.",
+        "cta": "Ver síntomas"
+      }
+    }
+  ]
+}
