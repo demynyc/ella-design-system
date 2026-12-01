@@ -10,9 +10,21 @@
         "note": "The basics, from sources you can cite in an appointment.",
         "tone": "rose",
         "links": [
-          { "label": "The Menopause Society", "desc": "The leading clinical authority on menopause", "href": "https://www.menopause.org/" },
-          { "label": "Office on Women’s Health", "desc": "U.S. government guidance, clear and jargon-free", "href": "https://www.womenshealth.gov/menopause" },
-          { "label": "ACOG", "desc": "American College of Obstetricians and Gynecologists", "href": "https://www.acog.org/womens-health" }
+          {
+            "label": "The Menopause Society",
+            "desc": "The leading clinical authority on menopause",
+            "href": "https://www.menopause.org/"
+          },
+          {
+            "label": "Office on Women’s Health",
+            "desc": "U.S. government guidance, clear and jargon-free",
+            "href": "https://www.womenshealth.gov/menopause"
+          },
+          {
+            "label": "ACOG",
+            "desc": "American College of Obstetricians and Gynecologists",
+            "href": "https://www.acog.org/womens-health"
+          }
         ]
       },
       {
@@ -20,9 +32,21 @@
         "note": "Evidence-based fact sheets, not marketing.",
         "tone": "sage",
         "links": [
-          { "label": "NIH: Dietary Supplements", "desc": "Calcium, vitamin D, K2, omega-3, magnesium", "href": "https://ods.od.nih.gov/factsheets/list-all/" },
-          { "label": "Bone Health & Osteoporosis Foundation", "desc": "Bone density, fracture prevention", "href": "https://www.bonehealthandosteoporosis.org/" },
-          { "label": "NIH: Calcium", "desc": "How much you need and where to get it", "href": "https://ods.od.nih.gov/factsheets/Calcium-Consumer/" }
+          {
+            "label": "NIH: Dietary Supplements",
+            "desc": "Calcium, vitamin D, K2, omega-3, magnesium",
+            "href": "https://ods.od.nih.gov/factsheets/list-all/"
+          },
+          {
+            "label": "Bone Health & Osteoporosis Foundation",
+            "desc": "Bone density, fracture prevention",
+            "href": "https://www.bonehealthandosteoporosis.org/"
+          },
+          {
+            "label": "NIH: Calcium",
+            "desc": "How much you need and where to get it",
+            "href": "https://ods.od.nih.gov/factsheets/Calcium-Consumer/"
+          }
         ]
       },
       {
@@ -30,9 +54,21 @@
         "note": "The 150 minutes a week, explained.",
         "tone": "rose",
         "links": [
-          { "label": "American Heart Association", "desc": "Cardiovascular risk through menopause", "href": "https://www.goredforwomen.org/en/know-your-risk/menopause/menopause-and-cardiovascular-risk" },
-          { "label": "U.S. Physical Activity Guidelines", "desc": "Where the official exercise recommendation comes from", "href": "https://health.gov/our-work/nutrition-physical-activity/physical-activity-guidelines" },
-          { "label": "Heart-healthy eating", "desc": "The best-supported dietary pattern", "href": "https://www.nhlbi.nih.gov/education/dash-eating-plan" }
+          {
+            "label": "American Heart Association",
+            "desc": "Cardiovascular risk through menopause",
+            "href": "https://www.goredforwomen.org/en/know-your-risk/menopause/menopause-and-cardiovascular-risk"
+          },
+          {
+            "label": "U.S. Physical Activity Guidelines",
+            "desc": "Where the official exercise recommendation comes from",
+            "href": "https://health.gov/our-work/nutrition-physical-activity/physical-activity-guidelines"
+          },
+          {
+            "label": "Heart-healthy eating",
+            "desc": "The best-supported dietary pattern",
+            "href": "https://www.nhlbi.nih.gov/education/dash-eating-plan"
+          }
         ]
       },
       {
@@ -40,9 +76,21 @@
         "note": "Trusted sources for the most important conversation.",
         "tone": "plum",
         "links": [
-          { "label": "The Menopause Society: HRT", "desc": "Official position on hormone therapy", "href": "https://www.menopause.org/for-women" },
-          { "label": "NIA: Hormone therapy", "desc": "National Institute on Aging", "href": "https://www.nia.nih.gov/health/menopause" },
-          { "label": "Find a certified practitioner", "desc": "Directory of menopause-certified providers", "href": "https://www.menopause.org/for-women/find-a-menopause-practitioner" }
+          {
+            "label": "The Menopause Society: HRT",
+            "desc": "Official position on hormone therapy",
+            "href": "https://www.menopause.org/for-women"
+          },
+          {
+            "label": "NIA: Hormone therapy",
+            "desc": "National Institute on Aging",
+            "href": "https://www.nia.nih.gov/health/menopause"
+          },
+          {
+            "label": "Find a certified practitioner",
+            "desc": "Directory of menopause-certified providers",
+            "href": "https://www.menopause.org/for-women/find-a-menopause-practitioner"
+          }
         ]
       },
       {
@@ -50,9 +98,21 @@
         "note": "Trusted resources in Spanish, the reason Ella exists.",
         "tone": "sage",
         "links": [
-          { "label": "MedlinePlus en español", "desc": "U.S. National Library of Medicine", "href": "https://medlineplus.gov/spanish/menopause.html" },
-          { "label": "Salud de la mujer", "desc": "Spanish-language womenshealth.gov", "href": "https://espanol.womenshealth.gov/menopause" },
-          { "label": "CDC en español", "desc": "Preventive health and screenings", "href": "https://www.cdc.gov/spanish/" }
+          {
+            "label": "MedlinePlus en español",
+            "desc": "U.S. National Library of Medicine",
+            "href": "https://medlineplus.gov/spanish/menopause.html"
+          },
+          {
+            "label": "Salud de la mujer",
+            "desc": "Spanish-language womenshealth.gov",
+            "href": "https://espanol.womenshealth.gov/menopause"
+          },
+          {
+            "label": "CDC en español",
+            "desc": "Preventive health and screenings",
+            "href": "https://www.cdc.gov/spanish/"
+          }
         ]
       },
       {
@@ -60,9 +120,21 @@
         "note": "If this stage feels heavier than hard, please reach out.",
         "tone": "plum",
         "links": [
-          { "label": "988 Suicide & Crisis Lifeline", "desc": "Available 24/7, Spanish available", "href": "https://988lifeline.org/" },
-          { "label": "NIMH", "desc": "National Institute of Mental Health", "href": "https://www.nimh.nih.gov/health/topics/women-and-mental-health" },
-          { "label": "Find a therapist", "desc": "Directory filterable by language and insurance", "href": "https://www.psychologytoday.com/us/therapists" }
+          {
+            "label": "988 Suicide & Crisis Lifeline",
+            "desc": "Available 24/7, Spanish available",
+            "href": "https://988lifeline.org/"
+          },
+          {
+            "label": "NIMH",
+            "desc": "National Institute of Mental Health",
+            "href": "https://www.nimh.nih.gov/health/topics/women-and-mental-health"
+          },
+          {
+            "label": "Find a therapist",
+            "desc": "Directory filterable by language and insurance",
+            "href": "https://www.psychologytoday.com/us/therapists"
+          }
         ]
       }
     ],
@@ -80,9 +152,21 @@
         "note": "Lo básico, de fuentes que puedes mencionar en tu cita.",
         "tone": "rose",
         "links": [
-          { "label": "The Menopause Society", "desc": "La principal autoridad médica en menopausia", "href": "https://www.menopause.org/" },
-          { "label": "Oficina para la Salud de la Mujer", "desc": "Guía del gobierno de EE. UU., clara y fácil de entender", "href": "https://www.womenshealth.gov/menopause" },
-          { "label": "ACOG", "desc": "Colegio Estadounidense de Obstetras y Ginecólogos", "href": "https://www.acog.org/womens-health" }
+          {
+            "label": "The Menopause Society",
+            "desc": "La principal autoridad médica en menopausia",
+            "href": "https://www.menopause.org/"
+          },
+          {
+            "label": "Oficina para la Salud de la Mujer",
+            "desc": "Guía del gobierno de EE. UU., clara y fácil de entender",
+            "href": "https://www.womenshealth.gov/menopause"
+          },
+          {
+            "label": "ACOG",
+            "desc": "Colegio Estadounidense de Obstetras y Ginecólogos",
+            "href": "https://www.acog.org/womens-health"
+          }
         ]
       },
       {
@@ -90,9 +174,21 @@
         "note": "Hojas informativas basadas en evidencia, no publicidad.",
         "tone": "sage",
         "links": [
-          { "label": "NIH: suplementos alimenticios", "desc": "Calcio, vitamina D, K2, omega-3, magnesio", "href": "https://ods.od.nih.gov/factsheets/list-all/" },
-          { "label": "Bone Health & Osteoporosis Foundation", "desc": "Densidad de los huesos y cómo prevenir fracturas", "href": "https://www.bonehealthandosteoporosis.org/" },
-          { "label": "NIH: Calcio", "desc": "Cuánto necesitas y dónde encontrarlo", "href": "https://ods.od.nih.gov/factsheets/Calcium-Consumer/" }
+          {
+            "label": "NIH: suplementos alimenticios",
+            "desc": "Calcio, vitamina D, K2, omega-3, magnesio",
+            "href": "https://ods.od.nih.gov/factsheets/list-all/"
+          },
+          {
+            "label": "Bone Health & Osteoporosis Foundation",
+            "desc": "Densidad de los huesos y cómo prevenir fracturas",
+            "href": "https://www.bonehealthandosteoporosis.org/"
+          },
+          {
+            "label": "NIH: Calcio",
+            "desc": "Cuánto necesitas y dónde encontrarlo",
+            "href": "https://ods.od.nih.gov/factsheets/Calcium-Consumer/"
+          }
         ]
       },
       {
@@ -100,9 +196,21 @@
         "note": "Los 150 minutos a la semana, explicados.",
         "tone": "rose",
         "links": [
-          { "label": "American Heart Association", "desc": "Riesgo cardiovascular en la menopausia", "href": "https://www.goredforwomen.org/en/know-your-risk/menopause/menopause-and-cardiovascular-risk" },
-          { "label": "Guía de actividad física de EE. UU.", "desc": "La recomendación oficial de ejercicio", "href": "https://health.gov/our-work/nutrition-physical-activity/physical-activity-guidelines" },
-          { "label": "Dieta mediterránea", "desc": "La forma de comer con más respaldo científico", "href": "https://www.nhlbi.nih.gov/education/dash-eating-plan" }
+          {
+            "label": "American Heart Association",
+            "desc": "Riesgo cardiovascular en la menopausia",
+            "href": "https://www.goredforwomen.org/en/know-your-risk/menopause/menopause-and-cardiovascular-risk"
+          },
+          {
+            "label": "Guía de actividad física de EE. UU.",
+            "desc": "La recomendación oficial de ejercicio",
+            "href": "https://health.gov/our-work/nutrition-physical-activity/physical-activity-guidelines"
+          },
+          {
+            "label": "Dieta mediterránea",
+            "desc": "La forma de comer con más respaldo científico",
+            "href": "https://www.nhlbi.nih.gov/education/dash-eating-plan"
+          }
         ]
       },
       {
@@ -110,9 +218,21 @@
         "note": "Fuentes confiables para la conversación más importante.",
         "tone": "plum",
         "links": [
-          { "label": "The Menopause Society: TRH", "desc": "Postura oficial sobre la terapia hormonal", "href": "https://www.menopause.org/for-women" },
-          { "label": "NIA: Terapia hormonal", "desc": "Instituto Nacional del Envejecimiento", "href": "https://www.nia.nih.gov/health/menopause" },
-          { "label": "Buscar un especialista certificado", "desc": "Directorio de especialistas certificados en menopausia", "href": "https://www.menopause.org/for-women/find-a-menopause-practitioner" }
+          {
+            "label": "The Menopause Society: TRH",
+            "desc": "Postura oficial sobre la terapia hormonal",
+            "href": "https://www.menopause.org/for-women"
+          },
+          {
+            "label": "NIA: Terapia hormonal",
+            "desc": "Instituto Nacional del Envejecimiento",
+            "href": "https://www.nia.nih.gov/health/menopause"
+          },
+          {
+            "label": "Buscar un especialista certificado",
+            "desc": "Directorio de especialistas certificados en menopausia",
+            "href": "https://www.menopause.org/for-women/find-a-menopause-practitioner"
+          }
         ]
       },
       {
@@ -120,9 +240,21 @@
         "note": "Recursos confiables en nuestro idioma. Por eso existe Ella.",
         "tone": "sage",
         "links": [
-          { "label": "MedlinePlus en español", "desc": "Biblioteca Nacional de Medicina de EE. UU.", "href": "https://medlineplus.gov/spanish/menopause.html" },
-          { "label": "Salud de la mujer", "desc": "La versión en español de womenshealth.gov", "href": "https://espanol.womenshealth.gov/menopause" },
-          { "label": "CDC en español", "desc": "Salud preventiva y tamizajes", "href": "https://www.cdc.gov/spanish/" }
+          {
+            "label": "MedlinePlus en español",
+            "desc": "Biblioteca Nacional de Medicina de EE. UU.",
+            "href": "https://medlineplus.gov/spanish/menopause.html"
+          },
+          {
+            "label": "Salud de la mujer",
+            "desc": "La versión en español de womenshealth.gov",
+            "href": "https://espanol.womenshealth.gov/menopause"
+          },
+          {
+            "label": "CDC en español",
+            "desc": "Salud preventiva y tamizajes",
+            "href": "https://www.cdc.gov/spanish/"
+          }
         ]
       },
       {
@@ -130,9 +262,21 @@
         "note": "Si esta etapa se está volviendo demasiado pesada, pide ayuda.",
         "tone": "plum",
         "links": [
-          { "label": "Línea 988 de Prevención del Suicidio y Crisis", "desc": "Disponible 24/7, con atención en español al marcar 988", "href": "https://988lifeline.org/es/" },
-          { "label": "NIMH", "desc": "Instituto Nacional de Salud Mental", "href": "https://www.nimh.nih.gov/health/topics/women-and-mental-health" },
-          { "label": "Encontrar terapeuta", "desc": "Directorio con filtros por idioma y seguro médico", "href": "https://www.psychologytoday.com/us/therapists" }
+          {
+            "label": "Línea 988 de Prevención del Suicidio y Crisis",
+            "desc": "Disponible 24/7, con atención en español al marcar 988",
+            "href": "https://988lifeline.org/es/"
+          },
+          {
+            "label": "NIMH",
+            "desc": "Instituto Nacional de Salud Mental",
+            "href": "https://www.nimh.nih.gov/health/topics/women-and-mental-health"
+          },
+          {
+            "label": "Encontrar terapeuta",
+            "desc": "Directorio con filtros por idioma y seguro médico",
+            "href": "https://www.psychologytoday.com/us/therapists"
+          }
         ]
       }
     ],

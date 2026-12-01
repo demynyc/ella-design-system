@@ -3524,6 +3524,1487 @@
           ]
         },
         {
+          "name": "quiz",
+          "label": "Personal check-in",
+          "file": "content/pages/quiz.json",
+          "format": "json",
+          "fields": [
+            {
+              "name": "en",
+              "label": "English",
+              "widget": "object",
+              "collapsed": false,
+              "fields": [
+                {
+                  "name": "progress",
+                  "label": "Progress line",
+                  "widget": "string",
+                  "hint": "Keep {n} and {total} exactly as written: they become the question number and the number of questions."
+                },
+                {
+                  "name": "back",
+                  "label": "Back button",
+                  "widget": "string"
+                },
+                {
+                  "name": "next",
+                  "label": "Next button",
+                  "widget": "string"
+                },
+                {
+                  "name": "finish",
+                  "label": "Button on the last question",
+                  "widget": "string"
+                },
+                {
+                  "name": "resultsEyebrow",
+                  "label": "Small label above the results",
+                  "widget": "string",
+                  "hint": "Short, in capital letters."
+                },
+                {
+                  "name": "resultsTitle",
+                  "label": "Results headline",
+                  "widget": "string",
+                  "hint": "Put `*stars*` around words to make them italic, `**double stars**` for bold, and write `[link text](https://example.com)` for a link."
+                },
+                {
+                  "name": "introDismissed",
+                  "label": "Results message: felt dismissed by a doctor",
+                  "widget": "text",
+                  "hint": "Shown when she answered that a doctor did not listen."
+                },
+                {
+                  "name": "introHardToIgnore",
+                  "label": "Results message: symptoms are hard to ignore",
+                  "widget": "text",
+                  "hint": "Shown when she said it affects her a lot."
+                },
+                {
+                  "name": "introNoSymptoms",
+                  "label": "Results message: no symptoms picked",
+                  "widget": "text"
+                },
+                {
+                  "name": "introDefault",
+                  "label": "Results message: everyone else",
+                  "widget": "text"
+                },
+                {
+                  "name": "symptomCountOne",
+                  "label": "Tag for one symptom",
+                  "widget": "string",
+                  "hint": "Keep {n}: it becomes the number. For example \"{n} symptom\"."
+                },
+                {
+                  "name": "symptomCountMany",
+                  "label": "Tag for several symptoms",
+                  "widget": "string",
+                  "hint": "Keep {n}: it becomes the number. For example \"{n} symptoms\"."
+                },
+                {
+                  "name": "safetyNote",
+                  "label": "Safety note",
+                  "widget": "text",
+                  "hint": "Shown when someone past menopause says she has irregular or heavy periods (bleeding after menopause)."
+                },
+                {
+                  "name": "retake",
+                  "label": "Start-over button",
+                  "widget": "string"
+                },
+                {
+                  "name": "browseAll",
+                  "label": "Link to all articles",
+                  "widget": "string"
+                },
+                {
+                  "name": "disclaimer",
+                  "label": "Small print under the results",
+                  "widget": "text"
+                }
+              ]
+            },
+            {
+              "name": "es",
+              "label": "Español",
+              "widget": "object",
+              "collapsed": false,
+              "fields": [
+                {
+                  "name": "progress",
+                  "label": "Progress line",
+                  "widget": "string",
+                  "hint": "Keep {n} and {total} exactly as written: they become the question number and the number of questions."
+                },
+                {
+                  "name": "back",
+                  "label": "Back button",
+                  "widget": "string"
+                },
+                {
+                  "name": "next",
+                  "label": "Next button",
+                  "widget": "string"
+                },
+                {
+                  "name": "finish",
+                  "label": "Button on the last question",
+                  "widget": "string"
+                },
+                {
+                  "name": "resultsEyebrow",
+                  "label": "Small label above the results",
+                  "widget": "string",
+                  "hint": "Short, in capital letters."
+                },
+                {
+                  "name": "resultsTitle",
+                  "label": "Results headline",
+                  "widget": "string",
+                  "hint": "Put `*stars*` around words to make them italic, `**double stars**` for bold, and write `[link text](https://example.com)` for a link."
+                },
+                {
+                  "name": "introDismissed",
+                  "label": "Results message: felt dismissed by a doctor",
+                  "widget": "text",
+                  "hint": "Shown when she answered that a doctor did not listen."
+                },
+                {
+                  "name": "introHardToIgnore",
+                  "label": "Results message: symptoms are hard to ignore",
+                  "widget": "text",
+                  "hint": "Shown when she said it affects her a lot."
+                },
+                {
+                  "name": "introNoSymptoms",
+                  "label": "Results message: no symptoms picked",
+                  "widget": "text"
+                },
+                {
+                  "name": "introDefault",
+                  "label": "Results message: everyone else",
+                  "widget": "text"
+                },
+                {
+                  "name": "symptomCountOne",
+                  "label": "Tag for one symptom",
+                  "widget": "string",
+                  "hint": "Keep {n}: it becomes the number. For example \"{n} symptom\"."
+                },
+                {
+                  "name": "symptomCountMany",
+                  "label": "Tag for several symptoms",
+                  "widget": "string",
+                  "hint": "Keep {n}: it becomes the number. For example \"{n} symptoms\"."
+                },
+                {
+                  "name": "safetyNote",
+                  "label": "Safety note",
+                  "widget": "text",
+                  "hint": "Shown when someone past menopause says she has irregular or heavy periods (bleeding after menopause)."
+                },
+                {
+                  "name": "retake",
+                  "label": "Start-over button",
+                  "widget": "string"
+                },
+                {
+                  "name": "browseAll",
+                  "label": "Link to all articles",
+                  "widget": "string"
+                },
+                {
+                  "name": "disclaimer",
+                  "label": "Small print under the results",
+                  "widget": "text"
+                }
+              ]
+            },
+            {
+              "name": "questions",
+              "label": "Questions",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "stage",
+                  "label": "1. Stage",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "name": "en",
+                      "label": "English",
+                      "widget": "object",
+                      "collapsed": false,
+                      "fields": [
+                        {
+                          "name": "text",
+                          "label": "Question",
+                          "widget": "string"
+                        },
+                        {
+                          "name": "help",
+                          "label": "Small note under the question",
+                          "widget": "string",
+                          "hint": "Optional. For example \"Choose all that apply.\"",
+                          "required": false
+                        }
+                      ]
+                    },
+                    {
+                      "name": "es",
+                      "label": "Español",
+                      "widget": "object",
+                      "collapsed": false,
+                      "fields": [
+                        {
+                          "name": "text",
+                          "label": "Question",
+                          "widget": "string"
+                        },
+                        {
+                          "name": "help",
+                          "label": "Small note under the question",
+                          "widget": "string",
+                          "hint": "Optional. For example \"Choose all that apply.\"",
+                          "required": false
+                        }
+                      ]
+                    },
+                    {
+                      "name": "options",
+                      "label": "Answers",
+                      "widget": "list",
+                      "fields": [
+                        {
+                          "name": "key",
+                          "widget": "hidden"
+                        },
+                        {
+                          "name": "card",
+                          "label": "Result card it leads to",
+                          "widget": "relation",
+                          "collection": "pages",
+                          "file": "quiz",
+                          "value_field": "cards.*.key",
+                          "search_fields": [
+                            "cards.*.key",
+                            "cards.*.en.title"
+                          ],
+                          "display_fields": [
+                            "cards.*.en.title"
+                          ],
+                          "required": false,
+                          "hint": "Which card to suggest when someone picks this answer. Leave empty to suggest nothing."
+                        },
+                        {
+                          "name": "en",
+                          "label": "English",
+                          "widget": "object",
+                          "collapsed": false,
+                          "fields": [
+                            {
+                              "name": "label",
+                              "label": "Answer",
+                              "widget": "string"
+                            },
+                            {
+                              "name": "recap",
+                              "label": "Short label on the results page",
+                              "widget": "string",
+                              "hint": "A few words that sum up this answer, shown as a small tag above the results."
+                            }
+                          ]
+                        },
+                        {
+                          "name": "es",
+                          "label": "Español",
+                          "widget": "object",
+                          "collapsed": false,
+                          "fields": [
+                            {
+                              "name": "label",
+                              "label": "Answer",
+                              "widget": "string"
+                            },
+                            {
+                              "name": "recap",
+                              "label": "Short label on the results page",
+                              "widget": "string",
+                              "hint": "A few words that sum up this answer, shown as a small tag above the results."
+                            }
+                          ]
+                        }
+                      ],
+                      "hint": "These five answers drive the suggestions, so they can be reworded but not added or removed.",
+                      "allow_add": false,
+                      "allow_remove": false,
+                      "allow_duplicate": false,
+                      "label_singular": "answer",
+                      "summary": "{{fields.en.label}}"
+                    }
+                  ],
+                  "collapsed": true
+                },
+                {
+                  "name": "symptoms",
+                  "label": "2. Symptoms (she can pick several)",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "name": "en",
+                      "label": "English",
+                      "widget": "object",
+                      "collapsed": false,
+                      "fields": [
+                        {
+                          "name": "text",
+                          "label": "Question",
+                          "widget": "string"
+                        },
+                        {
+                          "name": "help",
+                          "label": "Small note under the question",
+                          "widget": "string",
+                          "hint": "Optional. For example \"Choose all that apply.\"",
+                          "required": false
+                        }
+                      ]
+                    },
+                    {
+                      "name": "es",
+                      "label": "Español",
+                      "widget": "object",
+                      "collapsed": false,
+                      "fields": [
+                        {
+                          "name": "text",
+                          "label": "Question",
+                          "widget": "string"
+                        },
+                        {
+                          "name": "help",
+                          "label": "Small note under the question",
+                          "widget": "string",
+                          "hint": "Optional. For example \"Choose all that apply.\"",
+                          "required": false
+                        }
+                      ]
+                    },
+                    {
+                      "name": "options",
+                      "label": "Answers",
+                      "widget": "list",
+                      "fields": [
+                        {
+                          "name": "key",
+                          "widget": "hidden"
+                        },
+                        {
+                          "name": "card",
+                          "label": "Result card it leads to",
+                          "widget": "relation",
+                          "collection": "pages",
+                          "file": "quiz",
+                          "value_field": "cards.*.key",
+                          "search_fields": [
+                            "cards.*.key",
+                            "cards.*.en.title"
+                          ],
+                          "display_fields": [
+                            "cards.*.en.title"
+                          ],
+                          "required": false,
+                          "hint": "Which card to suggest when someone picks this answer. Leave empty to suggest nothing."
+                        },
+                        {
+                          "name": "exclusive",
+                          "label": "Clears the other answers",
+                          "widget": "boolean",
+                          "hint": "Turn on for an answer like \"None of these\": picking it unticks everything else.",
+                          "required": false,
+                          "default": false
+                        },
+                        {
+                          "name": "en",
+                          "label": "English",
+                          "widget": "object",
+                          "collapsed": false,
+                          "fields": [
+                            {
+                              "name": "label",
+                              "label": "Answer",
+                              "widget": "string"
+                            }
+                          ]
+                        },
+                        {
+                          "name": "es",
+                          "label": "Español",
+                          "widget": "object",
+                          "collapsed": false,
+                          "fields": [
+                            {
+                              "name": "label",
+                              "label": "Answer",
+                              "widget": "string"
+                            }
+                          ]
+                        }
+                      ],
+                      "hint": "Add, remove or drag answers. Keep an answer that clears the others, like \"None of these right now\". The safety note relies on the \"Irregular or heavy periods\" answer.",
+                      "label_singular": "answer",
+                      "summary": "{{fields.en.label}}"
+                    }
+                  ],
+                  "collapsed": true
+                },
+                {
+                  "name": "impact",
+                  "label": "3. Daily impact",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "name": "en",
+                      "label": "English",
+                      "widget": "object",
+                      "collapsed": false,
+                      "fields": [
+                        {
+                          "name": "text",
+                          "label": "Question",
+                          "widget": "string"
+                        },
+                        {
+                          "name": "help",
+                          "label": "Small note under the question",
+                          "widget": "string",
+                          "hint": "Optional. For example \"Choose all that apply.\"",
+                          "required": false
+                        }
+                      ]
+                    },
+                    {
+                      "name": "es",
+                      "label": "Español",
+                      "widget": "object",
+                      "collapsed": false,
+                      "fields": [
+                        {
+                          "name": "text",
+                          "label": "Question",
+                          "widget": "string"
+                        },
+                        {
+                          "name": "help",
+                          "label": "Small note under the question",
+                          "widget": "string",
+                          "hint": "Optional. For example \"Choose all that apply.\"",
+                          "required": false
+                        }
+                      ]
+                    },
+                    {
+                      "name": "options",
+                      "label": "Answers",
+                      "widget": "list",
+                      "fields": [
+                        {
+                          "name": "key",
+                          "widget": "hidden"
+                        },
+                        {
+                          "name": "en",
+                          "label": "English",
+                          "widget": "object",
+                          "collapsed": false,
+                          "fields": [
+                            {
+                              "name": "label",
+                              "label": "Answer",
+                              "widget": "string"
+                            },
+                            {
+                              "name": "recap",
+                              "label": "Short label on the results page",
+                              "widget": "string",
+                              "hint": "A few words that sum up this answer, shown as a small tag above the results."
+                            }
+                          ]
+                        },
+                        {
+                          "name": "es",
+                          "label": "Español",
+                          "widget": "object",
+                          "collapsed": false,
+                          "fields": [
+                            {
+                              "name": "label",
+                              "label": "Answer",
+                              "widget": "string"
+                            },
+                            {
+                              "name": "recap",
+                              "label": "Short label on the results page",
+                              "widget": "string",
+                              "hint": "A few words that sum up this answer, shown as a small tag above the results."
+                            }
+                          ]
+                        }
+                      ],
+                      "hint": "These answers drive the results message, so they can be reworded but not added or removed.",
+                      "allow_add": false,
+                      "allow_remove": false,
+                      "allow_duplicate": false,
+                      "label_singular": "answer",
+                      "summary": "{{fields.en.label}}"
+                    }
+                  ],
+                  "collapsed": true
+                },
+                {
+                  "name": "goals",
+                  "label": "4. What would help (she can pick several)",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "name": "en",
+                      "label": "English",
+                      "widget": "object",
+                      "collapsed": false,
+                      "fields": [
+                        {
+                          "name": "text",
+                          "label": "Question",
+                          "widget": "string"
+                        },
+                        {
+                          "name": "help",
+                          "label": "Small note under the question",
+                          "widget": "string",
+                          "hint": "Optional. For example \"Choose all that apply.\"",
+                          "required": false
+                        }
+                      ]
+                    },
+                    {
+                      "name": "es",
+                      "label": "Español",
+                      "widget": "object",
+                      "collapsed": false,
+                      "fields": [
+                        {
+                          "name": "text",
+                          "label": "Question",
+                          "widget": "string"
+                        },
+                        {
+                          "name": "help",
+                          "label": "Small note under the question",
+                          "widget": "string",
+                          "hint": "Optional. For example \"Choose all that apply.\"",
+                          "required": false
+                        }
+                      ]
+                    },
+                    {
+                      "name": "options",
+                      "label": "Answers",
+                      "widget": "list",
+                      "fields": [
+                        {
+                          "name": "key",
+                          "widget": "hidden"
+                        },
+                        {
+                          "name": "card",
+                          "label": "Result card it leads to",
+                          "widget": "relation",
+                          "collection": "pages",
+                          "file": "quiz",
+                          "value_field": "cards.*.key",
+                          "search_fields": [
+                            "cards.*.key",
+                            "cards.*.en.title"
+                          ],
+                          "display_fields": [
+                            "cards.*.en.title"
+                          ],
+                          "required": false,
+                          "hint": "Which card to suggest when someone picks this answer. Leave empty to suggest nothing."
+                        },
+                        {
+                          "name": "en",
+                          "label": "English",
+                          "widget": "object",
+                          "collapsed": false,
+                          "fields": [
+                            {
+                              "name": "label",
+                              "label": "Answer",
+                              "widget": "string"
+                            }
+                          ]
+                        },
+                        {
+                          "name": "es",
+                          "label": "Español",
+                          "widget": "object",
+                          "collapsed": false,
+                          "fields": [
+                            {
+                              "name": "label",
+                              "label": "Answer",
+                              "widget": "string"
+                            }
+                          ]
+                        }
+                      ],
+                      "hint": "Add, remove or drag answers.",
+                      "label_singular": "answer",
+                      "summary": "{{fields.en.label}}"
+                    }
+                  ],
+                  "collapsed": true
+                },
+                {
+                  "name": "care",
+                  "label": "5. Talking to a doctor",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "name": "en",
+                      "label": "English",
+                      "widget": "object",
+                      "collapsed": false,
+                      "fields": [
+                        {
+                          "name": "text",
+                          "label": "Question",
+                          "widget": "string"
+                        },
+                        {
+                          "name": "help",
+                          "label": "Small note under the question",
+                          "widget": "string",
+                          "hint": "Optional. For example \"Choose all that apply.\"",
+                          "required": false
+                        }
+                      ]
+                    },
+                    {
+                      "name": "es",
+                      "label": "Español",
+                      "widget": "object",
+                      "collapsed": false,
+                      "fields": [
+                        {
+                          "name": "text",
+                          "label": "Question",
+                          "widget": "string"
+                        },
+                        {
+                          "name": "help",
+                          "label": "Small note under the question",
+                          "widget": "string",
+                          "hint": "Optional. For example \"Choose all that apply.\"",
+                          "required": false
+                        }
+                      ]
+                    },
+                    {
+                      "name": "options",
+                      "label": "Answers",
+                      "widget": "list",
+                      "fields": [
+                        {
+                          "name": "key",
+                          "widget": "hidden"
+                        },
+                        {
+                          "name": "en",
+                          "label": "English",
+                          "widget": "object",
+                          "collapsed": false,
+                          "fields": [
+                            {
+                              "name": "label",
+                              "label": "Answer",
+                              "widget": "string"
+                            }
+                          ]
+                        },
+                        {
+                          "name": "es",
+                          "label": "Español",
+                          "widget": "object",
+                          "collapsed": false,
+                          "fields": [
+                            {
+                              "name": "label",
+                              "label": "Answer",
+                              "widget": "string"
+                            }
+                          ]
+                        }
+                      ],
+                      "hint": "These answers decide whether the doctor and specialist cards come first, so they can be reworded but not added or removed.",
+                      "allow_add": false,
+                      "allow_remove": false,
+                      "allow_duplicate": false,
+                      "label_singular": "answer",
+                      "summary": "{{fields.en.label}}"
+                    }
+                  ],
+                  "collapsed": true
+                }
+              ],
+              "hint": "The wording of each question and its answers. The order of the questions is fixed."
+            },
+            {
+              "name": "cards",
+              "label": "Result cards",
+              "widget": "list",
+              "fields": [
+                {
+                  "name": "key",
+                  "label": "Short name",
+                  "widget": "string",
+                  "hint": "Lowercase, no spaces, never shown on the site. Answers point at a card by this name, so do not change it once in use. These names are used by the built-in rules and should stay: foundations, postLife, doctor, specialist, nutrition, supplements.",
+                  "pattern": [
+                    "^[a-zA-Z0-9-]+$",
+                    "Only letters, numbers and dashes"
+                  ]
+                },
+                {
+                  "name": "link",
+                  "label": "Where the card goes",
+                  "widget": "select",
+                  "options": [
+                    {
+                      "label": "An article (choose it below)",
+                      "value": "article"
+                    },
+                    {
+                      "label": "Home",
+                      "value": "home"
+                    },
+                    {
+                      "label": "Articles",
+                      "value": "articles"
+                    },
+                    {
+                      "label": "Symptoms",
+                      "value": "symptoms"
+                    },
+                    {
+                      "label": "Supplements",
+                      "value": "supplements"
+                    },
+                    {
+                      "label": "Nutrition",
+                      "value": "nutrition"
+                    },
+                    {
+                      "label": "Resources",
+                      "value": "resources"
+                    },
+                    {
+                      "label": "Personal check-in (quiz)",
+                      "value": "quiz"
+                    },
+                    {
+                      "label": "Glossary",
+                      "value": "glossary"
+                    },
+                    {
+                      "label": "Care on a budget",
+                      "value": "budget"
+                    },
+                    {
+                      "label": "When to see a doctor",
+                      "value": "urgent"
+                    },
+                    {
+                      "label": "Privacy",
+                      "value": "privacy"
+                    }
+                  ]
+                },
+                {
+                  "name": "article",
+                  "label": "Article",
+                  "widget": "relation",
+                  "collection": "articles",
+                  "value_field": "id",
+                  "search_fields": [
+                    "id",
+                    "en.title"
+                  ],
+                  "display_fields": [
+                    "en.title"
+                  ],
+                  "required": false,
+                  "hint": "Only used when \"Where the card goes\" is an article. If the article is later deleted, this card is quietly left out."
+                },
+                {
+                  "name": "icon",
+                  "label": "Icon",
+                  "widget": "select",
+                  "options": [
+                    {
+                      "value": "sparkle",
+                      "label": "Sparkle"
+                    },
+                    {
+                      "value": "heart",
+                      "label": "Heart"
+                    },
+                    {
+                      "value": "moon",
+                      "label": "Moon"
+                    },
+                    {
+                      "value": "brain",
+                      "label": "Brain"
+                    },
+                    {
+                      "value": "download",
+                      "label": "Download arrow"
+                    },
+                    {
+                      "value": "dumbbell",
+                      "label": "Dumbbell"
+                    },
+                    {
+                      "value": "leaf",
+                      "label": "Leaf"
+                    },
+                    {
+                      "value": "droplet",
+                      "label": "Droplet"
+                    },
+                    {
+                      "value": "arrow",
+                      "label": "Arrow"
+                    },
+                    {
+                      "value": "users",
+                      "label": "People"
+                    },
+                    {
+                      "value": "apple",
+                      "label": "Apple"
+                    },
+                    {
+                      "value": "sun",
+                      "label": "Sun"
+                    },
+                    {
+                      "value": "calendar",
+                      "label": "Calendar"
+                    },
+                    {
+                      "value": "mail",
+                      "label": "Envelope"
+                    },
+                    {
+                      "value": "bookmark",
+                      "label": "Bookmark"
+                    },
+                    {
+                      "value": "check",
+                      "label": "Check mark"
+                    }
+                  ]
+                },
+                {
+                  "name": "tone",
+                  "label": "Color",
+                  "widget": "select",
+                  "options": [
+                    {
+                      "label": "Rose",
+                      "value": "rose"
+                    },
+                    {
+                      "label": "Sage green",
+                      "value": "sage"
+                    },
+                    {
+                      "label": "Plum",
+                      "value": "plum"
+                    }
+                  ]
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "object",
+                  "collapsed": false,
+                  "fields": [
+                    {
+                      "name": "title",
+                      "label": "Title",
+                      "widget": "string"
+                    },
+                    {
+                      "name": "desc",
+                      "label": "Short description",
+                      "widget": "text"
+                    },
+                    {
+                      "name": "cta",
+                      "label": "Link text",
+                      "widget": "string",
+                      "hint": "For example \"Read\" or \"See supplements\"."
+                    }
+                  ]
+                },
+                {
+                  "name": "es",
+                  "label": "Español",
+                  "widget": "object",
+                  "collapsed": false,
+                  "fields": [
+                    {
+                      "name": "title",
+                      "label": "Title",
+                      "widget": "string"
+                    },
+                    {
+                      "name": "desc",
+                      "label": "Short description",
+                      "widget": "text"
+                    },
+                    {
+                      "name": "cta",
+                      "label": "Link text",
+                      "widget": "string",
+                      "hint": "For example \"Read\" or \"See supplements\"."
+                    }
+                  ]
+                }
+              ],
+              "hint": "The suggestions shown at the end. The page shows up to four, without repeating the same article or page.",
+              "label_singular": "card",
+              "summary": "{{fields.en.title}}",
+              "collapsed": true
+            }
+          ]
+        },
+        {
+          "name": "supplements",
+          "label": "Supplements",
+          "file": "content/pages/supplements.json",
+          "format": "json",
+          "fields": [
+            {
+              "name": "en",
+              "label": "English",
+              "widget": "object",
+              "collapsed": false,
+              "fields": [
+                {
+                  "name": "eyebrow",
+                  "label": "Small label above the title",
+                  "widget": "string",
+                  "hint": "Short, in capital letters."
+                },
+                {
+                  "name": "title",
+                  "label": "Page title",
+                  "widget": "string",
+                  "hint": "Put `*stars*` around words to make them italic, `**double stars**` for bold, and write `[link text](https://example.com)` for a link."
+                },
+                {
+                  "name": "lede",
+                  "label": "Introduction",
+                  "widget": "text",
+                  "hint": "Put `*stars*` around words to make them italic, `**double stars**` for bold, and write `[link text](https://example.com)` for a link."
+                },
+                {
+                  "name": "principles",
+                  "label": "Principles",
+                  "widget": "list",
+                  "field": {
+                    "name": "item",
+                    "label": "Item",
+                    "widget": "string"
+                  },
+                  "hint": "The short points shown under the introduction, like \"Food first\". Drag to reorder.",
+                  "label_singular": "principle"
+                },
+                {
+                  "name": "faqTitle",
+                  "label": "Questions section heading",
+                  "widget": "string"
+                },
+                {
+                  "name": "faqs",
+                  "label": "Common questions",
+                  "widget": "list",
+                  "fields": [
+                    {
+                      "name": "question",
+                      "label": "Question",
+                      "widget": "string"
+                    },
+                    {
+                      "name": "answer",
+                      "label": "Answer",
+                      "widget": "text",
+                      "hint": "Put `*stars*` around words to make them italic, `**double stars**` for bold, and write `[link text](https://example.com)` for a link."
+                    }
+                  ],
+                  "hint": "Drag to reorder.",
+                  "label_singular": "question",
+                  "summary": "{{fields.question}}"
+                },
+                {
+                  "name": "disclaimer",
+                  "label": "Note at the bottom of the page",
+                  "widget": "text"
+                },
+                {
+                  "name": "labels",
+                  "label": "Labels inside a supplement pop-up",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "name": "why",
+                      "label": "Heading above the reasons",
+                      "widget": "string"
+                    },
+                    {
+                      "name": "food",
+                      "label": "Label: food first",
+                      "widget": "string"
+                    },
+                    {
+                      "name": "form",
+                      "label": "Label: what to look for",
+                      "widget": "string"
+                    },
+                    {
+                      "name": "dose",
+                      "label": "Label: how much",
+                      "widget": "string"
+                    },
+                    {
+                      "name": "caution",
+                      "label": "Label: be careful",
+                      "widget": "string"
+                    },
+                    {
+                      "name": "evidence",
+                      "label": "Label: the evidence",
+                      "widget": "string"
+                    },
+                    {
+                      "name": "close",
+                      "label": "Close button (read aloud by screen readers)",
+                      "widget": "string"
+                    }
+                  ],
+                  "hint": "The small headings inside the pop-up that opens when someone taps a supplement.",
+                  "collapsed": true
+                },
+                {
+                  "name": "modalDisclaimer",
+                  "label": "Small print at the bottom of the pop-up",
+                  "widget": "text"
+                }
+              ]
+            },
+            {
+              "name": "es",
+              "label": "Español",
+              "widget": "object",
+              "collapsed": false,
+              "fields": [
+                {
+                  "name": "eyebrow",
+                  "label": "Small label above the title",
+                  "widget": "string",
+                  "hint": "Short, in capital letters."
+                },
+                {
+                  "name": "title",
+                  "label": "Page title",
+                  "widget": "string",
+                  "hint": "Put `*stars*` around words to make them italic, `**double stars**` for bold, and write `[link text](https://example.com)` for a link."
+                },
+                {
+                  "name": "lede",
+                  "label": "Introduction",
+                  "widget": "text",
+                  "hint": "Put `*stars*` around words to make them italic, `**double stars**` for bold, and write `[link text](https://example.com)` for a link."
+                },
+                {
+                  "name": "principles",
+                  "label": "Principles",
+                  "widget": "list",
+                  "field": {
+                    "name": "item",
+                    "label": "Item",
+                    "widget": "string"
+                  },
+                  "hint": "The short points shown under the introduction, like \"Food first\". Drag to reorder.",
+                  "label_singular": "principle"
+                },
+                {
+                  "name": "faqTitle",
+                  "label": "Questions section heading",
+                  "widget": "string"
+                },
+                {
+                  "name": "faqs",
+                  "label": "Common questions",
+                  "widget": "list",
+                  "fields": [
+                    {
+                      "name": "question",
+                      "label": "Question",
+                      "widget": "string"
+                    },
+                    {
+                      "name": "answer",
+                      "label": "Answer",
+                      "widget": "text",
+                      "hint": "Put `*stars*` around words to make them italic, `**double stars**` for bold, and write `[link text](https://example.com)` for a link."
+                    }
+                  ],
+                  "hint": "Drag to reorder.",
+                  "label_singular": "question",
+                  "summary": "{{fields.question}}"
+                },
+                {
+                  "name": "disclaimer",
+                  "label": "Note at the bottom of the page",
+                  "widget": "text"
+                },
+                {
+                  "name": "labels",
+                  "label": "Labels inside a supplement pop-up",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "name": "why",
+                      "label": "Heading above the reasons",
+                      "widget": "string"
+                    },
+                    {
+                      "name": "food",
+                      "label": "Label: food first",
+                      "widget": "string"
+                    },
+                    {
+                      "name": "form",
+                      "label": "Label: what to look for",
+                      "widget": "string"
+                    },
+                    {
+                      "name": "dose",
+                      "label": "Label: how much",
+                      "widget": "string"
+                    },
+                    {
+                      "name": "caution",
+                      "label": "Label: be careful",
+                      "widget": "string"
+                    },
+                    {
+                      "name": "evidence",
+                      "label": "Label: the evidence",
+                      "widget": "string"
+                    },
+                    {
+                      "name": "close",
+                      "label": "Close button (read aloud by screen readers)",
+                      "widget": "string"
+                    }
+                  ],
+                  "hint": "The small headings inside the pop-up that opens when someone taps a supplement.",
+                  "collapsed": true
+                },
+                {
+                  "name": "modalDisclaimer",
+                  "label": "Small print at the bottom of the pop-up",
+                  "widget": "text"
+                }
+              ]
+            },
+            {
+              "name": "groups",
+              "label": "Sections",
+              "widget": "list",
+              "fields": [
+                {
+                  "name": "key",
+                  "label": "Short name",
+                  "widget": "string",
+                  "hint": "Lowercase, no spaces, never shown on the site. Supplements are placed in a section by this name, so do not change it once in use.",
+                  "pattern": [
+                    "^[a-z0-9-]+$",
+                    "Only lowercase letters, numbers and dashes"
+                  ]
+                },
+                {
+                  "name": "tone",
+                  "label": "Color",
+                  "widget": "select",
+                  "options": [
+                    {
+                      "label": "Rose",
+                      "value": "rose"
+                    },
+                    {
+                      "label": "Sage green",
+                      "value": "sage"
+                    },
+                    {
+                      "label": "Plum",
+                      "value": "plum"
+                    }
+                  ]
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "object",
+                  "collapsed": false,
+                  "fields": [
+                    {
+                      "name": "title",
+                      "label": "Section title",
+                      "widget": "string"
+                    }
+                  ]
+                },
+                {
+                  "name": "es",
+                  "label": "Español",
+                  "widget": "object",
+                  "collapsed": false,
+                  "fields": [
+                    {
+                      "name": "title",
+                      "label": "Section title",
+                      "widget": "string"
+                    }
+                  ]
+                }
+              ],
+              "hint": "The sections the supplements are grouped into, in the order they appear. Drag to reorder.",
+              "label_singular": "section",
+              "summary": "{{fields.en.title}}",
+              "collapsed": true
+            },
+            {
+              "name": "items",
+              "label": "Supplements",
+              "widget": "list",
+              "fields": [
+                {
+                  "name": "group",
+                  "label": "Section",
+                  "widget": "relation",
+                  "collection": "pages",
+                  "file": "supplements",
+                  "value_field": "groups.*.key",
+                  "search_fields": [
+                    "groups.*.key",
+                    "groups.*.en.title"
+                  ],
+                  "display_fields": [
+                    "groups.*.en.title"
+                  ],
+                  "hint": "Which section this supplement appears in."
+                },
+                {
+                  "name": "tone",
+                  "label": "Card color",
+                  "widget": "select",
+                  "options": [
+                    {
+                      "label": "Rose",
+                      "value": "rose"
+                    },
+                    {
+                      "label": "Sage green",
+                      "value": "sage"
+                    },
+                    {
+                      "label": "Plum",
+                      "value": "plum"
+                    }
+                  ]
+                },
+                {
+                  "name": "source",
+                  "label": "Source",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "name": "label",
+                      "label": "Source name",
+                      "widget": "string",
+                      "hint": "For example \"NIH Office of Dietary Supplements\".",
+                      "required": false
+                    },
+                    {
+                      "name": "link",
+                      "label": "Source web address",
+                      "widget": "string",
+                      "hint": "Starts with https://. Leave both empty if there is no source to link.",
+                      "required": false
+                    }
+                  ],
+                  "required": false,
+                  "collapsed": true
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "object",
+                  "collapsed": false,
+                  "fields": [
+                    {
+                      "name": "name",
+                      "label": "Name",
+                      "widget": "string"
+                    },
+                    {
+                      "name": "tag",
+                      "label": "Tag",
+                      "widget": "string",
+                      "hint": "Short, in capital letters, for example \"HEART · BRAIN\"."
+                    },
+                    {
+                      "name": "desc",
+                      "label": "One-line summary on the card",
+                      "widget": "text"
+                    },
+                    {
+                      "name": "why",
+                      "label": "Why it matters now",
+                      "widget": "list",
+                      "field": {
+                        "name": "item",
+                        "label": "Item",
+                        "widget": "string"
+                      },
+                      "hint": "One reason per item. Drag to reorder.",
+                      "label_singular": "reason"
+                    },
+                    {
+                      "name": "food",
+                      "label": "Get it from food first",
+                      "widget": "text",
+                      "hint": "Put `*stars*` around words to make them italic, `**double stars**` for bold, and write `[link text](https://example.com)` for a link."
+                    },
+                    {
+                      "name": "form",
+                      "label": "What to look for on the label",
+                      "widget": "text",
+                      "hint": "Put `*stars*` around words to make them italic, `**double stars**` for bold, and write `[link text](https://example.com)` for a link."
+                    },
+                    {
+                      "name": "dose",
+                      "label": "How much",
+                      "widget": "text",
+                      "hint": "Put `*stars*` around words to make them italic, `**double stars**` for bold, and write `[link text](https://example.com)` for a link."
+                    },
+                    {
+                      "name": "caution",
+                      "label": "Be careful if",
+                      "widget": "text",
+                      "hint": "Put `*stars*` around words to make them italic, `**double stars**` for bold, and write `[link text](https://example.com)` for a link."
+                    },
+                    {
+                      "name": "research",
+                      "label": "The evidence",
+                      "widget": "text",
+                      "hint": "Put `*stars*` around words to make them italic, `**double stars**` for bold, and write `[link text](https://example.com)` for a link."
+                    }
+                  ]
+                },
+                {
+                  "name": "es",
+                  "label": "Español",
+                  "widget": "object",
+                  "collapsed": false,
+                  "fields": [
+                    {
+                      "name": "name",
+                      "label": "Name",
+                      "widget": "string"
+                    },
+                    {
+                      "name": "tag",
+                      "label": "Tag",
+                      "widget": "string",
+                      "hint": "Short, in capital letters, for example \"HEART · BRAIN\"."
+                    },
+                    {
+                      "name": "desc",
+                      "label": "One-line summary on the card",
+                      "widget": "text"
+                    },
+                    {
+                      "name": "why",
+                      "label": "Why it matters now",
+                      "widget": "list",
+                      "field": {
+                        "name": "item",
+                        "label": "Item",
+                        "widget": "string"
+                      },
+                      "hint": "One reason per item. Drag to reorder.",
+                      "label_singular": "reason"
+                    },
+                    {
+                      "name": "food",
+                      "label": "Get it from food first",
+                      "widget": "text",
+                      "hint": "Put `*stars*` around words to make them italic, `**double stars**` for bold, and write `[link text](https://example.com)` for a link."
+                    },
+                    {
+                      "name": "form",
+                      "label": "What to look for on the label",
+                      "widget": "text",
+                      "hint": "Put `*stars*` around words to make them italic, `**double stars**` for bold, and write `[link text](https://example.com)` for a link."
+                    },
+                    {
+                      "name": "dose",
+                      "label": "How much",
+                      "widget": "text",
+                      "hint": "Put `*stars*` around words to make them italic, `**double stars**` for bold, and write `[link text](https://example.com)` for a link."
+                    },
+                    {
+                      "name": "caution",
+                      "label": "Be careful if",
+                      "widget": "text",
+                      "hint": "Put `*stars*` around words to make them italic, `**double stars**` for bold, and write `[link text](https://example.com)` for a link."
+                    },
+                    {
+                      "name": "research",
+                      "label": "The evidence",
+                      "widget": "text",
+                      "hint": "Put `*stars*` around words to make them italic, `**double stars**` for bold, and write `[link text](https://example.com)` for a link."
+                    }
+                  ]
+                }
+              ],
+              "hint": "Add, remove or drag supplements. Each one shows as a card in its section; tapping it opens the details.",
+              "label_singular": "supplement",
+              "summary": "{{fields.en.name}}",
+              "collapsed": true
+            }
+          ]
+        },
+        {
           "name": "privacy",
           "label": "Privacy",
           "file": "content/pages/privacy.json",
@@ -6390,6 +7871,44 @@
                     }
                   ],
                   "collapsed": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "categories",
+          "label": "Article categories",
+          "file": "content/settings/categories.json",
+          "format": "json",
+          "fields": [
+            {
+              "name": "categories",
+              "label": "Categories",
+              "label_singular": "category",
+              "widget": "list",
+              "summary": "{{fields.en}}",
+              "hint": "The topics articles are grouped under. Rename freely. To add one, give it a short code in lowercase with dashes (for example sleep-health); never change the code of an existing category, because articles and buttons point at it.",
+              "fields": [
+                {
+                  "name": "key",
+                  "label": "Code",
+                  "widget": "string",
+                  "hint": "Lowercase letters, numbers and dashes. Never change it once articles use it.",
+                  "pattern": [
+                    "^[a-z0-9-]+$",
+                    "Use lowercase letters, numbers and dashes only"
+                  ]
+                },
+                {
+                  "name": "en",
+                  "label": "Name in English",
+                  "widget": "string"
+                },
+                {
+                  "name": "es",
+                  "label": "Nombre en español",
+                  "widget": "string"
                 }
               ]
             }

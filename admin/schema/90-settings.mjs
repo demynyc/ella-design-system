@@ -42,4 +42,12 @@ const seoFields = SEO_PAGES.map(([name, label]) => group(name, label, [
 const seo = fileEntry('seo', 'Search & sharing', 'content/settings/seo.json', bilingual(seoFields),
   { description: 'How each page appears in Google results and when someone shares a link. Articles and symptoms use their own title and summary.' });
 
-export default { settings: [theme, site, seo] };
+const categories = fileEntry('categories', 'Article categories', 'content/settings/categories.json', [
+  { name: 'categories', label: 'Categories', label_singular: 'category', widget: 'list', summary: '{{fields.en}}', hint: 'The topics articles are grouped under. Rename freely. To add one, give it a short code in lowercase with dashes (for example sleep-health); never change the code of an existing category, because articles and buttons point at it.', fields: [
+    text('key', 'Code', 'Lowercase letters, numbers and dashes. Never change it once articles use it.', { pattern: ['^[a-z0-9-]+$', 'Use lowercase letters, numbers and dashes only'] }),
+    text('en', 'Name in English'),
+    text('es', 'Nombre en español'),
+  ] },
+]);
+
+export default { settings: [theme, site, seo, categories] };

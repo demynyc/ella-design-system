@@ -1,5 +1,8 @@
 {
-  "categories": ["nutrition", "exercise"],
+  "categories": [
+    "nutrition",
+    "exercise"
+  ],
   "en": {
     "eyebrow": "FOOD AND MOVEMENT",
     "title": "Caring for your body now",

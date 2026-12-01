@@ -201,30 +201,29 @@
         "title": "Want a reading list *made for you?*",
         "text": "Five questions about your stage, your symptoms, and what you need. At the end you’ll know what to read first.",
         "button": "Take the check-in",
-        "stepsLabel": "How it works",
         "steps": [
           "Tell us what stage you think you’re in",
           "Check off the symptoms you recognize",
           "Get your information"
-        ]
+        ],
+        "stepsLabel": "How it works"
       },
       "es": {
         "eyebrow": "CUESTIONARIO",
         "title": "¿Quieres una lista *hecha para ti?*",
         "text": "Cinco preguntas sobre tu etapa, tus síntomas y lo que buscas. Al final te digo por dónde empezar a leer.",
         "button": "Hacer el cuestionario",
-        "stepsLabel": "Cómo funciona",
         "steps": [
           "Cuéntame en qué etapa crees que estás",
           "Marca los síntomas que tienes",
           "Recibe tus recomendaciones"
-        ]
+        ],
+        "stepsLabel": "Cómo funciona"
       }
     },
     {
       "type": "consultation",
       "hidden": false,
-      "background": "default",
       "en": {
         "title": "Book a consultation",
         "text": "30 minutes, in English or Spanish.",
@@ -234,7 +233,8 @@
         "title": "Haz una cita",
         "text": "30 minutos, en español o en inglés.",
         "button": "Hacer una cita"
-      }
+      },
+      "background": "default"
     }
   ]
 }
