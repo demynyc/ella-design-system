@@ -1,0 +1,69 @@
+{
+  "id": "vaginal-dryness",
+  "order": 50,
+  "tone": "rose",
+  "article": "hrt-and-alternatives",
+  "showSupplements": false,
+  "en": {
+    "name": "Vaginal dryness & painful sex",
+    "short": "Dryness, itching, burning, or pain during sex.",
+    "why": "Less estrogen makes the tissue in and around the vagina thinner and drier. Unlike hot flashes, this usually doesn’t go away on its own, but it is very treatable.",
+    "habits": [
+      "Use a water- or silicone-based lubricant during sex.",
+      "A vaginal moisturizer used a few times a week helps with daily dryness.",
+      "Avoid scented soaps and douches."
+    ],
+    "natural": [],
+    "treatment": [
+      "Vaginal estrogen (cream, ring, or tablet) works very well and acts mostly in that area.",
+      "Pelvic floor physical therapy helps with pain."
+    ],
+    "doctor": [
+      "Sex is painful, or you have burning or itching that won’t go away.",
+      "You have any bleeding after menopause."
+    ],
+    "sources": [
+      {
+        "source": "The Menopause Society",
+        "title": "Menopause information for women",
+        "href": "https://www.menopause.org/for-women"
+      },
+      {
+        "source": "U.S. Office on Women’s Health",
+        "title": "Menopause symptoms and relief",
+        "href": "https://www.womenshealth.gov/menopause/menopause-symptoms-and-relief"
+      }
+    ]
+  },
+  "es": {
+    "name": "Resequedad vaginal y dolor en las relaciones",
+    "short": "Resequedad, comezón, ardor o dolor al tener relaciones.",
+    "why": "Con menos estrógeno, la piel dentro y alrededor de la vagina se vuelve más delgada y seca. A diferencia de los bochornos, esto casi nunca se quita solo, pero tiene muy buen tratamiento.",
+    "habits": [
+      "Usa un lubricante a base de agua o de silicón al tener relaciones.",
+      "Un hidratante vaginal unas veces por semana ayuda con la resequedad diaria.",
+      "Evita jabones perfumados y duchas vaginales."
+    ],
+    "natural": [],
+    "treatment": [
+      "El estrógeno vaginal (crema, anillo o tableta) funciona muy bien y actúa casi solo en esa zona.",
+      "La terapia física del piso pélvico ayuda con el dolor."
+    ],
+    "doctor": [
+      "Te duele tener relaciones, o tienes ardor o comezón que no se quita.",
+      "Tienes cualquier sangrado después de la menopausia."
+    ],
+    "sources": [
+      {
+        "source": "MedlinePlus en español",
+        "title": "Menopausia",
+        "href": "https://medlineplus.gov/spanish/menopause.html"
+      },
+      {
+        "source": "The Menopause Society",
+        "title": "Menopause information for women",
+        "href": "https://www.menopause.org/for-women"
+      }
+    ]
+  }
+}

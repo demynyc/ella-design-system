@@ -1,0 +1,71 @@
+{
+  "id": "weight",
+  "order": 70,
+  "tone": "sage",
+  "article": "heart-health-menopause",
+  "showSupplements": false,
+  "en": {
+    "name": "Weight changes",
+    "short": "Weight around the middle that won’t move like before.",
+    "why": "After menopause the body stores more fat around the belly, and we lose muscle faster. Less muscle means a slower metabolism. This isn’t a lack of willpower.",
+    "habits": [
+      "Lift weights or do resistance exercise 2–3 times a week to keep muscle.",
+      "Eat enough protein at every meal.",
+      "Walking 10,000 steps a day has been shown to reduce belly fat."
+    ],
+    "natural": [
+      "Fiber and protein help you feel full longer."
+    ],
+    "treatment": [
+      "Ask your doctor about your blood pressure, sugar, and cholesterol. Belly fat raises heart risk."
+    ],
+    "doctor": [
+      "You gain or lose weight quickly without trying.",
+      "You’re always tired, cold, or losing hair. That can be your thyroid."
+    ],
+    "sources": [
+      {
+        "source": "National Institute on Aging (NIH)",
+        "title": "Menopause",
+        "href": "https://www.nia.nih.gov/health/menopause"
+      },
+      {
+        "source": "MedlinePlus",
+        "title": "Menopause",
+        "href": "https://medlineplus.gov/menopause.html"
+      }
+    ]
+  },
+  "es": {
+    "name": "Cambios de peso",
+    "short": "Peso en la cintura que ya no baja como antes.",
+    "why": "Después de la menopausia el cuerpo guarda más grasa en el abdomen y perdemos músculo más rápido. Menos músculo significa un metabolismo más lento. No es falta de fuerza de voluntad.",
+    "habits": [
+      "Haz pesas o ejercicios de fuerza 2 o 3 veces por semana para no perder músculo.",
+      "Come suficiente proteína en cada comida.",
+      "Está comprobado que caminar 10,000 pasos al día ayuda a bajar la grasa del abdomen."
+    ],
+    "natural": [
+      "La fibra y la proteína te ayudan a sentirte llena por más tiempo."
+    ],
+    "treatment": [
+      "Pídele a tu médico que revise tu presión, tu azúcar y tu colesterol. La grasa del abdomen sube el riesgo del corazón."
+    ],
+    "doctor": [
+      "Subes o bajas de peso rápido sin intentarlo.",
+      "Siempre estás cansada, con frío o se te cae el pelo. Puede ser la tiroides."
+    ],
+    "sources": [
+      {
+        "source": "MedlinePlus en español",
+        "title": "Menopausia",
+        "href": "https://medlineplus.gov/spanish/menopause.html"
+      },
+      {
+        "source": "National Institute on Aging (NIH)",
+        "title": "Menopause",
+        "href": "https://www.nia.nih.gov/health/menopause"
+      }
+    ]
+  }
+}

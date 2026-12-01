@@ -1,0 +1,73 @@
+{
+  "id": "mood",
+  "order": 30,
+  "tone": "plum",
+  "article": "estrogen-explained",
+  "showSupplements": false,
+  "en": {
+    "name": "Mood changes & anxiety",
+    "short": "Irritable, anxious, or down, and you don’t know why.",
+    "why": "Estrogen affects the brain chemicals that keep your mood steady. When it rises and falls in perimenopause, many women feel more anxious, irritable, or sad, even if they never did before.",
+    "habits": [
+      "Move your body most days. Even a 20-minute walk helps mood.",
+      "Protect your sleep. Poor sleep makes anxiety worse.",
+      "Tell someone you trust how you’re feeling."
+    ],
+    "natural": [
+      "Omega-3 may help with low mood. Ask your doctor if it makes sense for you."
+    ],
+    "treatment": [
+      "Hormone therapy can help mood in perimenopause.",
+      "Talk therapy and antidepressants are also effective. Asking for help is not weakness."
+    ],
+    "doctor": [
+      "You’ve felt down or lost interest in things for more than two weeks.",
+      "You have any thoughts of hurting yourself. Call or text 988 right away."
+    ],
+    "sources": [
+      {
+        "source": "National Institute of Mental Health",
+        "title": "Depression",
+        "href": "https://www.nimh.nih.gov/health/topics/depression"
+      },
+      {
+        "source": "The Menopause Society",
+        "title": "Menopause information for women",
+        "href": "https://www.menopause.org/for-women"
+      }
+    ]
+  },
+  "es": {
+    "name": "Cambios de ánimo y ansiedad",
+    "short": "Irritable, ansiosa o triste, sin saber por qué.",
+    "why": "El estrógeno afecta las sustancias del cerebro que mantienen estable el ánimo. Cuando sube y baja en la perimenopausia, muchas mujeres se sienten más ansiosas, irritables o tristes, aunque nunca les había pasado.",
+    "habits": [
+      "Mueve el cuerpo casi todos los días. Hasta una caminata de 20 minutos ayuda.",
+      "Cuida tu sueño. Dormir mal empeora la ansiedad.",
+      "Cuéntale a alguien de confianza cómo te sientes."
+    ],
+    "natural": [
+      "El omega-3 puede ayudar con el desánimo. Pregúntale a tu médico si te conviene."
+    ],
+    "treatment": [
+      "La terapia hormonal puede ayudar con el ánimo en la perimenopausia.",
+      "La terapia psicológica y los antidepresivos también funcionan. Pedir ayuda no es debilidad."
+    ],
+    "doctor": [
+      "Llevas más de dos semanas triste o sin ganas de nada.",
+      "Tienes cualquier pensamiento de hacerte daño. Llama o manda mensaje al 988 de inmediato."
+    ],
+    "sources": [
+      {
+        "source": "MedlinePlus en español",
+        "title": "Menopausia",
+        "href": "https://medlineplus.gov/spanish/menopause.html"
+      },
+      {
+        "source": "National Institute of Mental Health",
+        "title": "Depression",
+        "href": "https://www.nimh.nih.gov/health/topics/depression"
+      }
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": "sleep",
+  "order": 20,
+  "tone": "plum",
+  "article": "inflammation",
+  "showSupplements": true,
+  "en": {
+    "name": "Trouble sleeping",
+    "short": "Can’t fall asleep, or waking up at 3 a.m.",
+    "why": "Falling estrogen and progesterone affect sleep directly, and night sweats wake you up. Stress and mood changes at this stage make it harder to fall back asleep.",
+    "habits": [
+      "Go to bed and wake up at the same time, even on weekends.",
+      "Keep the room cool and dark, and put your phone away an hour before bed.",
+      "Avoid caffeine after noon and alcohol close to bedtime."
+    ],
+    "natural": [
+      "Magnesium helps some women relax and sleep better. See the Supplements page for which form to look for."
+    ],
+    "treatment": [
+      "If night sweats are what wake you, treating them often fixes the sleep too.",
+      "Ask about therapy for insomnia (CBT-I). It works well and has no side effects."
+    ],
+    "doctor": [
+      "You’ve slept badly most nights for more than a few weeks.",
+      "You snore loudly or stop breathing in your sleep. That can be sleep apnea, which becomes more common after menopause."
+    ],
+    "sources": [
+      {
+        "source": "National Institute on Aging (NIH)",
+        "title": "Menopause",
+        "href": "https://www.nia.nih.gov/health/menopause"
+      },
+      {
+        "source": "MedlinePlus",
+        "title": "Menopause",
+        "href": "https://medlineplus.gov/menopause.html"
+      }
+    ]
+  },
+  "es": {
+    "name": "Problemas para dormir",
+    "short": "No te puedes dormir, o te despiertas a las 3 de la mañana.",
+    "why": "La baja del estrógeno y la progesterona afecta el sueño directamente, y los sudores nocturnos te despiertan. El estrés y los cambios de ánimo de esta etapa hacen más difícil volver a dormirte.",
+    "habits": [
+      "Acuéstate y levántate a la misma hora, también los fines de semana.",
+      "Mantén el cuarto fresco y oscuro, y deja el celular una hora antes de dormir.",
+      "Evita la cafeína después del mediodía y el alcohol antes de acostarte."
+    ],
+    "natural": [
+      "El magnesio le ayuda a algunas mujeres a relajarse y dormir mejor. En la página de Suplementos te digo qué forma buscar."
+    ],
+    "treatment": [
+      "Si lo que te despierta son los sudores nocturnos, tratarlos casi siempre mejora el sueño.",
+      "Pregunta por la terapia para el insomnio (TCC-I). Funciona muy bien y no tiene efectos secundarios."
+    ],
+    "doctor": [
+      "Llevas varias semanas durmiendo mal casi todas las noches.",
+      "Roncas fuerte o dejas de respirar dormida. Puede ser apnea del sueño, que es más común después de la menopausia."
+    ],
+    "sources": [
+      {
+        "source": "MedlinePlus en español",
+        "title": "Menopausia",
+        "href": "https://medlineplus.gov/spanish/menopause.html"
+      },
+      {
+        "source": "National Institute on Aging (NIH)",
+        "title": "Menopause",
+        "href": "https://www.nia.nih.gov/health/menopause"
+      }
+    ]
+  }
+}

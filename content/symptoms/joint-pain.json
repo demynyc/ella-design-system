@@ -1,0 +1,71 @@
+{
+  "id": "joint-pain",
+  "order": 60,
+  "tone": "sage",
+  "article": "inflammation",
+  "showSupplements": false,
+  "en": {
+    "name": "Joint pain & stiffness",
+    "short": "Aching knees, hands, and shoulders, stiff in the morning.",
+    "why": "Estrogen helps control inflammation and keeps joints and tissues healthy. When it drops, many women feel new aches and stiffness, especially in the morning.",
+    "habits": [
+      "Keep moving. Strength training and walking protect joints.",
+      "Stretch in the morning to ease stiffness.",
+      "Foods that fight inflammation, like fish, olive oil, and vegetables, help."
+    ],
+    "natural": [
+      "Omega-3 and turmeric may ease joint pain. See the Supplements page."
+    ],
+    "treatment": [
+      "Hormone therapy helps joint pain for some women."
+    ],
+    "doctor": [
+      "A joint is red, hot, or swollen.",
+      "The pain keeps you from your daily activities."
+    ],
+    "sources": [
+      {
+        "source": "The Menopause Society",
+        "title": "Menopause information for women",
+        "href": "https://www.menopause.org/for-women"
+      },
+      {
+        "source": "MedlinePlus",
+        "title": "Menopause",
+        "href": "https://medlineplus.gov/menopause.html"
+      }
+    ]
+  },
+  "es": {
+    "name": "Dolor y rigidez en las articulaciones",
+    "short": "Te duelen rodillas, manos y hombros, y amaneces tiesa.",
+    "why": "El estrógeno ayuda a controlar la inflamación y a mantener sanas las articulaciones. Cuando baja, muchas mujeres sienten dolores nuevos y rigidez, sobre todo en la mañana.",
+    "habits": [
+      "Sigue moviéndote. Las pesas y caminar protegen las articulaciones.",
+      "Estírate en la mañana para aflojar la rigidez.",
+      "Los alimentos que bajan la inflamación, como el pescado, el aceite de oliva y las verduras, ayudan."
+    ],
+    "natural": [
+      "El omega-3 y la cúrcuma pueden aliviar el dolor. Ve la página de Suplementos."
+    ],
+    "treatment": [
+      "A algunas mujeres la terapia hormonal les ayuda con el dolor de articulaciones."
+    ],
+    "doctor": [
+      "Una articulación está roja, caliente o hinchada.",
+      "El dolor no te deja hacer tus cosas de todos los días."
+    ],
+    "sources": [
+      {
+        "source": "MedlinePlus en español",
+        "title": "Menopausia",
+        "href": "https://medlineplus.gov/spanish/menopause.html"
+      },
+      {
+        "source": "The Menopause Society",
+        "title": "Menopause information for women",
+        "href": "https://www.menopause.org/for-women"
+      }
+    ]
+  }
+}
