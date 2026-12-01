@@ -1,4 +1,5 @@
-// Dashboard: Settings → Colors & fonts, Contact & booking, Search & sharing.
+// Dashboard: Settings → Colors & fonts (only pickers that visibly change the site;
+// `section` and `accent2` stay in theme.json/theme.mjs but showed no visible effect), Contact & booking, Search & sharing.
 import { bilingual, fileEntry, text, longText, color, select, toggle, group, url } from './_helpers.mjs';
 import { FONTS } from '../../scripts/theme.mjs';
 
@@ -11,14 +12,12 @@ const theme = fileEntry('theme', 'Colors & fonts', 'content/settings/theme.json'
   color('darkText', 'Text on dark bands', 'Should be light so it is easy to read on the dark band color.'),
   color('background', 'Page background'),
   color('surface', 'Raised panels', 'Pop-ups and panels that sit above the page.'),
-  color('section', 'Alternate section background', 'Used to set some sections apart from the page background.'),
   color('card', 'Card background', 'Topic cards, quiz answers and similar boxes.'),
   color('highlightCard', 'Highlighted card background', 'Supplement cards and selected quiz answers.'),
   color('heading', 'Headline color'),
   color('text', 'Body text color'),
   color('muted', 'Secondary text color', 'Small notes, dates and labels.'),
   color('accent', 'Accent color'),
-  color('accent2', 'Second accent color'),
   color('border', 'Borders and dividers'),
   select('headlineFont', 'Headline font', fontOptions(FONTS.display)),
   select('bodyFont', 'Body text font', fontOptions(FONTS.body)),

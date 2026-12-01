@@ -7367,13 +7367,6 @@
               "hint": "Pop-ups and panels that sit above the page."
             },
             {
-              "name": "section",
-              "label": "Alternate section background",
-              "widget": "color",
-              "allowInput": true,
-              "hint": "Used to set some sections apart from the page background."
-            },
-            {
               "name": "card",
               "label": "Card background",
               "widget": "color",
@@ -7409,12 +7402,6 @@
             {
               "name": "accent",
               "label": "Accent color",
-              "widget": "color",
-              "allowInput": true
-            },
-            {
-              "name": "accent2",
-              "label": "Second accent color",
               "widget": "color",
               "allowInput": true
             },
