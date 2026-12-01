@@ -1,0 +1,172 @@
+{
+  "id": "bones-and-estrogen",
+  "order": 40,
+  "categoryKey": "exercise",
+  "tone": "sage",
+  "en": {
+    "title": "Your bones after estrogen.",
+    "lede": "Bone loss accelerates sharply after menopause. Here is the mechanism, and the two things that reliably help.",
+    "readTime": "6 min read",
+    "published": "August 2026",
+    "updated": "August 2026",
+    "takeaways": [
+      "Estrogen keeps bone remodeling in balance. When it drops, the brake on bone breakdown comes off.",
+      "Accelerated bone loss is osteoporosis, and it means higher fracture risk.",
+      "Calcium, vitamin D, and vitamin K2 all play distinct roles in bone health.",
+      "Combine weight-bearing, resistance, balance, and impact work. Consistency beats intensity."
+    ],
+    "references": [
+      {
+        "source": "Bone Health & Osteoporosis Foundation",
+        "title": "Osteoporosis and bone health",
+        "href": "https://www.bonehealthandosteoporosis.org/"
+      },
+      {
+        "source": "NIH Office of Dietary Supplements",
+        "title": "Calcium: Consumer Fact Sheet",
+        "href": "https://ods.od.nih.gov/factsheets/Calcium-Consumer/"
+      },
+      {
+        "source": "NIH Office of Dietary Supplements",
+        "title": "Vitamin D: Consumer Fact Sheet",
+        "href": "https://ods.od.nih.gov/factsheets/VitaminD-Consumer/"
+      },
+      {
+        "source": "NIH Office of Dietary Supplements",
+        "title": "Vitamin K: Consumer Fact Sheet",
+        "href": "https://ods.od.nih.gov/factsheets/VitaminK-Consumer/"
+      },
+      {
+        "source": "U.S. Department of Health and Human Services",
+        "title": "Physical Activity Guidelines for Americans",
+        "href": "https://health.gov/our-work/nutrition-physical-activity/physical-activity-guidelines"
+      }
+    ],
+    "body": [
+      {
+        "kind": "p",
+        "text": "Bone is not static. It is constantly being broken down and rebuilt, in a finely tuned balance. Estrogen is part of what keeps that balance steady."
+      },
+      {
+        "kind": "h2",
+        "text": "What happens when estrogen declines"
+      },
+      {
+        "kind": "p",
+        "text": "When circulating estrogen declines significantly, that balance is severely disrupted. This most commonly happens after menopause, when ovarian function ceases and estrogen production drops sharply. The lack of estrogen removes the brake on osteoclast activity, the cells that break bone down, leading to accelerated bone loss. That condition is called osteoporosis, and it means a higher risk of fractures and breaks."
+      },
+      {
+        "kind": "h2",
+        "text": "Supplements that support bone"
+      },
+      {
+        "kind": "p",
+        "text": "Calcium and vitamin D are crucial for bone health in menopausal and postmenopausal women, for exactly the reason above. Calcium aids in building and maintaining strong bones, while vitamin D improves calcium absorption. Vitamin K2 also plays a role in bone metabolism, helping direct calcium into bone rather than into arteries."
+      },
+      {
+        "kind": "h2",
+        "text": "Exercise that supports bone"
+      },
+      {
+        "kind": "p",
+        "text": "A balanced program combining weight-bearing, resistance, balance, and impact activities is most effective for maintaining and improving bone health during and after menopause. Consistency, gradual progression, and attention to safety are what reduce fracture risk over time."
+      },
+      {
+        "kind": "pull",
+        "text": "“Consistency matters more than intensity. Bone responds to being asked to do something, regularly.”"
+      },
+      {
+        "kind": "ul",
+        "items": [
+          "Weight-bearing: walking, hiking, stair climbing, dancing",
+          "Resistance: bands, dumbbells, bodyweight movements",
+          "Balance: single-leg work, tai chi, yoga",
+          "Impact: light hopping or jumping, if your joints allow it"
+        ]
+      }
+    ]
+  },
+  "es": {
+    "title": "Tus huesos cuando baja el estrógeno.",
+    "lede": "Después de la menopausia los huesos se debilitan mucho más rápido. Aquí te explico por qué, y las dos cosas que sí ayudan.",
+    "readTime": "6 min de lectura",
+    "published": "Agosto 2026",
+    "updated": "Agosto 2026",
+    "takeaways": [
+      "El estrógeno mantiene en equilibrio la forma en que el hueso se renueva. Cuando baja, el hueso se desgasta más rápido de lo que se reconstruye.",
+      "Cuando el hueso se pierde así de rápido se llama osteoporosis, y aumenta el riesgo de fracturas.",
+      "El calcio, la vitamina D y la vitamina K2 cumplen funciones distintas en la salud de los huesos.",
+      "Combina ejercicios con peso, de fuerza, de equilibrio y de impacto. Ser constante importa más que la intensidad."
+    ],
+    "references": [
+      {
+        "source": "Bone Health & Osteoporosis Foundation",
+        "title": "Osteoporosis and bone health",
+        "href": "https://www.bonehealthandosteoporosis.org/"
+      },
+      {
+        "source": "NIH Office of Dietary Supplements",
+        "title": "Calcium: Consumer Fact Sheet",
+        "href": "https://ods.od.nih.gov/factsheets/Calcium-Consumer/"
+      },
+      {
+        "source": "NIH Office of Dietary Supplements",
+        "title": "Vitamin D: Consumer Fact Sheet",
+        "href": "https://ods.od.nih.gov/factsheets/VitaminD-Consumer/"
+      },
+      {
+        "source": "NIH Office of Dietary Supplements",
+        "title": "Vitamin K: Consumer Fact Sheet",
+        "href": "https://ods.od.nih.gov/factsheets/VitaminK-Consumer/"
+      },
+      {
+        "source": "U.S. Department of Health and Human Services",
+        "title": "Physical Activity Guidelines for Americans",
+        "href": "https://health.gov/our-work/nutrition-physical-activity/physical-activity-guidelines"
+      }
+    ],
+    "body": [
+      {
+        "kind": "p",
+        "text": "El hueso no se queda igual. Todo el tiempo se desgasta y se vuelve a formar, en un equilibrio muy delicado. El estrógeno es parte de lo que mantiene ese equilibrio."
+      },
+      {
+        "kind": "h2",
+        "text": "Qué pasa cuando baja el estrógeno"
+      },
+      {
+        "kind": "p",
+        "text": "Cuando el estrógeno baja mucho, ese equilibrio se rompe. Casi siempre pasa después de la menopausia, cuando los ovarios dejan de funcionar y el estrógeno cae de golpe. Sin estrógeno, los osteoclastos, las células que desgastan el hueso, trabajan sin freno, y el hueso se pierde más rápido. Eso se llama osteoporosis, y aumenta el riesgo de fracturas."
+      },
+      {
+        "kind": "h2",
+        "text": "Suplementos para los huesos"
+      },
+      {
+        "kind": "p",
+        "text": "El calcio y la vitamina D son muy importantes para los huesos durante y después de la menopausia, justo por lo que expliqué arriba. El calcio ayuda a formar y mantener huesos fuertes, y la vitamina D ayuda a que el cuerpo absorba el calcio. La vitamina K2 también ayuda, porque manda el calcio a los huesos en vez de a las arterias."
+      },
+      {
+        "kind": "h2",
+        "text": "Ejercicio para los huesos"
+      },
+      {
+        "kind": "p",
+        "text": "Lo que mejor funciona para cuidar y fortalecer los huesos durante y después de la menopausia es una rutina que combine ejercicios con peso, de fuerza, de equilibrio y de impacto. Ser constante, ir subiendo poco a poco y cuidarte de no lastimarte es lo que baja el riesgo de fracturas con el tiempo."
+      },
+      {
+        "kind": "pull",
+        "text": "«Ser constante importa más que la intensidad. El hueso responde cuando le pides que trabaje, una y otra vez.»"
+      },
+      {
+        "kind": "ul",
+        "items": [
+          "Carga: caminar, senderismo, subir escaleras, bailar",
+          "Fuerza: ligas, mancuernas, ejercicios con tu propio peso",
+          "Equilibrio: ejercicios en una pierna, tai chi, yoga",
+          "Impacto: saltos ligeros, si tus articulaciones lo permiten"
+        ]
+      }
+    ]
+  }
+}

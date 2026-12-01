@@ -1,0 +1,144 @@
+{
+  "id": "menopause-vs-perimenopause",
+  "order": 10,
+  "categoryKey": "perimenopause",
+  "tone": "rose",
+  "en": {
+    "title": "Menopause and perimenopause: what’s the difference?",
+    "lede": "These two words get used interchangeably, and they shouldn’t be. Knowing which one you’re in changes what you do about it.",
+    "readTime": "4 min read",
+    "published": "August 2026",
+    "updated": "August 2026",
+    "takeaways": [
+      "Menopause is 12 consecutive months without a period. Everything before that is perimenopause.",
+      "Perimenopause usually happens naturally between 45 and 56, but surgery or chemotherapy can bring it on earlier.",
+      "Symptoms live in perimenopause, because that is where hormones fluctuate.",
+      "Perimenopause is also the window where hormone therapy is safest and most effective to start."
+    ],
+    "references": [
+      {
+        "source": "The Menopause Society",
+        "title": "Menopause information for women",
+        "href": "https://www.menopause.org/for-women"
+      },
+      {
+        "source": "U.S. Office on Women’s Health",
+        "title": "Menopause",
+        "href": "https://www.womenshealth.gov/menopause"
+      },
+      {
+        "source": "National Institute on Aging (NIH)",
+        "title": "What Is Menopause?",
+        "href": "https://www.nia.nih.gov/health/menopause"
+      },
+      {
+        "source": "American College of Obstetricians and Gynecologists",
+        "title": "Women’s Health",
+        "href": "https://www.acog.org/womens-health"
+      }
+    ],
+    "body": [
+      {
+        "kind": "p",
+        "text": "The purpose of this website is to make this journey as easy as possible for you. I have done the research, and I will keep going as new developments come out. If I can help even one person spend less energy on this and more on the rest of her life, it is worth it."
+      },
+      {
+        "kind": "h2",
+        "text": "Menopause"
+      },
+      {
+        "kind": "p",
+        "text": "Menopause is the point when menstruation has stopped for at least 12 consecutive months, because the ovaries are no longer producing estrogen, progesterone, and other hormones. It is a single marker in time, looking backward."
+      },
+      {
+        "kind": "h2",
+        "text": "Perimenopause"
+      },
+      {
+        "kind": "p",
+        "text": "Perimenopause is everything before that. It runs from the onset of significant fluctuations in ovarian function to one year after your final menstrual period. This usually happens naturally between the ages of 45 and 56, but it can also be brought on by surgery or by treatments for other conditions, like chemotherapy."
+      },
+      {
+        "kind": "pull",
+        "text": "“Most women are in perimenopause far longer than they realize, and that is the stretch where the symptoms live.”"
+      },
+      {
+        "kind": "h2",
+        "text": "Why the distinction matters"
+      },
+      {
+        "kind": "p",
+        "text": "Perimenopause is where the fluctuation happens, and fluctuation is what causes symptoms. It is also the window where hormone therapy is most effective and safest to start. If you are having symptoms in your forties and your periods are still coming, you are almost certainly perimenopausal, and that is useful information to walk into an appointment with."
+      }
+    ]
+  },
+  "es": {
+    "title": "Menopausia y perimenopausia: ¿cuál es la diferencia?",
+    "lede": "Mucha gente usa estas dos palabras como si fueran lo mismo, pero no lo son. Saber en cuál estás cambia lo que puedes hacer.",
+    "readTime": "4 min de lectura",
+    "published": "Agosto 2026",
+    "updated": "Agosto 2026",
+    "takeaways": [
+      "La menopausia es cuando llevas 12 meses seguidos sin regla. Todo lo que pasa antes es la perimenopausia.",
+      "La perimenopausia normalmente llega entre los 45 y los 56 años, pero una cirugía o la quimioterapia pueden adelantarla.",
+      "Los síntomas aparecen en la perimenopausia, porque es cuando las hormonas suben y bajan.",
+      "La perimenopausia también es el mejor momento para empezar la terapia hormonal, porque es cuando es más segura y funciona mejor."
+    ],
+    "references": [
+      {
+        "source": "The Menopause Society",
+        "title": "Menopause information for women",
+        "href": "https://www.menopause.org/for-women"
+      },
+      {
+        "source": "U.S. Office on Women’s Health",
+        "title": "Menopause",
+        "href": "https://www.womenshealth.gov/menopause"
+      },
+      {
+        "source": "National Institute on Aging (NIH)",
+        "title": "What Is Menopause?",
+        "href": "https://www.nia.nih.gov/health/menopause"
+      },
+      {
+        "source": "American College of Obstetricians and Gynecologists",
+        "title": "Women’s Health",
+        "href": "https://www.acog.org/womens-health"
+      }
+    ],
+    "body": [
+      {
+        "kind": "p",
+        "text": "Este sitio existe para hacerte este camino lo más fácil posible. Yo ya hice la investigación, y voy a seguir al tanto de lo nuevo que salga. Si logro que aunque sea una mujer gaste menos energía en esto y más en el resto de su vida, vale la pena."
+      },
+      {
+        "kind": "h2",
+        "text": "Menopausia"
+      },
+      {
+        "kind": "p",
+        "text": "La menopausia es cuando ya llevas al menos 12 meses seguidos sin regla, porque los ovarios dejaron de producir estrógeno, progesterona y otras hormonas. Es un solo momento, y solo se sabe mirando hacia atrás."
+      },
+      {
+        "kind": "h2",
+        "text": "Perimenopausia"
+      },
+      {
+        "kind": "p",
+        "text": "La perimenopausia es todo lo que pasa antes. Empieza cuando los ovarios comienzan a cambiar de verdad y termina un año después de tu última regla. Normalmente pasa entre los 45 y los 56 años, pero también la puede provocar una cirugía o el tratamiento de otra enfermedad, como la quimioterapia."
+      },
+      {
+        "kind": "pull",
+        "text": "«Casi todas las mujeres pasan mucho más tiempo en la perimenopausia de lo que creen, y ahí es donde están los síntomas.»"
+      },
+      {
+        "kind": "h2",
+        "text": "Por qué importa la diferencia"
+      },
+      {
+        "kind": "p",
+        "text": "En la perimenopausia las hormonas suben y bajan, y eso es lo que provoca los síntomas. También es el mejor momento para empezar la terapia hormonal, porque es cuando es más segura y funciona mejor. Si tienes síntomas a los cuarenta y todavía te baja la regla, lo más probable es que estés en la perimenopausia, y eso es algo útil para decirle a tu médico."
+      }
+    ]
+  }
+}

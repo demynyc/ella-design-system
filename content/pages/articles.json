@@ -1,0 +1,27 @@
+{
+  "filters": ["perimenopause", "menopause", "nutrition", "exercise", "mental-health"],
+  "en": {
+    "title": "The Library",
+    "all": "All",
+    "read": "Read",
+    "pagination": "Pagination",
+    "previous": "Previous page",
+    "next": "Next page",
+    "pageCount": "Page {page} of {total}",
+    "emptyTitle": "Nothing here yet.",
+    "emptyText": "Jessica is writing about {category}. Check back soon.",
+    "emptyButton": "See all articles"
+  },
+  "es": {
+    "title": "Artículos",
+    "all": "Todos",
+    "read": "Leer",
+    "pagination": "Paginación",
+    "previous": "Página anterior",
+    "next": "Página siguiente",
+    "pageCount": "Página {page} de {total}",
+    "emptyTitle": "Todavía no hay artículos aquí.",
+    "emptyText": "Jessica está escribiendo sobre {category}. Regresa pronto.",
+    "emptyButton": "Ver todos los artículos"
+  }
+}

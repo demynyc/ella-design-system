@@ -1,0 +1,166 @@
+{
+  "id": "inflammation",
+  "order": 20,
+  "categoryKey": "menopause",
+  "tone": "rose",
+  "en": {
+    "title": "Inflammation: the thing I wish someone had explained first.",
+    "lede": "Almost everything that changes in menopause traces back to one mechanism. Understanding it made every other decision easier for me.",
+    "readTime": "6 min read",
+    "published": "August 2026",
+    "updated": "August 2026",
+    "takeaways": [
+      "Inflammation is a normal defense system. It evolved to protect us from infection and injury.",
+      "One of estrogen’s jobs is reducing inflammation, so when estrogen drops, that brake comes off.",
+      "Unchecked inflammation connects heart disease, brain fog, joint pain, GI issues, mood changes, and weight changes.",
+      "Reducing inflammation is the single lens worth organizing your decisions around."
+    ],
+    "references": [
+      {
+        "source": "The Menopause Society",
+        "title": "Menopause information for women",
+        "href": "https://www.menopause.org/for-women"
+      },
+      {
+        "source": "National Institute on Aging (NIH)",
+        "title": "What Is Menopause?",
+        "href": "https://www.nia.nih.gov/health/menopause"
+      },
+      {
+        "source": "American Heart Association",
+        "title": "Menopause and Heart Disease",
+        "href": "https://www.goredforwomen.org/en/know-your-risk/menopause/menopause-and-cardiovascular-risk"
+      },
+      {
+        "source": "U.S. Office on Women’s Health",
+        "title": "Menopause",
+        "href": "https://www.womenshealth.gov/menopause"
+      }
+    ],
+    "body": [
+      {
+        "kind": "p",
+        "text": "Before anything else, I have to talk about inflammation. It is the thread that connects nearly every symptom, and once I understood it, everything else I did made more sense."
+      },
+      {
+        "kind": "h2",
+        "text": "Why we evolved to be inflammatory"
+      },
+      {
+        "kind": "p",
+        "text": "Inflammation is an essential part of our defense system. It evolved to protect us from infection, injury, and toxins. Without it, we would quickly succumb to infections and that would be the end of it. A fever is a good example: it is an inflammatory response, and it helps us fight infection. So inflammation exists for a good reason."
+      },
+      {
+        "kind": "h2",
+        "text": "Where estrogen comes in"
+      },
+      {
+        "kind": "p",
+        "text": "Here is the part that surprised me most. One of estrogen’s roles is reducing inflammation. So imagine what happens when estrogen drops, or stops altogether. The brake comes off."
+      },
+      {
+        "kind": "pull",
+        "text": "“One of estrogen’s jobs is to keep inflammation in check. When estrogen leaves, inflammation stops being managed.”"
+      },
+      {
+        "kind": "h2",
+        "text": "What unchecked inflammation looks like"
+      },
+      {
+        "kind": "ul",
+        "items": [
+          "Heart disease and cardiovascular risk",
+          "Memory fog and difficulty concentrating",
+          "Joint pain and morning stiffness",
+          "Digestive and GI problems",
+          "Mental health changes, anxiety and low mood",
+          "Weight changes that do not respond the way they used to"
+        ]
+      },
+      {
+        "kind": "p",
+        "text": "From day one, my whole approach has been organized around a single question: how do I reduce as much inflammation as possible? Diet, movement, supplements, sleep, and hormone therapy all sit underneath that question. That is the lens I use for everything on this site."
+      }
+    ]
+  },
+  "es": {
+    "title": "Inflamación: lo que me hubiera gustado que alguien me explicara primero.",
+    "lede": "Casi todo lo que cambia en la menopausia tiene que ver con lo mismo. Cuando lo entendí, todas las demás decisiones se me hicieron más fáciles.",
+    "readTime": "6 min de lectura",
+    "published": "Agosto 2026",
+    "updated": "Agosto 2026",
+    "takeaways": [
+      "La inflamación es una defensa normal del cuerpo. Existe para protegernos de infecciones y heridas.",
+      "Una de las funciones del estrógeno es bajar la inflamación. Por eso, cuando el estrógeno baja, la inflamación se queda sin freno.",
+      "La inflamación sin control está detrás de las enfermedades del corazón, la mente nublada, el dolor de articulaciones, los problemas digestivos, el estado de ánimo y el peso.",
+      "Bajar la inflamación es la mejor guía para tomar tus decisiones."
+    ],
+    "references": [
+      {
+        "source": "The Menopause Society",
+        "title": "Menopause information for women",
+        "href": "https://www.menopause.org/for-women"
+      },
+      {
+        "source": "National Institute on Aging (NIH)",
+        "title": "What Is Menopause?",
+        "href": "https://www.nia.nih.gov/health/menopause"
+      },
+      {
+        "source": "American Heart Association",
+        "title": "Menopause and Heart Disease",
+        "href": "https://www.goredforwomen.org/en/know-your-risk/menopause/menopause-and-cardiovascular-risk"
+      },
+      {
+        "source": "U.S. Office on Women’s Health",
+        "title": "Menopause",
+        "href": "https://www.womenshealth.gov/menopause"
+      }
+    ],
+    "body": [
+      {
+        "kind": "p",
+        "text": "Antes que nada, tengo que hablar de la inflamación. Es lo que une casi todos los síntomas, y cuando lo entendí, todo lo demás que hice tuvo más sentido."
+      },
+      {
+        "kind": "h2",
+        "text": "Por qué nuestro cuerpo se inflama"
+      },
+      {
+        "kind": "p",
+        "text": "La inflamación es una parte esencial de las defensas del cuerpo. Existe para protegernos de infecciones, heridas y toxinas. Sin ella, cualquier infección acabaría con nosotros muy rápido. La fiebre es un buen ejemplo: es una reacción inflamatoria que nos ayuda a combatir una infección. O sea, la inflamación existe por una buena razón."
+      },
+      {
+        "kind": "h2",
+        "text": "Qué tiene que ver el estrógeno"
+      },
+      {
+        "kind": "p",
+        "text": "Esta es la parte que más me sorprendió. Una de las funciones del estrógeno es bajar la inflamación. Imagínate lo que pasa cuando el estrógeno baja, o cuando ya no se produce. La inflamación se queda sin freno."
+      },
+      {
+        "kind": "pull",
+        "text": "«Uno de los trabajos del estrógeno es mantener la inflamación bajo control. Cuando el estrógeno se va, la inflamación se descontrola.»"
+      },
+      {
+        "kind": "h2",
+        "text": "Cómo se nota la inflamación sin control"
+      },
+      {
+        "kind": "ul",
+        "items": [
+          "Enfermedades del corazón y más riesgo de infarto",
+          "Mente nublada y problemas para concentrarte",
+          "Dolor articular y rigidez matutina",
+          "Problemas digestivos y gastrointestinales",
+          "Cambios en la salud emocional, ansiedad y desánimo",
+          "Cambios de peso que ya no responden como antes"
+        ]
+      },
+      {
+        "kind": "p",
+        "text": "Desde el primer día, todo lo que hice giró alrededor de una sola pregunta: ¿cómo bajo la inflamación lo más posible? La alimentación, el ejercicio, los suplementos, el sueño y la terapia hormonal salen de esa pregunta. Es la guía que uso para todo en este sitio."
+      }
+    ]
+  }
+}

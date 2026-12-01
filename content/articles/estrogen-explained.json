@@ -1,0 +1,136 @@
+{
+  "id": "estrogen-explained",
+  "order": 30,
+  "categoryKey": "menopause",
+  "tone": "plum",
+  "en": {
+    "title": "Estrogen: what it actually does.",
+    "lede": "Most of us learned estrogen was about reproduction. It is doing far more than that, which is why losing it affects so much.",
+    "readTime": "5 min read",
+    "published": "August 2026",
+    "updated": "August 2026",
+    "takeaways": [
+      "Estrogen is not only about reproduction. It supports bone, heart, and brain health, plus mood regulation.",
+      "It also has an anti-inflammatory role, which is why losing it affects so many systems at once.",
+      "In perimenopause levels fluctuate; in menopause the ovaries stop producing it.",
+      "This is why symptoms feel scattered and unrelated. They are related."
+    ],
+    "references": [
+      {
+        "source": "National Institute on Aging (NIH)",
+        "title": "What Is Menopause?",
+        "href": "https://www.nia.nih.gov/health/menopause"
+      },
+      {
+        "source": "The Menopause Society",
+        "title": "Menopause information for women",
+        "href": "https://www.menopause.org/for-women"
+      },
+      {
+        "source": "U.S. Office on Women’s Health",
+        "title": "Menopause",
+        "href": "https://www.womenshealth.gov/menopause"
+      },
+      {
+        "source": "Bone Health & Osteoporosis Foundation",
+        "title": "Osteoporosis and bone health",
+        "href": "https://www.bonehealthandosteoporosis.org/"
+      }
+    ],
+    "body": [
+      {
+        "kind": "p",
+        "text": "Estrogen is a hormone produced in the ovaries, primarily known for its role in regulating the female reproductive system. That is the version most of us were taught, and it is incomplete."
+      },
+      {
+        "kind": "h2",
+        "text": "The jobs nobody mentions"
+      },
+      {
+        "kind": "p",
+        "text": "Estrogen is key for bone health, heart health, and brain health, as well as mood regulation. And, as covered elsewhere on this site, it reduces inflammation."
+      },
+      {
+        "kind": "h2",
+        "text": "So what happens when it declines"
+      },
+      {
+        "kind": "p",
+        "text": "During perimenopause, levels start decreasing and fluctuating. In menopause, the ovaries stop producing estrogen altogether. All of those important functions, the ones above, become chaotic. Inflammation takes over."
+      },
+      {
+        "kind": "pull",
+        "text": "“It is not that one system breaks. It is that the hormone quietly supporting several systems at once is no longer there.”"
+      },
+      {
+        "kind": "p",
+        "text": "This is why menopause symptoms feel so scattered and so hard to explain to a doctor in a ten-minute visit. Joint pain, brain fog, a racing heart, and low mood do not sound related. They are."
+      }
+    ]
+  },
+  "es": {
+    "title": "Estrógeno: lo que de verdad hace.",
+    "lede": "A casi todas nos enseñaron que el estrógeno solo tiene que ver con tener hijos. Hace mucho más que eso, y por eso perderlo nos afecta tanto.",
+    "readTime": "5 min de lectura",
+    "published": "Agosto 2026",
+    "updated": "Agosto 2026",
+    "takeaways": [
+      "El estrógeno no solo tiene que ver con tener hijos. También cuida los huesos, el corazón, el cerebro y el estado de ánimo.",
+      "También baja la inflamación, y por eso perderlo afecta tantas partes del cuerpo al mismo tiempo.",
+      "En la perimenopausia los niveles suben y bajan; en la menopausia los ovarios dejan de producirlo.",
+      "Por eso los síntomas parecen no tener nada que ver entre sí. Pero sí tienen que ver."
+    ],
+    "references": [
+      {
+        "source": "National Institute on Aging (NIH)",
+        "title": "What Is Menopause?",
+        "href": "https://www.nia.nih.gov/health/menopause"
+      },
+      {
+        "source": "The Menopause Society",
+        "title": "Menopause information for women",
+        "href": "https://www.menopause.org/for-women"
+      },
+      {
+        "source": "U.S. Office on Women’s Health",
+        "title": "Menopause",
+        "href": "https://www.womenshealth.gov/menopause"
+      },
+      {
+        "source": "Bone Health & Osteoporosis Foundation",
+        "title": "Osteoporosis and bone health",
+        "href": "https://www.bonehealthandosteoporosis.org/"
+      }
+    ],
+    "body": [
+      {
+        "kind": "p",
+        "text": "El estrógeno es una hormona que se produce en los ovarios, y es conocida sobre todo por regular el sistema reproductivo. Esa es la versión que nos enseñaron, y está incompleta."
+      },
+      {
+        "kind": "h2",
+        "text": "Lo que nadie te dice"
+      },
+      {
+        "kind": "p",
+        "text": "El estrógeno es clave para la salud de los huesos, del corazón y del cerebro, y también para el estado de ánimo. Y, como explico en otra parte del sitio, baja la inflamación."
+      },
+      {
+        "kind": "h2",
+        "text": "Qué pasa cuando baja"
+      },
+      {
+        "kind": "p",
+        "text": "En la perimenopausia los niveles empiezan a bajar y a subir sin control. En la menopausia, los ovarios dejan de producir estrógeno por completo. Todas esas funciones importantes se desordenan, y la inflamación toma el control."
+      },
+      {
+        "kind": "pull",
+        "text": "«No es que algo en tu cuerpo se descomponga. Es que la hormona que sostenía varias cosas a la vez ya no está.»"
+      },
+      {
+        "kind": "p",
+        "text": "Por eso los síntomas de la menopausia parecen tan sueltos y son tan difíciles de explicar en una cita de diez minutos. El dolor de articulaciones, la mente nublada, las palpitaciones y el desánimo no parecen tener relación. Pero sí la tienen."
+      }
+    ]
+  }
+}
