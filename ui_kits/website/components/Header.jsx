@@ -72,24 +72,44 @@ function blockText(b) {
   return out;
 }
 
+// A menu or footer link from the dashboard goes to a site page (`page`) or,
+// when `url` is set, to an outside address in a new tab.
+function ellaNavLinkProps(link, lang, onPage) {
+  if (link && link.url) return { href: link.url, target: '_blank', rel: 'noopener noreferrer' };
+  return {
+    href: window.ellaHref ? window.ellaHref(lang, link.page) : '#',
+    onClick: (e) => { e.preventDefault(); onPage(link.page); },
+  };
+}
+window.ellaNavLinkProps = ellaNavLinkProps;
+
+// Fills {name} placeholders in a dashboard phrase.
+function ellaFill(s, vars) {
+  return String(s || '').replace(/\{(\w+)\}/g, (m, k) => (k in vars ? vars[k] : m));
+}
+
+// Words, menu links and search labels: content/settings/navigation.json
+// (dashboard: Settings → Menu & footer).
 export function Header({ lang, setLang, route, setRoute, goToCategory, openArticle, openSymptom }) {
-  const t = useT(lang);
   const isEs = lang === 'es';
+  const NAV = ellaContent('settings.navigation') || {};
+  const c = ellaContent('settings.navigation', lang);
+  const S = c.search || {};
+  const tabs = S.tabs || {};
+  const groupLbl = S.groups || {};
   const [scrolled, setScrolled] = React.useState(false);
   const [searchOpen, setSearchOpen] = React.useState(false);
   const [menuOpen, setMenuOpen] = React.useState(false);
   const [scope, setScope] = React.useState('all');
   const dropRef = React.useRef(null);
   const SCOPES = [
-    { id: 'all',         label: isEs ? 'Todo' : 'All' },
-    { id: 'articles',    label: isEs ? 'Artículos' : 'Articles' },
-    { id: 'syms',        label: isEs ? 'Síntomas' : 'Symptoms' },
-    { id: 'supps',       label: isEs ? 'Suplementos' : 'Supplements' },
-    { id: 'gloss',       label: isEs ? 'Glosario' : 'Glossary' },
+    { id: 'all',         label: tabs.all },
+    { id: 'articles',    label: tabs.articles },
+    { id: 'syms',        label: tabs.symptoms },
+    { id: 'supps',       label: tabs.supplements },
+    { id: 'gloss',       label: tabs.glossary },
   ];
-  const SUGGEST = isEs
-    ? ['Sofocos', 'Insomnio', 'Vitamina D', 'Magnesio', 'Niebla mental', 'Proteína']
-    : ['Hot flashes', 'Sleep', 'Vitamin D', 'Magnesium', 'Brain fog', 'Protein'];
+  const SUGGEST = S.suggestions || [];
   const show = (k) => scope === 'all' || scope === k;
   React.useEffect(() => { setMenuOpen(false); }, [route, lang]);
   React.useEffect(() => {
@@ -103,25 +123,7 @@ export function Header({ lang, setLang, route, setRoute, goToCategory, openArtic
   const searchRef = React.useRef(null);
 
   // Pages are searchable alongside articles so "supplements" finds the hub.
-  const PAGES = isEs ? [
-    { label:'Suplementos', route:'supplements', blurb:'Los que investigué para mí, y qué buscar en la etiqueta.' },
-    { label:'Recursos',    route:'resources',   blurb:'Fuentes confiables para leer más.' },
-    { label:'Artículos',   route:'articles',    blurb:'Todos los artículos.' },
-    { label:'Nutrición',   route:'nutrition',   blurb:'Alimentación y movimiento en esta etapa.' },
-    { label:'Glosario',    route:'glossary',    blurb:'Términos médicos en español y en inglés.' },
-    { label:'Cuándo ir al médico', route:'urgent', blurb:'Síntomas que no pueden esperar.' },
-    { label:'Atención de bajo costo', route:'budget', blurb:'Centros de salud, medicinas más baratas y seguro.' },
-    { label:'Privacidad',  route:'privacy',     blurb:'Qué datos guardamos y cuáles no.' },
-  ] : [
-    { label:'Supplements', route:'supplements', blurb:'The ones I researched for myself, and the form to look for on the label.' },
-    { label:'Resources',   route:'resources',   blurb:'Sources worth trusting when you want to read further.' },
-    { label:'Articles',    route:'articles',    blurb:'The full library.' },
-    { label:'Nutrition',   route:'nutrition',   blurb:'Food and movement at this stage.' },
-    { label:'Glossary',    route:'glossary',    blurb:'Medical terms in Spanish and English.' },
-    { label:'When to see a doctor', route:'urgent', blurb:'Symptoms that can’t wait.' },
-    { label:'Care on a budget', route:'budget', blurb:'Health centers, cheaper prescriptions, and insurance.' },
-    { label:'Privacy',     route:'privacy',     blurb:'What we keep, and what we don’t.' },
-  ];
+  const PAGES = (S.pages || []).map((p) => ({ label: p.label || '', route: p.page, blurb: p.blurb || '' }));
 
   // ---- Search: matches words anywhere (titles, body, supplements, glossary), accent-insensitive ----
   const fold = (s) => (s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
@@ -206,7 +208,7 @@ export function Header({ lang, setLang, route, setRoute, goToCategory, openArtic
   }, [q, lang, related]);
 
   const hasQuery = term.length >= 2;
-  const relLabel = (via) => via ? (isEs ? 'Relacionado · habla de «' + via + '»' : 'Related · mentions “' + via + '”') : null;
+  const relLabel = (via) => via ? ellaFill(S.relatedLabel, { word: via }) : null;
   const total = results.articles.length + results.syms.length + results.supps.length + results.gloss.length + results.pages.length;
 
   function goSupplement() { closeSearch(); setRoute('supplements'); window.scrollTo({ top: 0 }); }
@@ -249,13 +251,7 @@ export function Header({ lang, setLang, route, setRoute, goToCategory, openArtic
   // Top-bar sections. Only routes with real content ship here, so no nav
   // item can land on an empty page. Nutrition and Mental Health return
   // once Jessica has articles in those categories.
-  const items = [
-    { id: 'home',        label: isEs ? 'Inicio'     : 'Home',           route: 'home' },
-    { id: 'symptoms',    label: isEs ? 'Síntomas'   : 'Symptoms',       route: 'symptoms' },
-    { id: 'articles',    label: isEs ? 'Artículos'  : 'Articles',       route: 'articles' },
-    { id: 'supplements', label: t('nav_supplements'),                   route: 'supplements' },
-    { id: 'resources',   label: isEs ? 'Recursos'   : 'Resources',      route: 'resources' },
-  ];
+  const items = (c.menu || []).map((m, i) => ({ id: i + ':' + (m.url || m.page), label: m.label, route: m.page, url: m.url }));
 
   function handleNav(it) {
     if (it.route === 'symptoms' && openSymptom) { openSymptom(null); return; }
@@ -274,17 +270,16 @@ export function Header({ lang, setLang, route, setRoute, goToCategory, openArtic
         >
           <LogoMarkSvg size={34} color="#b48399" center="#5a3d4c" />
           <span className="ella-logo-text">
-            <span className="ella-logo-word">Ella</span>
-            <span className="ella-logo-by">Jessica Zavala</span>
+            <span className="ella-logo-word">{NAV.brandName}</span>
+            <span className="ella-logo-by">{NAV.byline}</span>
           </span>
         </a>
         <nav className="ella-nav" aria-label="Primary">
           {items.map((it) => (
             <a
               key={it.id}
-              href={(window.ellaHref ? window.ellaHref(lang, it.route) : '#')}
-              className={'ella-navlink' + (route === it.route && !it.category ? ' is-active' : '')}
-              onClick={(e) => { e.preventDefault(); handleNav(it); }}
+              {...ellaNavLinkProps(it.url ? it : { page: it.route }, lang, () => handleNav(it))}
+              className={'ella-navlink' + (!it.url && route === it.route && !it.category ? ' is-active' : '')}
             >{it.label}</a>
           ))}
         </nav>
@@ -301,14 +296,14 @@ export function Header({ lang, setLang, route, setRoute, goToCategory, openArtic
                 const first = dropRef.current && dropRef.current.querySelector('.ella-search-hit');
                 if (first) { e.preventDefault(); first.click(); }
               }}
-              placeholder={isEs ? 'Busca síntomas, artículos, suplementos…' : 'Search symptoms, articles, supplements…'}
-              aria-label={isEs ? 'Buscar' : 'Search'}
+              placeholder={S.placeholder}
+              aria-label={S.buttonLabel}
               tabIndex={searchOpen ? 0 : -1}
             />
             <button
               type="button"
               className="ella-iconbtn"
-              aria-label={isEs ? 'Buscar' : 'Search'}
+              aria-label={S.buttonLabel}
               aria-expanded={searchOpen}
               onClick={() => { if (searchOpen) closeSearch(); else setSearchOpen(true); }}
             >
@@ -327,7 +322,7 @@ export function Header({ lang, setLang, route, setRoute, goToCategory, openArtic
                 </div>
                 {!hasQuery && (
                   <div className="ella-search-start">
-                    <p>{isEs ? 'Empieza a escribir para buscar.' : 'Start typing to search.'}</p>
+                    <p>{S.startHint}</p>
                     <div className="ella-search-suggest">
                       {SUGGEST.map((w) => (
                         <button key={w} type="button" onMouseDown={(e) => e.preventDefault()}
@@ -338,25 +333,25 @@ export function Header({ lang, setLang, route, setRoute, goToCategory, openArtic
                 )}
                 {hasQuery && (scope === 'all' ? total : (results[scope] || []).length) === 0 && (
                   <p className="ella-search-empty">
-                    {isEs ? 'Todavía no hay nada sobre «' : 'Nothing yet for “'}{q.trim()}{isEs ? '».' : '.”'}
+                    {ellaFill(S.noResults, { query: q.trim() })}
                   </p>
                 )}
                 {hasQuery && related.length > 0 && (
                   <p className="ella-search-related">
-                    {isEs ? 'También buscamos temas relacionados: ' : 'Also showing related topics: '}
+                    {S.relatedIntro + ' '}
                     {related.slice(0, 5).join(', ')}
                   </p>
                 )}
                 {hasQuery && show('articles') && results.articles.length > 0 && (
                   <div className="ella-search-group">
-                    <span className="ella-search-group-lbl">{isEs ? 'ARTÍCULOS' : 'ARTICLES'}</span>
+                    <span className="ella-search-group-lbl">{groupLbl.articles}</span>
                     {results.articles.map(({ a, snip, count, via }) => (
                       <button key={a.id} type="button" className="ella-search-hit" onClick={() => goArticle(a.id)}>
                         <span className="ella-search-hit-title">{hl(a.title)}</span>
                         {snip ? <span className="ella-search-hit-snip">{hl(snip)}</span> : null}
                         <span className="ella-search-hit-meta">
                           {a.category} · {a.readTime}
-                          {!via && count > 1 ? (isEs ? ' · aparece ' + count + ' veces' : ' · ' + count + ' mentions') : ''}
+                          {!via && count > 1 ? ' · ' + ellaFill(S.mentions, { count }) : ''}
                         </span>
                         {via ? <span className="ella-search-hit-rel">{relLabel(via)}</span> : null}
                       </button>
@@ -365,7 +360,7 @@ export function Header({ lang, setLang, route, setRoute, goToCategory, openArtic
                 )}
                 {hasQuery && show('syms') && results.syms.length > 0 && (
                   <div className="ella-search-group">
-                    <span className="ella-search-group-lbl">{isEs ? 'SÍNTOMAS' : 'SYMPTOMS'}</span>
+                    <span className="ella-search-group-lbl">{groupLbl.symptoms}</span>
                     {results.syms.map(({ x, snip, via }) => (
                       <button key={x.id} type="button" className="ella-search-hit" onClick={() => { closeSearch(); if (openSymptom) openSymptom(x.id); }}>
                         <span className="ella-search-hit-title">{hl(x.name)}</span>
@@ -377,7 +372,7 @@ export function Header({ lang, setLang, route, setRoute, goToCategory, openArtic
                 )}
                 {hasQuery && show('supps') && results.supps.length > 0 && (
                   <div className="ella-search-group">
-                    <span className="ella-search-group-lbl">{isEs ? 'SUPLEMENTOS' : 'SUPPLEMENTS'}</span>
+                    <span className="ella-search-group-lbl">{groupLbl.supplements}</span>
                     {results.supps.map(({ s, snip, via }) => (
                       <button key={s.name} type="button" className="ella-search-hit" onClick={goSupplement}>
                         <span className="ella-search-hit-title">{hl(s.name)}</span>
@@ -389,7 +384,7 @@ export function Header({ lang, setLang, route, setRoute, goToCategory, openArtic
                 )}
                 {hasQuery && show('gloss') && results.gloss.length > 0 && (
                   <div className="ella-search-group">
-                    <span className="ella-search-group-lbl">{isEs ? 'GLOSARIO' : 'GLOSSARY'}</span>
+                    <span className="ella-search-group-lbl">{groupLbl.glossary}</span>
                     {results.gloss.map((r) => (
                       <button key={r[1]} type="button" className="ella-search-hit" onClick={goGlossary}>
                         <span className="ella-search-hit-title">{hl(r[1])} <span className="ella-search-hit-en">· {hl(r[2])}</span></span>
@@ -400,7 +395,7 @@ export function Header({ lang, setLang, route, setRoute, goToCategory, openArtic
                 )}
                 {hasQuery && scope === 'all' && results.pages.length > 0 && (
                   <div className="ella-search-group">
-                    <span className="ella-search-group-lbl">{isEs ? 'PÁGINAS' : 'PAGES'}</span>
+                    <span className="ella-search-group-lbl">{groupLbl.pages}</span>
                     {results.pages.map((p) => (
                       <button key={p.route} type="button" className="ella-search-hit" onClick={() => goPage(p.route)}>
                         <span className="ella-search-hit-title">{hl(p.label)}</span>
@@ -410,8 +405,8 @@ export function Header({ lang, setLang, route, setRoute, goToCategory, openArtic
                   </div>
                 )}
                 <div className="ella-search-foot">
-                  <span><kbd>↵</kbd> {isEs ? 'abrir' : 'open'}</span>
-                  <span><kbd>Esc</kbd> {isEs ? 'cerrar' : 'close'}</span>
+                  <span><kbd>↵</kbd> {S.openHint}</span>
+                  <span><kbd>Esc</kbd> {S.closeHint}</span>
                 </div>
               </div>
             )}
@@ -421,12 +416,12 @@ export function Header({ lang, setLang, route, setRoute, goToCategory, openArtic
             target="_blank"
             rel="noopener noreferrer"
             className="ella-btn ella-btn-primary ella-header-book"
-          >{isEs ? 'Haz una cita' : 'Book a call'}</a>
+          >{c.bookButton}</a>
           <LangToggle lang={lang} setLang={setLang} />
           <button
             type="button"
             className="ella-iconbtn ella-menu-btn"
-            aria-label={isEs ? 'Menú' : 'Menu'}
+            aria-label={c.menuButton}
             aria-expanded={menuOpen}
             onClick={() => { setSearchOpen(false); setMenuOpen((v) => !v); }}
           >
@@ -446,16 +441,18 @@ export function Header({ lang, setLang, route, setRoute, goToCategory, openArtic
           articles: cats.map((ct) => ({ key: ct, label: ct, href: window.ellaHref ? window.ellaHref(lang, 'articles') : '#', fn: () => goToCategory('articles', ct) })),
         };
         return (
-          <div className="ella-mobile-menu" role="dialog" aria-label={isEs ? 'Menú' : 'Menu'}>
+          <div className="ella-mobile-menu" role="dialog" aria-label={c.menuButton}>
             <nav>
               {items.map((it) => (
                 <div key={it.id} className="ella-mm-group">
-                  <a href={(window.ellaHref ? window.ellaHref(lang, it.route) : '#')} className={'ella-mm-top' + (route === it.route ? ' is-active' : '')} onClick={go(() => handleNav(it))}>
+                  {it.url
+                    ? <a {...ellaNavLinkProps(it, lang, () => {})} className="ella-mm-top">{it.label}</a>
+                    : <a href={(window.ellaHref ? window.ellaHref(lang, it.route) : '#')} className={'ella-mm-top' + (route === it.route ? ' is-active' : '')} onClick={go(() => handleNav(it))}>
                     {it.label}
-                  </a>
-                  {subs[it.id] && subs[it.id].length > 0 && (
+                  </a>}
+                  {!it.url && subs[it.route] && subs[it.route].length > 0 && (
                     <div className="ella-mm-subs">
-                      {subs[it.id].map((sb) => (
+                      {subs[it.route].map((sb) => (
                         <a key={sb.key} href={sb.href || '#'} onClick={go(sb.fn)}>{sb.label}</a>
                       ))}
                     </div>
@@ -464,7 +461,7 @@ export function Header({ lang, setLang, route, setRoute, goToCategory, openArtic
               ))}
             </nav>
             <a className="ella-btn ella-btn-primary ella-mobile-menu-book" href={(window.ELLA_LINKS && window.ELLA_LINKS.booking) || '#'} target="_blank" rel="noopener noreferrer">
-              {isEs ? 'Haz una cita' : 'Book a call'}
+              {c.bookButton}
             </a>
           </div>
         );
