@@ -1,0 +1,19 @@
+{
+  "backend": {
+    "name": "github",
+    "repo": "demynyc/ella-design-system",
+    "branch": "main",
+    "commit_messages": {
+      "create": "Dashboard: add {{collection}} \"{{slug}}\"",
+      "update": "Dashboard: update {{collection}} \"{{slug}}\"",
+      "delete": "Dashboard: delete {{collection}} \"{{slug}}\"",
+      "uploadMedia": "Dashboard: upload \"{{path}}\"",
+      "deleteMedia": "Dashboard: delete \"{{path}}\""
+    }
+  },
+  "publish_mode": "simple",
+  "media_folder": "ui_kits/website/assets/uploads",
+  "public_folder": "assets/uploads",
+  "logo_url": "../assets/favicon.svg",
+  "slug": { "encoding": "ascii", "clean_accents": true, "sanitize_replacement": "-" }
+}

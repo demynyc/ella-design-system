@@ -1,0 +1,9 @@
+{
+  "categories": [
+    { "key": "perimenopause", "en": "Perimenopause", "es": "Perimenopausia" },
+    { "key": "menopause", "en": "Menopause", "es": "Menopausia" },
+    { "key": "exercise", "en": "Exercise", "es": "Ejercicio" },
+    { "key": "nutrition", "en": "Nutrition", "es": "Nutrición" },
+    { "key": "mental-health", "en": "Mental Health", "es": "Salud mental" }
+  ]
+}

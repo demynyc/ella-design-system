@@ -38,6 +38,8 @@
     </svg>
   </template>
   <div id="root"></div>
+  <!-- Site content (content/ at the repo root). Regenerate with `npm run content`. -->
+  <script src="content.js"></script>
 
   <!-- Module loader: fetches each file, transforms JSX + any `export` syntax via
        Babel's CommonJS plugin, runs it, and mirrors its exports onto window. This
@@ -62,6 +64,7 @@
     }
     async function boot() {
       const files = [
+        'components/content.jsx',
         'tweaks-panel.jsx',
         'components/i18n.jsx',
         'components/Icons.jsx',
@@ -69,6 +72,7 @@
         'components/Photo.jsx',
         'components/Header.jsx',
         'components/Footer.jsx',
+        'components/Blocks.jsx',
         'screens/articleData.jsx',
         'screens/Homepage.jsx',
         'screens/AwarenessQuiz.jsx',

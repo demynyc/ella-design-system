@@ -15,46 +15,32 @@
 // Edit the site in ui_kits/website/ as before, then run the build.
 
 import { readFile, writeFile, mkdir, rm, cp, readdir } from 'node:fs/promises';
-import { join, dirname, relative, sep } from 'node:path';
+import { join, dirname, relative, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { transform } from 'esbuild';
 import { JSDOM, VirtualConsole } from 'jsdom';
+import { loadContent, contentScript } from './content.mjs';
+import { themeCss, googleFontsUrl } from './theme.mjs';
+import { buildAdmin } from './admin.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SRC = join(ROOT, 'ui_kits', 'website');
-const OUT = join(ROOT, 'docs');
+const OUT = process.env.ELLA_OUT ? resolve(ROOT, process.env.ELLA_OUT) : join(ROOT, 'docs');
 const config = JSON.parse(await readFile(join(ROOT, 'site.config.json'), 'utf8'));
+// Everything Jessica edits in the dashboard (content/, see scripts/content.mjs).
+const CONTENT = await loadContent();
+const THEME = CONTENT.settings.theme;
 
 // Where the site lives on the web. Canonical and sharing links are built from this.
 const SITE_ORIGIN = config.useCustomDomain ? 'https://' + config.customDomain : config.githubPagesUrl.replace(/\/$/, '');
 const SITE_BASE = config.useCustomDomain ? '/' : new URL(config.githubPagesUrl).pathname.replace(/\/?$/, '/');
 const LANGS = ['en', 'es'];
-const GOOGLE_FONTS = 'https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Nunito:ital,wght@0,300..900;1,300..900&display=swap';
+const GOOGLE_FONTS = googleFontsUrl(THEME);
 
-const PAGES = {
-  home:        { en: ['Ella Bienestar · Menopause information in English and Spanish', 'Clear, cited information about perimenopause and menopause, in English and Spanish: symptoms, supplements, nutrition, and what helps.'],
-                 es: ['Ella Bienestar · Información sobre la menopausia en español e inglés', 'Información clara y con fuentes sobre la perimenopausia y la menopausia, en español e inglés: síntomas, suplementos, nutrición y qué ayuda.'] },
-  articles:    { en: ['Articles', 'Every Ella article on perimenopause, menopause, exercise and hormone therapy, in plain language with sources.'],
-                 es: ['Artículos', 'Todos los artículos de Ella sobre perimenopausia, menopausia, ejercicio y terapia hormonal, en palabras claras y con fuentes.'] },
-  nutrition:   { en: ['Nutrition', 'Food and movement at this stage of life: what helps during perimenopause and menopause.'],
-                 es: ['Nutrición', 'Alimentación y movimiento en esta etapa: qué ayuda durante la perimenopausia y la menopausia.'] },
-  supplements: { en: ['Supplements', 'The supplements worth knowing about during menopause: what each does, the food to get it from first, and the form to look for.'],
-                 es: ['Suplementos', 'Los suplementos que vale la pena conocer en la menopausia: para qué sirve cada uno, de qué alimento sacarlo y qué forma buscar.'] },
-  resources:   { en: ['Resources', 'Trusted outside sources on menopause, in English and Spanish.'],
-                 es: ['Recursos', 'Fuentes confiables sobre la menopausia, en español y en inglés.'] },
-  quiz:        { en: ['Personal check-in', 'Five questions about your stage and symptoms. At the end you will know what to read first.'],
-                 es: ['Cuestionario personal', 'Cinco preguntas sobre tu etapa y tus síntomas. Al final sabrás por dónde empezar a leer.'] },
-  privacy:     { en: ['Privacy', 'What Ella keeps, and what it does not, in plain terms.'],
-                 es: ['Privacidad', 'Qué guarda Ella y qué no, en pocas palabras.'] },
-  glossary:    { en: ['Spanish–English glossary', 'Menopause terms and phrases in Spanish and English, to use at the doctor.'],
-                 es: ['Glosario español–inglés', 'Términos y frases sobre la menopausia en español e inglés, para usar con tu médico.'] },
-  symptoms:    { en: ['Symptoms', 'Common menopause symptoms: why they happen, what helps, and when to see a doctor.'],
-                 es: ['Síntomas', 'Síntomas comunes de la menopausia: por qué pasan, qué ayuda y cuándo ir al médico.'] },
-  urgent:      { en: ['When to see a doctor', 'Symptoms during menopause that need care right away.'],
-                 es: ['Cuándo ir al médico', 'Síntomas en la menopausia que necesitan atención de inmediato.'] },
-  budget:      { en: ['Care on a budget', 'Low-cost menopause care: community health centers, cheaper prescriptions, insurance and interpreters.'],
-                 es: ['Atención de bajo costo', 'Atención de bajo costo para la menopausia: centros de salud, medicinas más baratas, seguro e intérpretes.'] },
-};
+// Page titles and descriptions for search engines and sharing previews (dashboard: Settings → Search & sharing).
+const SEO = CONTENT.settings.seo;
+const PAGES = Object.fromEntries(Object.keys(SEO.en).map((route) =>
+  [route, Object.fromEntries(LANGS.map((l) => { const x = (SEO[l] && SEO[l][route]) || SEO.en[route]; return [l, [x.title, x.description]]; }))]));
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const clip = (s, n = 158) => { s = String(s).replace(/\s+/g, ' ').trim(); return s.length <= n ? s : s.slice(0, n - 1).replace(/\s+\S*$/, '') + '…'; };
@@ -68,13 +54,14 @@ async function main() {
   const tokens = (await readFile(join(ROOT, 'colors_and_type.css'), 'utf8')).replace(/@import[^;]+;/g, '');
   const fontVars = (await readFile(join(ROOT, 'fonts', 'fonts.css'), 'utf8')).replace(/@import[^;]+;/g, '');
   const site = (await readFile(join(SRC, 'style.css'), 'utf8')).replace(/@import[^;]+;/g, '');
-  const css = await transform(fontVars + tokens + site, { loader: 'css', minify: true });
+  const css = await transform(fontVars + tokens + site + themeCss(THEME), { loader: 'css', minify: true });
   await writeFile(join(OUT, 'site.css'), css.code);
 
   // ---- 2. Script: compile every JSX file in the order index.html loads them
   const indexHtml = await readFile(join(SRC, 'index.html'), 'utf8');
   const files = [...indexHtml.matchAll(/'((?:components|screens)\/[\w.-]+\.jsx|[\w.-]+\.jsx)'/g)].map((m) => m[1]);
-  let bundle = '';
+  // Content first, so every component can read window.ELLA_CONTENT as it loads.
+  let bundle = contentScript(CONTENT);
   for (const f of files) {
     const code = await readFile(join(SRC, f), 'utf8');
     const out = await transform(code, { loader: 'jsx', format: 'cjs', jsx: 'transform', jsxFactory: 'React.createElement', jsxFragment: 'React.Fragment', sourcefile: f });
@@ -94,6 +81,8 @@ async function main() {
   await cp(join(ROOT, 'node_modules/react/umd/react.production.min.js'), join(OUT, 'vendor/react.production.min.js'));
   await cp(join(ROOT, 'node_modules/react-dom/umd/react-dom.production.min.js'), join(OUT, 'vendor/react-dom.production.min.js'));
   await writeFile(join(OUT, '.nojekyll'), '');
+  // The editing dashboard, served at /admin/.
+  await buildAdmin(join(OUT, 'admin'), config);
 
   // ---- 4. Find every page (articles and symptoms come from the site's own data)
   const vendor = [
@@ -174,7 +163,7 @@ function pageHtml({ lang, relBase, title, desc, canonicalPath, alternates, type 
   ${url ? `<script type="application/ld+json">${JSON.stringify(structuredData({ lang, title, desc, url, image, type })).replace(/</g, '\\u003c')}</script>` : ''}
   <meta property="og:locale" content="${lang === 'es' ? 'es_US' : 'en_US'}">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="theme-color" content="#fbf8f5">
+  <meta name="theme-color" content="${esc(THEME.background)}">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -268,6 +257,8 @@ async function renderPage(path, vendor, appJs) {
   const errors = [];
   const vc = new VirtualConsole();
   vc.on('error', (...a) => errors.push(a.map(String).join(' ')));
+  // A component asked for content that is not in content/: fail the build instead of shipping a hole.
+  vc.on('warn', (...a) => { const m = a.map(String).join(' '); if (m.startsWith('[ella]')) errors.push(m); });
   vc.on('jsdomError', (e) => errors.push(String(e && e.message || e)));
   const dom = new JSDOM('<!doctype html><html><head></head><body><div id="root"></div></body></html>',
     { url: 'http://localhost/' + path, runScripts: 'outside-only', pretendToBeVisual: true, virtualConsole: vc });

@@ -1,0 +1,94 @@
+{
+  "en": {
+    "home": {
+      "title": "Ella Bienestar · Menopause information in English and Spanish",
+      "description": "Clear, cited information about perimenopause and menopause, in English and Spanish: symptoms, supplements, nutrition, and what helps."
+    },
+    "articles": {
+      "title": "Articles",
+      "description": "Every Ella article on perimenopause, menopause, exercise and hormone therapy, in plain language with sources."
+    },
+    "nutrition": {
+      "title": "Nutrition",
+      "description": "Food and movement at this stage of life: what helps during perimenopause and menopause."
+    },
+    "supplements": {
+      "title": "Supplements",
+      "description": "The supplements worth knowing about during menopause: what each does, the food to get it from first, and the form to look for."
+    },
+    "resources": {
+      "title": "Resources",
+      "description": "Trusted outside sources on menopause, in English and Spanish."
+    },
+    "quiz": {
+      "title": "Personal check-in",
+      "description": "Five questions about your stage and symptoms. At the end you will know what to read first."
+    },
+    "privacy": {
+      "title": "Privacy",
+      "description": "What Ella keeps, and what it does not, in plain terms."
+    },
+    "glossary": {
+      "title": "Spanish–English glossary",
+      "description": "Menopause terms and phrases in Spanish and English, to use at the doctor."
+    },
+    "symptoms": {
+      "title": "Symptoms",
+      "description": "Common menopause symptoms: why they happen, what helps, and when to see a doctor."
+    },
+    "urgent": {
+      "title": "When to see a doctor",
+      "description": "Symptoms during menopause that need care right away."
+    },
+    "budget": {
+      "title": "Care on a budget",
+      "description": "Low-cost menopause care: community health centers, cheaper prescriptions, insurance and interpreters."
+    }
+  },
+  "es": {
+    "home": {
+      "title": "Ella Bienestar · Información sobre la menopausia en español e inglés",
+      "description": "Información clara y con fuentes sobre la perimenopausia y la menopausia, en español e inglés: síntomas, suplementos, nutrición y qué ayuda."
+    },
+    "articles": {
+      "title": "Artículos",
+      "description": "Todos los artículos de Ella sobre perimenopausia, menopausia, ejercicio y terapia hormonal, en palabras claras y con fuentes."
+    },
+    "nutrition": {
+      "title": "Nutrición",
+      "description": "Alimentación y movimiento en esta etapa: qué ayuda durante la perimenopausia y la menopausia."
+    },
+    "supplements": {
+      "title": "Suplementos",
+      "description": "Los suplementos que vale la pena conocer en la menopausia: para qué sirve cada uno, de qué alimento sacarlo y qué forma buscar."
+    },
+    "resources": {
+      "title": "Recursos",
+      "description": "Fuentes confiables sobre la menopausia, en español y en inglés."
+    },
+    "quiz": {
+      "title": "Cuestionario personal",
+      "description": "Cinco preguntas sobre tu etapa y tus síntomas. Al final sabrás por dónde empezar a leer."
+    },
+    "privacy": {
+      "title": "Privacidad",
+      "description": "Qué guarda Ella y qué no, en pocas palabras."
+    },
+    "glossary": {
+      "title": "Glosario español–inglés",
+      "description": "Términos y frases sobre la menopausia en español e inglés, para usar con tu médico."
+    },
+    "symptoms": {
+      "title": "Síntomas",
+      "description": "Síntomas comunes de la menopausia: por qué pasan, qué ayuda y cuándo ir al médico."
+    },
+    "urgent": {
+      "title": "Cuándo ir al médico",
+      "description": "Síntomas en la menopausia que necesitan atención de inmediato."
+    },
+    "budget": {
+      "title": "Atención de bajo costo",
+      "description": "Atención de bajo costo para la menopausia: centros de salud, medicinas más baratas, seguro e intérpretes."
+    }
+  }
+}

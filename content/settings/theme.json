@@ -1,0 +1,19 @@
+{
+  "primary": "#8a5d72",
+  "dark": "#6a4f5f",
+  "darkText": "#f6ece9",
+  "background": "#f8f4f0",
+  "surface": "#f8f0ee",
+  "section": "#f1e6e4",
+  "card": "#efe8e2",
+  "highlightCard": "#f3e9e8",
+  "heading": "#2f261d",
+  "text": "#3f342a",
+  "muted": "#6f6250",
+  "accent": "#6e4559",
+  "accent2": "#7e5266",
+  "border": "#e6ddd6",
+  "headlineFont": "DM Serif Display",
+  "bodyFont": "Nunito",
+  "showOrnaments": true
+}

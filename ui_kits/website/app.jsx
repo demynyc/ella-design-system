@@ -2,11 +2,12 @@
 // across the 5 screens, plus a Tweaks panel for color / type / hero
 // variant / language.
 
-// ---- Shared external links (replace placeholders with real ones) ----
+// ---- Shared external links (dashboard: Settings → Contact & booking) ----
 // Booking falls back to email if the calendar link is ever removed.
-const ELLA_EMAIL = 'info@ellabienestar.com';
+const ELLA_SITE = ellaContent('settings.site') || {};
+const ELLA_EMAIL = ELLA_SITE.email || 'info@ellabienestar.com';
 const ELLA_LINKS = {
-  calendar: 'https://calendar.app.google/ocK2oisypCb66A4X9',
+  calendar: ELLA_SITE.bookingLink || '',
   email: ELLA_EMAIL,
 };
 // Until a booking link exists, "Book" opens an email to Jessica.
@@ -14,14 +15,16 @@ ELLA_LINKS.booking = ELLA_LINKS.calendar ||
   ('mailto:' + ELLA_EMAIL + '?subject=' + encodeURIComponent('Cita de 30 minutos / 30-minute appointment'));
 window.ELLA_LINKS = ELLA_LINKS;
 
-const ELLA_TWEAK_DEFAULTS = /*EDITMODE-BEGIN*/{
-  "primary": "#8a5d72",
-  "displayFont": "DM Serif Display",
-  "bodyFont": "Nunito",
+// Colors, fonts and ornaments come from the dashboard (Settings → Colors & fonts).
+const ELLA_THEME = ellaContent('settings.theme') || {};
+const ELLA_TWEAK_DEFAULTS = {
+  "primary": ELLA_THEME.primary || "#8a5d72",
+  "displayFont": ELLA_THEME.headlineFont || "DM Serif Display",
+  "bodyFont": ELLA_THEME.bodyFont || "Nunito",
   "heroVariant": "default",
-  "showOrnaments": true,
+  "showOrnaments": ELLA_THEME.showOrnaments !== false,
   "lang": "en"
-}/*EDITMODE-END*/;
+};
 
 // ---- URLs: every page gets its own address ----
 // The built site (window.ELLA_STATIC) uses real paths, e.g. /es/articles/inflammation/.
