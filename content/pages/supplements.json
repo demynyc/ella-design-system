@@ -1,0 +1,403 @@
+{
+  "en": {
+    "eyebrow": "SUPPLEMENTS",
+    "title": "More important than a multivitamin, at this stage.",
+    "lede": "The ones I researched for myself. I don’t sell any of them. Tap one for the details.",
+    "principles": [
+      "Food first",
+      "The form matters",
+      "Honest about evidence"
+    ],
+    "faqTitle": "What people ask me most.",
+    "faqs": [
+      {
+        "question": "Do I need supplements if I eat well?",
+        "answer": "Food is the base. But a few gaps are common at this stage even on a good diet: vitamin D in low-sunlight months, omega-3 if you don’t eat oily fish two or three times a week, magnesium under sustained stress, and fiber (most people get about half of what’s recommended). A blood test tells you more than guessing."
+      },
+      {
+        "question": "How do I tell a good supplement from a bad one?",
+        "answer": "Three checks. The form of the active ingredient: D3 not D2, magnesium glycinate or L-threonate rather than oxide, EPA and DHA listed by amount. The dose compared to what the studies actually used. And the excipient list, which should be short and recognizable. Serious brands publish third-party certificates of analysis."
+      },
+      {
+        "question": "How long before I notice anything?",
+        "answer": "It depends. Magnesium for sleep can show up within days. Vitamin D takes six to eight weeks to move your blood levels. Omega-3 for inflammation, eight to twelve. Consistency matters more than the size of the dose."
+      },
+      {
+        "question": "Can I take these with my medication?",
+        "answer": "Some interact. K2 with warfarin, omega-3 and turmeric with blood thinners, fiber with the timing of almost any pill. Bring the actual bottles to your next appointment and go through them with your doctor."
+      }
+    ],
+    "disclaimer": "Talk to your doctor before starting any supplement.",
+    "labels": {
+      "why": "Why it matters now",
+      "food": "GET IT FROM FOOD FIRST",
+      "form": "WHAT TO LOOK FOR ON THE LABEL",
+      "dose": "HOW MUCH",
+      "caution": "BE CAREFUL IF",
+      "evidence": "THE EVIDENCE",
+      "close": "Close"
+    },
+    "modalDisclaimer": "General information, not medical advice. Talk to your doctor before starting, especially if you take medication."
+  },
+  "es": {
+    "eyebrow": "SUPLEMENTOS",
+    "title": "En esta etapa, más importantes que un multivitamínico.",
+    "lede": "Los que investigué para mí. No vendo ninguno. Toca uno para ver los detalles.",
+    "principles": [
+      "Primero la comida",
+      "La forma importa",
+      "Evidencia honesta"
+    ],
+    "faqTitle": "Lo que más me preguntan",
+    "faqs": [
+      {
+        "question": "¿Necesito suplementos si como bien?",
+        "answer": "La comida es la base. Pero a esta edad es común que falten algunas cosas aunque comas bien: vitamina D en los meses con poco sol, omega-3 si no comes pescado dos o tres veces a la semana, magnesio si vives con mucho estrés, y fibra (casi todas comemos la mitad de lo recomendado). Un análisis de sangre te dice más que adivinar."
+      },
+      {
+        "question": "¿Cómo sé si un suplemento es bueno?",
+        "answer": "Fíjate en tres cosas. La forma: D3 y no D2, magnesio glicinato o L-treonato y no óxido, y que diga cuánto EPA y DHA trae. La dosis, comparada con la que se usó en los estudios. Y los ingredientes extra: pocos y que los reconozcas. Las marcas serias publican análisis de laboratorios independientes."
+      },
+      {
+        "question": "¿En cuánto tiempo voy a notar algo?",
+        "answer": "Depende. El magnesio para dormir se puede notar en días. La vitamina D tarda de seis a ocho semanas en subir en la sangre. El omega-3 para la inflamación, de ocho a doce. Ser constante importa más que la dosis."
+      },
+      {
+        "question": "¿Los puedo tomar con mis medicamentos?",
+        "answer": "Algunos sí interactúan: la K2 con la warfarina, el omega-3 y la cúrcuma con los anticoagulantes, y la fibra con el horario de casi cualquier pastilla. Lleva los frascos a tu próxima cita y revísalos con tu médico."
+      }
+    ],
+    "disclaimer": "Habla con tu médico antes de empezar cualquier suplemento.",
+    "labels": {
+      "why": "Por qué importa en esta etapa",
+      "food": "PRIMERO, LA COMIDA",
+      "form": "QUÉ BUSCAR EN LA ETIQUETA",
+      "dose": "CUÁNTO",
+      "caution": "TEN CUIDADO SI",
+      "evidence": "LA EVIDENCIA",
+      "close": "Cerrar"
+    },
+    "modalDisclaimer": "Información general, no consejo médico. Habla con tu médico antes de empezar, sobre todo si tomas medicamentos."
+  },
+  "groups": [
+    {
+      "key": "muscle",
+      "tone": "rose",
+      "en": {
+        "title": "Muscle & bone"
+      },
+      "es": {
+        "title": "Músculo y hueso"
+      }
+    },
+    {
+      "key": "inflam",
+      "tone": "sage",
+      "en": {
+        "title": "Inflammation & heart"
+      },
+      "es": {
+        "title": "Inflamación y corazón"
+      }
+    },
+    {
+      "key": "calm",
+      "tone": "plum",
+      "en": {
+        "title": "Gut, sleep & mood"
+      },
+      "es": {
+        "title": "Intestino, sueño y ánimo"
+      }
+    }
+  ],
+  "items": [
+    {
+      "group": "muscle",
+      "tone": "rose",
+      "source": {
+        "label": "NIH Office of Dietary Supplements",
+        "link": "https://ods.od.nih.gov/factsheets/"
+      },
+      "en": {
+        "name": "Creatine",
+        "tag": "MUSCLE · STRENGTH",
+        "desc": "Supports muscle mass and strength, alongside strength training.",
+        "why": [
+          "Muscle loss speeds up after menopause. Creatine, combined with strength training, helps maintain muscle and strength.",
+          "Newer research suggests added benefits for energy and cognitive function in midlife women."
+        ],
+        "food": "Red meat, herring, salmon. Getting 3 g from food alone means roughly a pound of beef a day, which is why most women supplement.",
+        "form": "Creatine monohydrate. It is the cheapest form and the one nearly every study used. Blends and \"HCL\" versions cost more without better evidence.",
+        "dose": "~3–5 g a day of creatine monohydrate.",
+        "caution": "Ask first if you have kidney disease. Expect a pound or two of water weight early. That is water inside the muscle, not fat.",
+        "research": "Evidence summary from the U.S. National Institutes of Health (NIH)."
+      },
+      "es": {
+        "name": "Creatine",
+        "tag": "MÚSCULO · FUERZA",
+        "desc": "Ayuda a mantener la masa muscular y la fuerza, junto con las pesas.",
+        "why": [
+          "Después de la menopausia se pierde músculo más rápido. La creatina, junto con las pesas, ayuda a mantener el músculo y la fuerza.",
+          "Estudios recientes sugieren que también ayuda con la energía y la memoria en mujeres de mediana edad."
+        ],
+        "food": "Carne roja, arenque, salmón. Para sacar 3 g solo de la comida necesitarías casi medio kilo de carne al día, por eso la mayoría toma suplemento.",
+        "form": "Monohidrato de creatina. Es la más barata y la que se usó en casi todos los estudios. Las mezclas y la \"HCL\" cuestan más y no tienen mejor evidencia.",
+        "dose": "~3–5 g al día de monohidrato de creatina.",
+        "caution": "Si tienes alguna enfermedad de los riñones, pregunta primero. Al principio puedes subir medio kilo: es agua dentro del músculo, no grasa.",
+        "research": "Resumen con evidencia de los Institutos Nacionales de Salud (NIH)."
+      }
+    },
+    {
+      "group": "inflam",
+      "tone": "sage",
+      "source": {
+        "label": "NIH Office of Dietary Supplements",
+        "link": "https://ods.od.nih.gov/factsheets/Omega3FattyAcids-Consumer/"
+      },
+      "en": {
+        "name": "Omega-3",
+        "tag": "HEART · BRAIN",
+        "desc": "Anti-inflammatory. Supports heart, brain, and mood.",
+        "why": [
+          "Estrogen protects the heart, as it drops, cardiovascular risk rises. Omega-3s (EPA/DHA) help keep triglycerides and inflammation in check.",
+          "DHA is a structural building block of the brain and may support memory and mood through the transition.",
+          "They can also ease the joint stiffness many women notice in perimenopause."
+        ],
+        "food": "Salmon, sardines, mackerel, anchovies. Two or three servings a week covers most people without a capsule.",
+        "form": "Read the back, not the front. \"Fish oil 1000 mg\" is the capsule weight; you want the EPA + DHA numbers. Look for third-party purity testing for heavy metals.",
+        "dose": "Aim for ~1–2 g combined EPA + DHA per day, with food.",
+        "caution": "High doses have a mild blood-thinning effect. Tell your doctor if you take blood thinners or have surgery coming up.",
+        "research": "Evidence summary from the U.S. National Institutes of Health (NIH)."
+      },
+      "es": {
+        "name": "Omega-3",
+        "tag": "CORAZÓN · CEREBRO",
+        "desc": "Antiinflamatorio. Ayuda al corazón, al cerebro y al estado de ánimo.",
+        "why": [
+          "El estrógeno protege el corazón; cuando baja, sube el riesgo cardiovascular. Los omega-3 (EPA/DHA) ayudan a controlar los triglicéridos y la inflamación.",
+          "El DHA es parte de la estructura del cerebro y puede ayudar con la memoria y el estado de ánimo en esta etapa.",
+          "También pueden aliviar la rigidez en las articulaciones que muchas mujeres notan en la perimenopausia."
+        ],
+        "food": "Salmón, sardinas, macarela, anchoas. Con dos o tres porciones a la semana, la mayoría no necesita cápsulas.",
+        "form": "Lee la parte de atrás, no la de enfrente. \"Aceite de pescado 1000 mg\" es lo que pesa la cápsula; busca cuánto EPA + DHA trae y que tenga pruebas independientes de metales pesados.",
+        "dose": "Busca ~1–2 g de EPA + DHA en total al día, con comida.",
+        "caution": "En dosis altas puede hacer la sangre más líquida. Avísale a tu médico si tomas anticoagulantes o te van a operar.",
+        "research": "Resumen con evidencia de los Institutos Nacionales de Salud (NIH)."
+      }
+    },
+    {
+      "group": "muscle",
+      "tone": "sage",
+      "source": {
+        "label": "NIH Office of Dietary Supplements",
+        "link": "https://ods.od.nih.gov/factsheets/VitaminD-Consumer/"
+      },
+      "en": {
+        "name": "Vitamin D3",
+        "tag": "BONES · IMMUNITY",
+        "desc": "Most women 45+ are deficient. Ask your doctor to test your levels first.",
+        "why": [
+          "Bone loss speeds up after menopause. Vitamin D is required to absorb calcium and protect your bones.",
+          "Low levels are linked to fatigue, muscle aches, and low mood, symptoms easy to mistake for menopause itself.",
+          "Deficiency is very common in women over 45, especially in low-sunlight climates."
+        ],
+        "food": "Fatty fish, egg yolks, fortified milk. Food rarely gets you there on its own. Sunlight is the main source, and it drops off in winter.",
+        "form": "D3 (cholecalciferol), not D2. Take it with a meal that contains fat, and pair it with K2.",
+        "dose": "Get a blood test first. Many providers suggest 1000–2000 IU/day depending on your result.",
+        "caution": "Fat-soluble, so it builds up in the body. This is the one to test before and after rather than guess at.",
+        "research": "Evidence-based fact sheet from the NIH."
+      },
+      "es": {
+        "name": "Vitamin D3",
+        "tag": "HUESOS · INMUNIDAD",
+        "desc": "A la mayoría de las mujeres de 45+ les falta. Pídele a tu médico que te la mida.",
+        "why": [
+          "Después de la menopausia se pierde hueso más rápido. La vitamina D es necesaria para absorber el calcio y proteger los huesos.",
+          "Tenerla baja se relaciona con cansancio, dolor muscular y desánimo, síntomas que se confunden fácilmente con la menopausia.",
+          "Es muy común que falte en mujeres mayores de 45, sobre todo donde hay poco sol."
+        ],
+        "food": "Pescado graso, yema de huevo, leche fortificada. Con la comida casi nunca alcanza: la fuente principal es el sol, y en invierno baja.",
+        "form": "D3 (colecalciferol), no D2. Tómala con una comida que tenga grasa, junto con K2.",
+        "dose": "Primero hazte un análisis de sangre. Muchos médicos recomiendan 1000–2000 UI al día según el resultado.",
+        "caution": "Se guarda en la grasa del cuerpo y se acumula. Es la que conviene medir antes y después, en vez de adivinar.",
+        "research": "Hoja informativa basada en evidencia del NIH."
+      }
+    },
+    {
+      "group": "muscle",
+      "tone": "plum",
+      "source": {
+        "label": "NIH Office of Dietary Supplements",
+        "link": "https://ods.od.nih.gov/factsheets/VitaminK-Consumer/"
+      },
+      "en": {
+        "name": "Vitamin K2",
+        "tag": "BONES",
+        "desc": "Pairs with Vit D to get calcium where it belongs.",
+        "why": [
+          "Vitamin K helps direct calcium into your bones and keep it out of your arteries.",
+          "It works hand-in-hand with vitamin D, taking them together makes more sense than either alone."
+        ],
+        "food": "Natto, aged cheeses, egg yolks. Dark leafy greens give you K1, which is related but not the same thing.",
+        "form": "MK-7 stays active in the body far longer than MK-4. It is often already included in a good D3 supplement, so check before buying both.",
+        "dose": "Often combined with vitamin D in a single supplement (K2/MK-7 form).",
+        "caution": "If you take warfarin, do not add K2 without talking to your doctor. Vitamin K directly affects how that medication works.",
+        "research": "Evidence-based fact sheet from the NIH."
+      },
+      "es": {
+        "name": "Vitamin K2",
+        "tag": "HUESOS",
+        "desc": "Trabaja junto con la vitamina D para mandar el calcio a donde debe ir.",
+        "why": [
+          "La vitamina K ayuda a mandar el calcio a los huesos y a mantenerlo fuera de las arterias.",
+          "Funciona junto con la vitamina D, así que tiene más sentido tomarlas juntas."
+        ],
+        "food": "Natto, quesos añejos, yema de huevo. Las verduras de hoja verde tienen K1, que es parecida pero no es lo mismo.",
+        "form": "La MK-7 dura activa mucho más tiempo que la MK-4. Muchas veces ya viene en un buen suplemento de D3, así que revisa antes de comprar las dos.",
+        "dose": "Muchas veces viene combinada con la vitamina D en un solo suplemento (como K2/MK-7).",
+        "caution": "Si tomas warfarina, no empieces la K2 sin hablar con tu médico. La vitamina K cambia directamente cómo funciona ese medicamento.",
+        "research": "Hoja informativa basada en evidencia del NIH."
+      }
+    },
+    {
+      "group": "calm",
+      "tone": "plum",
+      "source": {
+        "label": "NIH Office of Dietary Supplements",
+        "link": "https://ods.od.nih.gov/factsheets/Magnesium-Consumer/"
+      },
+      "en": {
+        "name": "Magnesium L-Threonate",
+        "tag": "SLEEP · STRESS",
+        "desc": "Crosses into the brain better. Supports sleep, calm, and memory.",
+        "why": [
+          "Magnesium helps regulate the nervous system, muscle relaxation, and sleep, three things menopause tends to disrupt.",
+          "The L-threonate form crosses the blood-brain barrier better than other forms, so it’s more associated with cognitive and memory benefits.",
+          "It also plays a role in bone health and blood-sugar regulation."
+        ],
+        "food": "Pumpkin seeds, almonds, spinach, black beans, dark chocolate.",
+        "form": "L-threonate is the one studied for brain and sleep. Glycinate is gentler and cheaper for general use. Skip magnesium oxide. It is poorly absorbed and mostly a laxative.",
+        "dose": "Follow the product dosing, typically ~1–2 g a day of magnesium L-threonate.",
+        "caution": "Can loosen stools, so start at a low dose. Ask first if you have kidney disease.",
+        "research": "Evidence-based fact sheet from the NIH."
+      },
+      "es": {
+        "name": "Magnesium L-Threonate",
+        "tag": "SUEÑO · ESTRÉS",
+        "desc": "Llega mejor al cerebro. Ayuda con el sueño, la calma y la memoria.",
+        "why": [
+          "El magnesio ayuda a regular el sistema nervioso, a relajar los músculos y a dormir, tres cosas que la menopausia suele alterar.",
+          "El L-treonato llega al cerebro mejor que otras formas, por eso se relaciona más con la memoria y la concentración.",
+          "También ayuda a los huesos y a controlar el azúcar en la sangre."
+        ],
+        "food": "Semillas de calabaza, almendras, espinacas, frijoles negros, chocolate amargo.",
+        "form": "El L-treonato es el que se ha estudiado para el cerebro y el sueño. El glicinato es más suave y más barato para uso general. Evita el óxido de magnesio: se absorbe mal y sirve más que nada como laxante.",
+        "dose": "Sigue la dosis del producto; suele ser ~1–2 g al día de magnesio L-treonato.",
+        "caution": "Puede aflojar el estómago; empieza con una dosis baja. Si tienes alguna enfermedad de los riñones, pregunta primero.",
+        "research": "Hoja informativa basada en evidencia del NIH."
+      }
+    },
+    {
+      "group": "inflam",
+      "tone": "sage",
+      "source": null,
+      "en": {
+        "name": "Turmeric",
+        "tag": "INFLAMMATION · JOINTS",
+        "desc": "Natural anti-inflammatory. Helps with joint pain and swelling.",
+        "why": [
+          "Curcumin, turmeric’s active compound, has anti-inflammatory properties that may help with the joint pain common in perimenopause.",
+          "Some studies suggest added benefits for mood and cardiovascular health."
+        ],
+        "food": "Turmeric in cooking, always with black pepper and a little fat. That is what makes it absorbable.",
+        "form": "A standardized curcumin extract with piperine, or a phospholipid form. Plain \"turmeric powder\" capsules are mostly filler.",
+        "dose": "Look for curcumin with piperine or a bioavailable form, ~500–1000 mg a day.",
+        "caution": "Mildly blood-thinning at high doses and hard on an empty stomach. Avoid it if you have gallstones.",
+        "research": "Evidence is promising but still limited; talk to your doctor."
+      },
+      "es": {
+        "name": "Turmeric",
+        "tag": "INFLAMACIÓN · ARTICULACIONES",
+        "desc": "Antiinflamatorio natural. Ayuda con el dolor y la inflamación de las articulaciones.",
+        "why": [
+          "La curcumina, el compuesto activo de la cúrcuma, es antiinflamatoria y puede ayudar con el dolor de articulaciones tan común en la perimenopausia.",
+          "Algunos estudios sugieren que también ayuda al estado de ánimo y al corazón."
+        ],
+        "food": "Cúrcuma en la comida, siempre con pimienta negra y un poco de grasa: así se absorbe.",
+        "form": "Un extracto estandarizado de curcumina con piperina, o en forma de fosfolípido. Las cápsulas de \"cúrcuma en polvo\" son casi puro relleno.",
+        "dose": "Busca curcumina con piperina o una forma que se absorba bien, ~500–1000 mg al día.",
+        "caution": "En dosis altas hace la sangre más líquida y puede caer pesada con el estómago vacío. Evítala si tienes piedras en la vesícula.",
+        "research": "La evidencia es prometedora, pero todavía es poca. Habla con tu médico."
+      }
+    },
+    {
+      "group": "calm",
+      "tone": "sage",
+      "source": null,
+      "en": {
+        "name": "Fiber",
+        "tag": "GUT · HORMONES",
+        "desc": "Aim for 25 g a day. Helps estrogen leave the body the way it should.",
+        "why": [
+          "Fiber feeds the gut bacteria that help metabolize and clear estrogen in a balanced way.",
+          "It steadies blood sugar and fullness, helpful when metabolism shifts in menopause.",
+          "It supports heart health by helping manage cholesterol."
+        ],
+        "food": "Beans, lentils, oats, berries, chia, vegetables. This is the one where food genuinely beats a supplement.",
+        "form": "If you do supplement, psyllium husk has the most evidence behind it. Take it with a full glass of water.",
+        "dose": "Aim for ~25 g a day, ideally from food; a supplement can fill the gap.",
+        "caution": "Increase slowly or you will bloat. Take it a couple of hours apart from any medication so it does not block absorption.",
+        "research": "General public-health guidance."
+      },
+      "es": {
+        "name": "Fiber",
+        "tag": "DIGESTIÓN · HORMONAS",
+        "desc": "La meta es 25 g al día. Ayuda a que el cuerpo elimine bien el estrógeno.",
+        "why": [
+          "La fibra alimenta a las bacterias del intestino que ayudan a procesar y eliminar el estrógeno de forma equilibrada.",
+          "Ayuda a controlar el azúcar en la sangre y a sentirte llena, algo útil cuando el metabolismo cambia en la menopausia.",
+          "Ayuda al corazón porque ayuda a controlar el colesterol."
+        ],
+        "food": "Frijoles, lentejas, avena, moras, chía, verduras. Aquí la comida le gana al suplemento.",
+        "form": "Si tomas suplemento, la cáscara de psyllium es la que tiene más evidencia. Tómala con un vaso grande de agua.",
+        "dose": "La meta es ~25 g al día, de preferencia de la comida; un suplemento puede completar lo que falte.",
+        "caution": "Súbele poco a poco o te vas a inflamar. Tómala un par de horas antes o después de cualquier medicamento.",
+        "research": "Recomendación general de salud pública."
+      }
+    },
+    {
+      "group": "calm",
+      "tone": "plum",
+      "source": null,
+      "en": {
+        "name": "Probiotics",
+        "tag": "GUT · IMMUNITY",
+        "desc": "Supports gut health, which influences hormones, immunity, and mood.",
+        "why": [
+          "The gut microbiome helps metabolize estrogen and can influence how the body feels through the transition.",
+          "A balanced gut is also linked to better immunity and lower inflammation."
+        ],
+        "food": "Yogurt, kefir, sauerkraut, kimchi, miso. Fermented food daily does more than an occasional capsule.",
+        "form": "Look for named strains, not just \"probiotic blend.\" The CFU count and an expiry date matter, because live cultures die on the shelf.",
+        "dose": "Look for a well-researched strain, follow the product’s dosing.",
+        "caution": "Check with your doctor first if you are immunocompromised.",
+        "research": "Evidence varies by strain; talk to your doctor."
+      },
+      "es": {
+        "name": "Probiotics",
+        "tag": "DIGESTIÓN · INMUNIDAD",
+        "desc": "Ayuda a la salud del intestino, que influye en las hormonas, las defensas y el estado de ánimo.",
+        "why": [
+          "Las bacterias del intestino ayudan a procesar el estrógeno y pueden influir en cómo te sientes en esta etapa.",
+          "Un intestino sano también se relaciona con mejores defensas y menos inflamación."
+        ],
+        "food": "Yogur, kéfir, chucrut, kimchi, miso. Comer fermentados todos los días hace más que una cápsula de vez en cuando.",
+        "form": "Busca cepas con nombre, no solo \"mezcla probiótica\". Fíjate en las UFC y en la fecha de vencimiento: los cultivos vivos se mueren en el anaquel.",
+        "dose": "Busca una cepa con estudios que la respalden y sigue la dosis del producto.",
+        "caution": "Si tienes las defensas bajas, consulta primero.",
+        "research": "La evidencia cambia según la cepa; habla con tu médico."
+      }
+    }
+  ]
+}
