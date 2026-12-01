@@ -69,7 +69,7 @@ const page = fileEntry('symptoms', 'Symptoms', 'content/pages/symptoms.json', bi
   text('treatmentHeading', 'Box title: treatments'),
   text('doctorHeading', 'Heading: see a doctor if…'),
   text('urgentLink', 'Link to the urgent-care page', 'Shown under the "see a doctor" list.'),
-  text('readPrefix', 'Words before the related article’s title', 'For example "Read: " (keep the space at the end).'),
+  text('readPrefix', 'Words before the related article’s title', 'For example "Read:". The article title follows it.'),
   text('supplementsButton', 'Supplements button'),
   text('glossaryButton', 'Glossary button'),
   text('sourcesHeading', 'Heading above the sources'),
