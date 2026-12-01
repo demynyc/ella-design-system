@@ -2734,3 +2734,83 @@ body{background:var(--ella-oat-100)}
 #main:focus{outline:none}
 /* Clear keyboard focus ring on links and buttons */
 #root a:focus-visible,#root button:focus-visible,#root summary:focus-visible{outline:2px solid var(--ella-rose);outline-offset:3px;border-radius:6px}
+
+/* ==========================================================================
+   Dashboard blocks (components/Blocks.jsx)
+   Sections Jessica can add from the dashboard. Colors come only from theme
+   variables, so Settings → Colors & fonts applies to them too.
+   ========================================================================== */
+/* Background choice, available on every block */
+#root .ella-blk-bg-page{background:var(--ella-oat-100)}
+#root .ella-blk-bg-alternate{background:var(--ella-cream-100)}
+#root .ella-blk-bg-card{background:var(--card-bg)}
+#root .ella-blk-bg-dark{background:var(--ella-ink);color:var(--ella-ink-fg)}
+#root .ella-blk-bg-dark :is(h2,h3,.ella-eyebrow,p,blockquote,figcaption,summary,figcaption strong){color:var(--ella-ink-fg)}
+#root .ella-blk-bg-dark :is(.ella-blk-quote,.ella-blk-faq-item){background:rgba(255,255,255,.08)}
+#root .ella-blk-bg-dark .ella-blk-body a{color:var(--ella-ink-fg)}
+#root .ella-blk-bg-dark .ella-btn-primary{background:var(--ella-ink-fg);color:var(--ella-ink)}
+
+/* Shared text pieces */
+#root .ella-blk-title{font-size:clamp(28px,3.2vw,40px);line-height:1.12;letter-spacing:-.015em;margin:8px 0 0}
+#root .ella-blk-body{margin-top:16px}
+#root .ella-blk-body p{font-size:18px;line-height:1.7;color:var(--ella-clay-700);margin:0 0 14px;max-width:62ch}
+#root .ella-blk-body p:last-child{margin-bottom:0}
+#root .ella-blk-body a{color:var(--ella-rose-deep);text-underline-offset:3px}
+#root .ella-blk-actions{margin-top:26px}
+#root .ella-blk-actions .ella-btn{border-radius:999px;padding:14px 26px}
+#root .ella-blk-narrow{max-width:760px}
+#root .ella-blk-head{max-width:720px;margin:0 0 32px}
+
+/* Text: optional centering */
+#root .ella-blk-text.is-center .ella-blk-narrow{margin:0 auto;text-align:center}
+#root .ella-blk-text.is-center .ella-blk-body p{margin-left:auto;margin-right:auto}
+
+/* Image + text */
+#root .ella-blk-split{display:grid;grid-template-columns:1fr;gap:28px;align-items:center}
+@media (min-width:860px){
+  #root .ella-blk-split{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px}
+  #root .ella-blk-imagetext.is-image-right .ella-blk-split-media{order:2}
+}
+#root .ella-blk-split-media img,#root .ella-blk-img-empty{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--card-radius,18px);display:block}
+#root .ella-blk-img-empty{background:var(--card-bg)}
+
+/* Quotes */
+#root .ella-blk-quote-grid{display:grid;grid-template-columns:1fr;gap:20px}
+@media (min-width:760px){#root .ella-blk-quote-grid{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}}
+#root .ella-blk-quote-grid.is-single{max-width:760px}
+#root .ella-blk-quote{margin:0;background:var(--card-bg);border-radius:var(--card-radius,18px);padding:30px 30px 26px;display:flex;flex-direction:column;gap:16px}
+#root .ella-blk-quote-mark{color:var(--ella-rose);opacity:.7}
+#root .ella-blk-quote blockquote{margin:0;font-family:var(--font-display);font-size:clamp(20px,2vw,24px);line-height:1.35;color:var(--ella-clay-900)}
+#root .ella-blk-quote figcaption{display:flex;flex-direction:column;gap:2px;font-size:15px;color:var(--ella-taupe-500)}
+#root .ella-blk-quote figcaption strong{color:var(--ella-clay-900);font-weight:700}
+
+/* Call-to-action banner */
+#root .ella-blk-cta-band{display:grid;grid-template-columns:1fr;gap:22px;align-items:center;background:var(--ella-ink);color:var(--ella-ink-fg);border-radius:24px;padding:36px 32px}
+@media (min-width:860px){#root .ella-blk-cta-band{grid-template-columns:minmax(0,1fr) auto;gap:48px;padding:48px 56px}}
+#root .ella-blk-cta-band :is(h2,.ella-eyebrow,p){color:var(--ella-ink-fg)}
+#root .ella-blk-cta-band .ella-eyebrow{opacity:.8}
+#root .ella-blk-cta-band p{margin:12px 0 0;font-size:17px;line-height:1.6;max-width:56ch;opacity:.9}
+#root .ella-blk-cta-btn{background:var(--ella-ink-fg);color:var(--ella-ink);border-radius:999px;padding:15px 28px;font-size:16.5px;white-space:nowrap}
+#root .ella-blk-cta-btn:hover{background:var(--ella-cream-50)}
+#root .ella-blk-bg-dark .ella-blk-cta-band{background:var(--ella-cream-50);color:var(--ella-clay-900)}
+#root .ella-blk-bg-dark .ella-blk-cta-band :is(h2,.ella-eyebrow,p){color:var(--ella-clay-900)}
+#root .ella-blk-bg-dark .ella-blk-cta-btn{background:var(--ella-rose);color:var(--ella-cream-50)}
+
+/* Questions & answers */
+#root .ella-blk-faq-list{margin-top:26px;display:flex;flex-direction:column;gap:12px}
+#root .ella-blk-faq-item{background:var(--card-bg);border-radius:16px;padding:0}
+#root .ella-blk-faq-item summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 24px;font-size:18px;font-weight:700;color:var(--ella-clay-900)}
+#root .ella-blk-faq-item summary::-webkit-details-marker{display:none}
+#root .ella-blk-faq-icon{flex:0 0 auto;color:var(--ella-rose);transition:transform 200ms var(--ease-out)}
+#root .ella-blk-faq-item[open] .ella-blk-faq-icon{transform:rotate(180deg)}
+#root .ella-blk-faq-answer{padding:0 24px 22px}
+#root .ella-blk-faq-answer p{margin:0 0 12px;font-size:17px;line-height:1.7;color:var(--ella-clay-700)}
+#root .ella-blk-faq-answer p:last-child{margin-bottom:0}
+/* Cards stay visible when the section itself is card- or alternate-colored */
+#root :is(.ella-blk-bg-card,.ella-blk-bg-alternate) :is(.ella-blk-quote,.ella-blk-faq-item){background:var(--ella-cream-50)}
+
+/* Photo */
+#root .ella-blk-photo-fig{margin:0}
+#root .ella-blk-photo-fig img{width:100%;max-height:640px;object-fit:cover;border-radius:var(--card-radius,18px);display:block}
+#root .ella-blk-photo.is-full .ella-blk-photo-fig img{border-radius:0;max-height:560px}
+#root .ella-blk-photo-fig figcaption{margin-top:12px;font-size:15px;color:var(--ella-taupe-500);text-align:center;padding:0 var(--space-10)}
