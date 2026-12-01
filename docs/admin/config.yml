@@ -34,6 +34,2408 @@
       "description": "The words, photos and sections on each page.",
       "files": [
         {
+          "name": "home",
+          "label": "Homepage",
+          "file": "content/pages/home.json",
+          "format": "json",
+          "fields": [
+            {
+              "name": "sections",
+              "label": "Sections",
+              "label_singular": "section",
+              "widget": "list",
+              "typeKey": "type",
+              "hint": "Everything on the homepage, top to bottom. Drag sections to reorder them. Use \"Add section\" for a new one. Turn on \"Hide this section\" to take one off the page without losing it.",
+              "collapsed": true,
+              "types": [
+                {
+                  "name": "hero",
+                  "label": "Big photo header",
+                  "widget": "object",
+                  "summary": "{{en.subtitle}}",
+                  "hint": "The first thing people see: a large photo, a headline and two buttons.",
+                  "fields": [
+                    {
+                      "name": "hidden",
+                      "label": "Hide this section",
+                      "widget": "boolean",
+                      "hint": "Turn on to take the section off the page without deleting it.",
+                      "default": false,
+                      "required": false
+                    },
+                    {
+                      "name": "photo",
+                      "label": "Photo from the site",
+                      "widget": "select",
+                      "options": [
+                        {
+                          "label": "Hands holding a flower",
+                          "value": "assets/photos/hands-flower.jpg"
+                        },
+                        {
+                          "label": "Portrait in the studio",
+                          "value": "assets/photos/portrait-studio.jpg"
+                        },
+                        {
+                          "label": "Portrait on a terrace",
+                          "value": "assets/photos/portrait-terrace.jpg"
+                        },
+                        {
+                          "label": "Calm, relaxed moment",
+                          "value": "assets/photos/calm-boho.jpg"
+                        },
+                        {
+                          "label": "Thoughtful moment",
+                          "value": "assets/photos/reflective.jpg"
+                        },
+                        {
+                          "label": "Cooking in the kitchen",
+                          "value": "assets/photos/nutrition-kitchen.jpg"
+                        },
+                        {
+                          "label": "Fresh greens",
+                          "value": "assets/photos/nutrition-greens.jpg"
+                        },
+                        {
+                          "label": "Exercising",
+                          "value": "assets/photos/exercise-situps.jpg"
+                        }
+                      ],
+                      "hint": "Pick one of the site's photos, or upload your own below.",
+                      "required": true
+                    },
+                    {
+                      "name": "image",
+                      "label": "Or upload your own photo",
+                      "widget": "image",
+                      "hint": "If you upload a photo here, it is used instead of the one picked above. Wide, bright photos work best.",
+                      "required": false
+                    },
+                    {
+                      "name": "primaryTarget",
+                      "label": "First button goes to",
+                      "widget": "select",
+                      "options": [
+                        {
+                          "label": "Home page",
+                          "value": "home"
+                        },
+                        {
+                          "label": "Articles page",
+                          "value": "articles"
+                        },
+                        {
+                          "label": "Symptoms page",
+                          "value": "symptoms"
+                        },
+                        {
+                          "label": "Supplements page",
+                          "value": "supplements"
+                        },
+                        {
+                          "label": "Nutrition page",
+                          "value": "nutrition"
+                        },
+                        {
+                          "label": "Resources page",
+                          "value": "resources"
+                        },
+                        {
+                          "label": "Personal check-in (quiz) page",
+                          "value": "quiz"
+                        },
+                        {
+                          "label": "Glossary page",
+                          "value": "glossary"
+                        },
+                        {
+                          "label": "Care on a budget page",
+                          "value": "budget"
+                        },
+                        {
+                          "label": "When to see a doctor page",
+                          "value": "urgent"
+                        },
+                        {
+                          "label": "Privacy page",
+                          "value": "privacy"
+                        },
+                        {
+                          "label": "Articles about Perimenopause",
+                          "value": "category:perimenopause"
+                        },
+                        {
+                          "label": "Articles about Menopause",
+                          "value": "category:menopause"
+                        },
+                        {
+                          "label": "Articles about Exercise",
+                          "value": "category:exercise"
+                        },
+                        {
+                          "label": "Articles about Nutrition",
+                          "value": "category:nutrition"
+                        },
+                        {
+                          "label": "Articles about Mental Health",
+                          "value": "category:mental-health"
+                        },
+                        {
+                          "label": "The \"Book a consultation\" section on this page",
+                          "value": "book"
+                        },
+                        {
+                          "label": "Another website (type the address below)",
+                          "value": "link"
+                        }
+                      ],
+                      "hint": "Where people go when they click it."
+                    },
+                    {
+                      "name": "primaryLink",
+                      "label": "Other website address",
+                      "widget": "string",
+                      "hint": "Only used when \"Another website\" is picked above. Starts with https://",
+                      "required": false
+                    },
+                    {
+                      "name": "secondaryTarget",
+                      "label": "Second button goes to",
+                      "widget": "select",
+                      "options": [
+                        {
+                          "label": "Home page",
+                          "value": "home"
+                        },
+                        {
+                          "label": "Articles page",
+                          "value": "articles"
+                        },
+                        {
+                          "label": "Symptoms page",
+                          "value": "symptoms"
+                        },
+                        {
+                          "label": "Supplements page",
+                          "value": "supplements"
+                        },
+                        {
+                          "label": "Nutrition page",
+                          "value": "nutrition"
+                        },
+                        {
+                          "label": "Resources page",
+                          "value": "resources"
+                        },
+                        {
+                          "label": "Personal check-in (quiz) page",
+                          "value": "quiz"
+                        },
+                        {
+                          "label": "Glossary page",
+                          "value": "glossary"
+                        },
+                        {
+                          "label": "Care on a budget page",
+                          "value": "budget"
+                        },
+                        {
+                          "label": "When to see a doctor page",
+                          "value": "urgent"
+                        },
+                        {
+                          "label": "Privacy page",
+                          "value": "privacy"
+                        },
+                        {
+                          "label": "Articles about Perimenopause",
+                          "value": "category:perimenopause"
+                        },
+                        {
+                          "label": "Articles about Menopause",
+                          "value": "category:menopause"
+                        },
+                        {
+                          "label": "Articles about Exercise",
+                          "value": "category:exercise"
+                        },
+                        {
+                          "label": "Articles about Nutrition",
+                          "value": "category:nutrition"
+                        },
+                        {
+                          "label": "Articles about Mental Health",
+                          "value": "category:mental-health"
+                        },
+                        {
+                          "label": "The \"Book a consultation\" section on this page",
+                          "value": "book"
+                        },
+                        {
+                          "label": "Another website (type the address below)",
+                          "value": "link"
+                        }
+                      ],
+                      "hint": "Where people go when they click it."
+                    },
+                    {
+                      "name": "secondaryLink",
+                      "label": "Other website address",
+                      "widget": "string",
+                      "hint": "Only used when \"Another website\" is picked above. Starts with https://",
+                      "required": false
+                    },
+                    {
+                      "name": "steps",
+                      "label": "Steps on the right",
+                      "widget": "list",
+                      "fields": [
+                        {
+                          "name": "target",
+                          "label": "Goes to",
+                          "widget": "select",
+                          "options": [
+                            {
+                              "label": "Home page",
+                              "value": "home"
+                            },
+                            {
+                              "label": "Articles page",
+                              "value": "articles"
+                            },
+                            {
+                              "label": "Symptoms page",
+                              "value": "symptoms"
+                            },
+                            {
+                              "label": "Supplements page",
+                              "value": "supplements"
+                            },
+                            {
+                              "label": "Nutrition page",
+                              "value": "nutrition"
+                            },
+                            {
+                              "label": "Resources page",
+                              "value": "resources"
+                            },
+                            {
+                              "label": "Personal check-in (quiz) page",
+                              "value": "quiz"
+                            },
+                            {
+                              "label": "Glossary page",
+                              "value": "glossary"
+                            },
+                            {
+                              "label": "Care on a budget page",
+                              "value": "budget"
+                            },
+                            {
+                              "label": "When to see a doctor page",
+                              "value": "urgent"
+                            },
+                            {
+                              "label": "Privacy page",
+                              "value": "privacy"
+                            },
+                            {
+                              "label": "Articles about Perimenopause",
+                              "value": "category:perimenopause"
+                            },
+                            {
+                              "label": "Articles about Menopause",
+                              "value": "category:menopause"
+                            },
+                            {
+                              "label": "Articles about Exercise",
+                              "value": "category:exercise"
+                            },
+                            {
+                              "label": "Articles about Nutrition",
+                              "value": "category:nutrition"
+                            },
+                            {
+                              "label": "Articles about Mental Health",
+                              "value": "category:mental-health"
+                            },
+                            {
+                              "label": "The \"Book a consultation\" section on this page",
+                              "value": "book"
+                            },
+                            {
+                              "label": "Another website (type the address below)",
+                              "value": "link"
+                            }
+                          ],
+                          "hint": "Where people go when they click it."
+                        },
+                        {
+                          "name": "link",
+                          "label": "Other website address",
+                          "widget": "string",
+                          "hint": "Only used when \"Another website\" is picked above. Starts with https://",
+                          "required": false
+                        },
+                        {
+                          "name": "en",
+                          "label": "English",
+                          "widget": "object",
+                          "collapsed": false,
+                          "fields": [
+                            {
+                              "name": "label",
+                              "label": "Step text",
+                              "widget": "string"
+                            }
+                          ]
+                        },
+                        {
+                          "name": "es",
+                          "label": "Español",
+                          "widget": "object",
+                          "collapsed": false,
+                          "fields": [
+                            {
+                              "name": "label",
+                              "label": "Step text",
+                              "widget": "string"
+                            }
+                          ]
+                        }
+                      ],
+                      "hint": "The short path on the right side. Drag to reorder. 3 to 5 steps work best.",
+                      "label_singular": "step",
+                      "summary": "{{en.label}}"
+                    },
+                    {
+                      "name": "en",
+                      "label": "English",
+                      "widget": "object",
+                      "collapsed": false,
+                      "fields": [
+                        {
+                          "name": "headline",
+                          "label": "Headline",
+                          "widget": "list",
+                          "field": {
+                            "name": "item",
+                            "label": "Item",
+                            "widget": "string"
+                          },
+                          "hint": "One line per item. Two short lines look best, for example \"By women,\" and \"for women.\" Put `*stars*` around words to make them italic, `**double stars**` for bold, and write `[link text](https://example.com)` for a link.",
+                          "label_singular": "line"
+                        },
+                        {
+                          "name": "subtitle",
+                          "label": "Line under the headline",
+                          "widget": "text",
+                          "hint": "One sentence, about 10 to 15 words."
+                        },
+                        {
+                          "name": "primaryButton",
+                          "label": "First button text",
+                          "widget": "string",
+                          "hint": "1 to 3 words. Leave empty to hide the button.",
+                          "required": false
+                        },
+                        {
+                          "name": "secondaryButton",
+                          "label": "Second button text",
+                          "widget": "string",
+                          "hint": "1 to 3 words. Leave empty to hide the button.",
+                          "required": false
+                        },
+                        {
+                          "name": "stepsLabel",
+                          "label": "Name of the steps list (for screen readers)",
+                          "widget": "string",
+                          "hint": "Not shown on screen. Read aloud to people who use screen readers."
+                        }
+                      ]
+                    },
+                    {
+                      "name": "es",
+                      "label": "Español",
+                      "widget": "object",
+                      "collapsed": false,
+                      "fields": [
+                        {
+                          "name": "headline",
+                          "label": "Headline",
+                          "widget": "list",
+                          "field": {
+                            "name": "item",
+                            "label": "Item",
+                            "widget": "string"
+                          },
+                          "hint": "One line per item. Two short lines look best, for example \"By women,\" and \"for women.\" Put `*stars*` around words to make them italic, `**double stars**` for bold, and write `[link text](https://example.com)` for a link.",
+                          "label_singular": "line"
+                        },
+                        {
+                          "name": "subtitle",
+                          "label": "Line under the headline",
+                          "widget": "text",
+                          "hint": "One sentence, about 10 to 15 words."
+                        },
+                        {
+                          "name": "primaryButton",
+                          "label": "First button text",
+                          "widget": "string",
+                          "hint": "1 to 3 words. Leave empty to hide the button.",
+                          "required": false
+                        },
+                        {
+                          "name": "secondaryButton",
+                          "label": "Second button text",
+                          "widget": "string",
+                          "hint": "1 to 3 words. Leave empty to hide the button.",
+                          "required": false
+                        },
+                        {
+                          "name": "stepsLabel",
+                          "label": "Name of the steps list (for screen readers)",
+                          "widget": "string",
+                          "hint": "Not shown on screen. Read aloud to people who use screen readers."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "name": "topics",
+                  "label": "Explore by topic",
+                  "widget": "object",
+                  "summary": "{{en.eyebrow}}",
+                  "hint": "Topic cards that open the articles about each topic, plus a row of symptoms.",
+                  "fields": [
+                    {
+                      "name": "hidden",
+                      "label": "Hide this section",
+                      "widget": "boolean",
+                      "hint": "Turn on to take the section off the page without deleting it.",
+                      "default": false,
+                      "required": false
+                    },
+                    {
+                      "name": "background",
+                      "label": "Background",
+                      "widget": "select",
+                      "options": [
+                        {
+                          "label": "As designed",
+                          "value": "default"
+                        },
+                        {
+                          "label": "Page background",
+                          "value": "page"
+                        },
+                        {
+                          "label": "Alternate (slightly different shade)",
+                          "value": "alternate"
+                        },
+                        {
+                          "label": "Card color",
+                          "value": "card"
+                        },
+                        {
+                          "label": "Dark band",
+                          "value": "dark"
+                        }
+                      ],
+                      "hint": "The colors themselves are set in Settings → Colors & fonts.",
+                      "default": "default",
+                      "required": false
+                    },
+                    {
+                      "name": "cards",
+                      "label": "Topic cards",
+                      "widget": "list",
+                      "fields": [
+                        {
+                          "name": "target",
+                          "label": "Opens",
+                          "widget": "select",
+                          "options": [
+                            {
+                              "label": "Home page",
+                              "value": "home"
+                            },
+                            {
+                              "label": "Articles page",
+                              "value": "articles"
+                            },
+                            {
+                              "label": "Symptoms page",
+                              "value": "symptoms"
+                            },
+                            {
+                              "label": "Supplements page",
+                              "value": "supplements"
+                            },
+                            {
+                              "label": "Nutrition page",
+                              "value": "nutrition"
+                            },
+                            {
+                              "label": "Resources page",
+                              "value": "resources"
+                            },
+                            {
+                              "label": "Personal check-in (quiz) page",
+                              "value": "quiz"
+                            },
+                            {
+                              "label": "Glossary page",
+                              "value": "glossary"
+                            },
+                            {
+                              "label": "Care on a budget page",
+                              "value": "budget"
+                            },
+                            {
+                              "label": "When to see a doctor page",
+                              "value": "urgent"
+                            },
+                            {
+                              "label": "Privacy page",
+                              "value": "privacy"
+                            },
+                            {
+                              "label": "Articles about Perimenopause",
+                              "value": "category:perimenopause"
+                            },
+                            {
+                              "label": "Articles about Menopause",
+                              "value": "category:menopause"
+                            },
+                            {
+                              "label": "Articles about Exercise",
+                              "value": "category:exercise"
+                            },
+                            {
+                              "label": "Articles about Nutrition",
+                              "value": "category:nutrition"
+                            },
+                            {
+                              "label": "Articles about Mental Health",
+                              "value": "category:mental-health"
+                            },
+                            {
+                              "label": "The \"Book a consultation\" section on this page",
+                              "value": "book"
+                            },
+                            {
+                              "label": "Another website (type the address below)",
+                              "value": "link"
+                            }
+                          ],
+                          "hint": "Pick \"Articles about…\" to show how many articles each topic has."
+                        },
+                        {
+                          "name": "link",
+                          "label": "Other website address",
+                          "widget": "string",
+                          "hint": "Only used when \"Another website\" is picked above. Starts with https://",
+                          "required": false
+                        },
+                        {
+                          "name": "icon",
+                          "label": "Icon",
+                          "widget": "select",
+                          "options": [
+                            {
+                              "label": "Leaf",
+                              "value": "leaf"
+                            },
+                            {
+                              "label": "Sparkle",
+                              "value": "sparkle"
+                            },
+                            {
+                              "label": "Dumbbell",
+                              "value": "dumbbell"
+                            },
+                            {
+                              "label": "Apple",
+                              "value": "apple"
+                            },
+                            {
+                              "label": "Brain",
+                              "value": "brain"
+                            },
+                            {
+                              "label": "Droplet",
+                              "value": "droplet"
+                            },
+                            {
+                              "label": "Heart",
+                              "value": "heart"
+                            },
+                            {
+                              "label": "Sun",
+                              "value": "sun"
+                            },
+                            {
+                              "label": "Moon",
+                              "value": "moon"
+                            },
+                            {
+                              "label": "Users",
+                              "value": "users"
+                            },
+                            {
+                              "label": "Calendar",
+                              "value": "calendar"
+                            },
+                            {
+                              "label": "Bookmark",
+                              "value": "bookmark"
+                            },
+                            {
+                              "label": "Mail",
+                              "value": "mail"
+                            },
+                            {
+                              "label": "Check",
+                              "value": "check"
+                            }
+                          ]
+                        },
+                        {
+                          "name": "tone",
+                          "label": "Color",
+                          "widget": "select",
+                          "options": [
+                            {
+                              "label": "Rose",
+                              "value": "rose"
+                            },
+                            {
+                              "label": "Sage",
+                              "value": "sage"
+                            },
+                            {
+                              "label": "Plum",
+                              "value": "plum"
+                            }
+                          ]
+                        },
+                        {
+                          "name": "en",
+                          "label": "English",
+                          "widget": "object",
+                          "collapsed": false,
+                          "fields": [
+                            {
+                              "name": "label",
+                              "label": "Topic name",
+                              "widget": "string"
+                            }
+                          ]
+                        },
+                        {
+                          "name": "es",
+                          "label": "Español",
+                          "widget": "object",
+                          "collapsed": false,
+                          "fields": [
+                            {
+                              "name": "label",
+                              "label": "Topic name",
+                              "widget": "string"
+                            }
+                          ]
+                        }
+                      ],
+                      "hint": "Drag to reorder.",
+                      "label_singular": "topic card",
+                      "summary": "{{en.label}}"
+                    },
+                    {
+                      "name": "showSymptoms",
+                      "label": "Show the \"start with a symptom\" row",
+                      "widget": "boolean",
+                      "hint": "Lists every symptom page as a button.",
+                      "default": true
+                    },
+                    {
+                      "name": "browseTarget",
+                      "label": "Bottom button goes to",
+                      "widget": "select",
+                      "options": [
+                        {
+                          "label": "Home page",
+                          "value": "home"
+                        },
+                        {
+                          "label": "Articles page",
+                          "value": "articles"
+                        },
+                        {
+                          "label": "Symptoms page",
+                          "value": "symptoms"
+                        },
+                        {
+                          "label": "Supplements page",
+                          "value": "supplements"
+                        },
+                        {
+                          "label": "Nutrition page",
+                          "value": "nutrition"
+                        },
+                        {
+                          "label": "Resources page",
+                          "value": "resources"
+                        },
+                        {
+                          "label": "Personal check-in (quiz) page",
+                          "value": "quiz"
+                        },
+                        {
+                          "label": "Glossary page",
+                          "value": "glossary"
+                        },
+                        {
+                          "label": "Care on a budget page",
+                          "value": "budget"
+                        },
+                        {
+                          "label": "When to see a doctor page",
+                          "value": "urgent"
+                        },
+                        {
+                          "label": "Privacy page",
+                          "value": "privacy"
+                        },
+                        {
+                          "label": "Articles about Perimenopause",
+                          "value": "category:perimenopause"
+                        },
+                        {
+                          "label": "Articles about Menopause",
+                          "value": "category:menopause"
+                        },
+                        {
+                          "label": "Articles about Exercise",
+                          "value": "category:exercise"
+                        },
+                        {
+                          "label": "Articles about Nutrition",
+                          "value": "category:nutrition"
+                        },
+                        {
+                          "label": "Articles about Mental Health",
+                          "value": "category:mental-health"
+                        },
+                        {
+                          "label": "The \"Book a consultation\" section on this page",
+                          "value": "book"
+                        },
+                        {
+                          "label": "Another website (type the address below)",
+                          "value": "link"
+                        }
+                      ],
+                      "hint": "Where people go when they click it."
+                    },
+                    {
+                      "name": "browseLink",
+                      "label": "Other website address",
+                      "widget": "string",
+                      "hint": "Only used when \"Another website\" is picked above. Starts with https://",
+                      "required": false
+                    },
+                    {
+                      "name": "en",
+                      "label": "English",
+                      "widget": "object",
+                      "collapsed": false,
+                      "fields": [
+                        {
+                          "name": "eyebrow",
+                          "label": "Small label above the title",
+                          "widget": "string",
+                          "hint": "Short, in capital letters."
+                        },
+                        {
+                          "name": "title",
+                          "label": "Title",
+                          "widget": "string",
+                          "hint": "Put `*stars*` around words to make them italic, `**double stars**` for bold, and write `[link text](https://example.com)` for a link."
+                        },
+                        {
+                          "name": "intro",
+                          "label": "Text under the title",
+                          "widget": "text"
+                        },
+                        {
+                          "name": "symptomsHeading",
+                          "label": "Symptom row: heading",
+                          "widget": "string"
+                        },
+                        {
+                          "name": "symptomsText",
+                          "label": "Symptom row: text",
+                          "widget": "string"
+                        },
+                        {
+                          "name": "seeAll",
+                          "label": "Symptom row: \"see all\" button",
+                          "widget": "string"
+                        },
+                        {
+                          "name": "browseButton",
+                          "label": "Bottom button text",
+                          "widget": "string",
+                          "hint": "Leave empty to hide the button.",
+                          "required": false
+                        },
+                        {
+                          "name": "article",
+                          "label": "Word for one article",
+                          "widget": "string",
+                          "hint": "Used in \"1 article\"."
+                        },
+                        {
+                          "name": "articles",
+                          "label": "Word for several articles",
+                          "widget": "string",
+                          "hint": "Used in \"3 articles\"."
+                        },
+                        {
+                          "name": "supplements",
+                          "label": "Word for supplements",
+                          "widget": "string",
+                          "hint": "Used in \"8 supplements\"."
+                        },
+                        {
+                          "name": "comingSoon",
+                          "label": "Text when a topic has no articles yet",
+                          "widget": "string"
+                        }
+                      ]
+                    },
+                    {
+                      "name": "es",
+                      "label": "Español",
+                      "widget": "object",
+                      "collapsed": false,
+                      "fields": [
+                        {
+                          "name": "eyebrow",
+                          "label": "Small label above the title",
+                          "widget": "string",
+                          "hint": "Short, in capital letters."
+                        },
+                        {
+                          "name": "title",
+                          "label": "Title",
+                          "widget": "string",
+                          "hint": "Put `*stars*` around words to make them italic, `**double stars**` for bold, and write `[link text](https://example.com)` for a link."
+                        },
+                        {
+                          "name": "intro",
+                          "label": "Text under the title",
+                          "widget": "text"
+                        },
+                        {
+                          "name": "symptomsHeading",
+                          "label": "Symptom row: heading",
+                          "widget": "string"
+                        },
+                        {
+                          "name": "symptomsText",
+                          "label": "Symptom row: text",
+                          "widget": "string"
+                        },
+                        {
+                          "name": "seeAll",
+                          "label": "Symptom row: \"see all\" button",
+                          "widget": "string"
+                        },
+                        {
+                          "name": "browseButton",
+                          "label": "Bottom button text",
+                          "widget": "string",
+                          "hint": "Leave empty to hide the button.",
+                          "required": false
+                        },
+                        {
+                          "name": "article",
+                          "label": "Word for one article",
+                          "widget": "string",
+                          "hint": "Used in \"1 article\"."
+                        },
+                        {
+                          "name": "articles",
+                          "label": "Word for several articles",
+                          "widget": "string",
+                          "hint": "Used in \"3 articles\"."
+                        },
+                        {
+                          "name": "supplements",
+                          "label": "Word for supplements",
+                          "widget": "string",
+                          "hint": "Used in \"8 supplements\"."
+                        },
+                        {
+                          "name": "comingSoon",
+                          "label": "Text when a topic has no articles yet",
+                          "widget": "string"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "name": "checkin",
+                  "label": "Check-in (quiz) banner",
+                  "widget": "object",
+                  "summary": "{{en.title}}",
+                  "hint": "Invites people to take the 5-question check-in.",
+                  "fields": [
+                    {
+                      "name": "hidden",
+                      "label": "Hide this section",
+                      "widget": "boolean",
+                      "hint": "Turn on to take the section off the page without deleting it.",
+                      "default": false,
+                      "required": false
+                    },
+                    {
+                      "name": "background",
+                      "label": "Background",
+                      "widget": "select",
+                      "options": [
+                        {
+                          "label": "As designed",
+                          "value": "default"
+                        },
+                        {
+                          "label": "Page background",
+                          "value": "page"
+                        },
+                        {
+                          "label": "Alternate (slightly different shade)",
+                          "value": "alternate"
+                        },
+                        {
+                          "label": "Card color",
+                          "value": "card"
+                        },
+                        {
+                          "label": "Dark band",
+                          "value": "dark"
+                        }
+                      ],
+                      "hint": "The colors themselves are set in Settings → Colors & fonts.",
+                      "default": "default",
+                      "required": false
+                    },
+                    {
+                      "name": "buttonTarget",
+                      "label": "Button goes to",
+                      "widget": "select",
+                      "options": [
+                        {
+                          "label": "Home page",
+                          "value": "home"
+                        },
+                        {
+                          "label": "Articles page",
+                          "value": "articles"
+                        },
+                        {
+                          "label": "Symptoms page",
+                          "value": "symptoms"
+                        },
+                        {
+                          "label": "Supplements page",
+                          "value": "supplements"
+                        },
+                        {
+                          "label": "Nutrition page",
+                          "value": "nutrition"
+                        },
+                        {
+                          "label": "Resources page",
+                          "value": "resources"
+                        },
+                        {
+                          "label": "Personal check-in (quiz) page",
+                          "value": "quiz"
+                        },
+                        {
+                          "label": "Glossary page",
+                          "value": "glossary"
+                        },
+                        {
+                          "label": "Care on a budget page",
+                          "value": "budget"
+                        },
+                        {
+                          "label": "When to see a doctor page",
+                          "value": "urgent"
+                        },
+                        {
+                          "label": "Privacy page",
+                          "value": "privacy"
+                        },
+                        {
+                          "label": "Articles about Perimenopause",
+                          "value": "category:perimenopause"
+                        },
+                        {
+                          "label": "Articles about Menopause",
+                          "value": "category:menopause"
+                        },
+                        {
+                          "label": "Articles about Exercise",
+                          "value": "category:exercise"
+                        },
+                        {
+                          "label": "Articles about Nutrition",
+                          "value": "category:nutrition"
+                        },
+                        {
+                          "label": "Articles about Mental Health",
+                          "value": "category:mental-health"
+                        },
+                        {
+                          "label": "The \"Book a consultation\" section on this page",
+                          "value": "book"
+                        },
+                        {
+                          "label": "Another website (type the address below)",
+                          "value": "link"
+                        }
+                      ],
+                      "hint": "Where people go when they click it."
+                    },
+                    {
+                      "name": "buttonLink",
+                      "label": "Other website address",
+                      "widget": "string",
+                      "hint": "Only used when \"Another website\" is picked above. Starts with https://",
+                      "required": false
+                    },
+                    {
+                      "name": "en",
+                      "label": "English",
+                      "widget": "object",
+                      "collapsed": false,
+                      "fields": [
+                        {
+                          "name": "eyebrow",
+                          "label": "Small label above the title",
+                          "widget": "string",
+                          "hint": "Short, in capital letters."
+                        },
+                        {
+                          "name": "title",
+                          "label": "Title",
+                          "widget": "string",
+                          "hint": "Put `*stars*` around words to make them italic, `**double stars**` for bold, and write `[link text](https://example.com)` for a link."
+                        },
+                        {
+                          "name": "text",
+                          "label": "Text",
+                          "widget": "text",
+                          "hint": "1 or 2 sentences."
+                        },
+                        {
+                          "name": "button",
+                          "label": "Button text",
+                          "widget": "string",
+                          "hint": "Leave empty to hide the button.",
+                          "required": false
+                        },
+                        {
+                          "name": "steps",
+                          "label": "Numbered steps",
+                          "widget": "list",
+                          "field": {
+                            "name": "item",
+                            "label": "Item",
+                            "widget": "string"
+                          },
+                          "hint": "Short steps shown on the right. Numbers are added for you.",
+                          "label_singular": "step"
+                        },
+                        {
+                          "name": "stepsLabel",
+                          "label": "Name of the steps list (for screen readers)",
+                          "widget": "string",
+                          "hint": "Not shown on screen."
+                        }
+                      ]
+                    },
+                    {
+                      "name": "es",
+                      "label": "Español",
+                      "widget": "object",
+                      "collapsed": false,
+                      "fields": [
+                        {
+                          "name": "eyebrow",
+                          "label": "Small label above the title",
+                          "widget": "string",
+                          "hint": "Short, in capital letters."
+                        },
+                        {
+                          "name": "title",
+                          "label": "Title",
+                          "widget": "string",
+                          "hint": "Put `*stars*` around words to make them italic, `**double stars**` for bold, and write `[link text](https://example.com)` for a link."
+                        },
+                        {
+                          "name": "text",
+                          "label": "Text",
+                          "widget": "text",
+                          "hint": "1 or 2 sentences."
+                        },
+                        {
+                          "name": "button",
+                          "label": "Button text",
+                          "widget": "string",
+                          "hint": "Leave empty to hide the button.",
+                          "required": false
+                        },
+                        {
+                          "name": "steps",
+                          "label": "Numbered steps",
+                          "widget": "list",
+                          "field": {
+                            "name": "item",
+                            "label": "Item",
+                            "widget": "string"
+                          },
+                          "hint": "Short steps shown on the right. Numbers are added for you.",
+                          "label_singular": "step"
+                        },
+                        {
+                          "name": "stepsLabel",
+                          "label": "Name of the steps list (for screen readers)",
+                          "widget": "string",
+                          "hint": "Not shown on screen."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "name": "consultation",
+                  "label": "Book a consultation",
+                  "widget": "object",
+                  "summary": "{{en.title}}",
+                  "hint": "The booking band. Its button opens the booking link from Settings → Contact & booking. Keep only one of these on the page.",
+                  "fields": [
+                    {
+                      "name": "hidden",
+                      "label": "Hide this section",
+                      "widget": "boolean",
+                      "hint": "Turn on to take the section off the page without deleting it.",
+                      "default": false,
+                      "required": false
+                    },
+                    {
+                      "name": "en",
+                      "label": "English",
+                      "widget": "object",
+                      "collapsed": false,
+                      "fields": [
+                        {
+                          "name": "title",
+                          "label": "Title",
+                          "widget": "string",
+                          "hint": "Put `*stars*` around words to make them italic, `**double stars**` for bold, and write `[link text](https://example.com)` for a link."
+                        },
+                        {
+                          "name": "text",
+                          "label": "Text",
+                          "widget": "text",
+                          "hint": "One short line, for example \"30 minutes, in English or Spanish.\""
+                        },
+                        {
+                          "name": "button",
+                          "label": "Button text",
+                          "widget": "string"
+                        }
+                      ]
+                    },
+                    {
+                      "name": "es",
+                      "label": "Español",
+                      "widget": "object",
+                      "collapsed": false,
+                      "fields": [
+                        {
+                          "name": "title",
+                          "label": "Title",
+                          "widget": "string",
+                          "hint": "Put `*stars*` around words to make them italic, `**double stars**` for bold, and write `[link text](https://example.com)` for a link."
+                        },
+                        {
+                          "name": "text",
+                          "label": "Text",
+                          "widget": "text",
+                          "hint": "One short line, for example \"30 minutes, in English or Spanish.\""
+                        },
+                        {
+                          "name": "button",
+                          "label": "Button text",
+                          "widget": "string"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "name": "text",
+                  "label": "Text",
+                  "widget": "object",
+                  "summary": "{{en.title}}",
+                  "hint": "A title and a few paragraphs. Good for a welcome note or an announcement.",
+                  "fields": [
+                    {
+                      "name": "hidden",
+                      "label": "Hide this section",
+                      "widget": "boolean",
+                      "hint": "Turn on to take the section off the page without deleting it.",
+                      "default": false,
+                      "required": false
+                    },
+                    {
+                      "name": "background",
+                      "label": "Background",
+                      "widget": "select",
+                      "options": [
+                        {
+                          "label": "Page background",
+                          "value": "page"
+                        },
+                        {
+                          "label": "Alternate (slightly different shade)",
+                          "value": "alternate"
+                        },
+                        {
+                          "label": "Card color",
+                          "value": "card"
+                        },
+                        {
+                          "label": "Dark band",
+                          "value": "dark"
+                        }
+                      ],
+                      "hint": "The colors themselves are set in Settings → Colors & fonts.",
+                      "default": "page",
+                      "required": false
+                    },
+                    {
+                      "name": "align",
+                      "label": "Text alignment",
+                      "widget": "select",
+                      "options": [
+                        {
+                          "label": "Left",
+                          "value": "left"
+                        },
+                        {
+                          "label": "Centered",
+                          "value": "center"
+                        }
+                      ],
+                      "default": "left"
+                    },
+                    {
+                      "name": "buttonTarget",
+                      "label": "Button goes to",
+                      "widget": "select",
+                      "options": [
+                        {
+                          "label": "Home page",
+                          "value": "home"
+                        },
+                        {
+                          "label": "Articles page",
+                          "value": "articles"
+                        },
+                        {
+                          "label": "Symptoms page",
+                          "value": "symptoms"
+                        },
+                        {
+                          "label": "Supplements page",
+                          "value": "supplements"
+                        },
+                        {
+                          "label": "Nutrition page",
+                          "value": "nutrition"
+                        },
+                        {
+                          "label": "Resources page",
+                          "value": "resources"
+                        },
+                        {
+                          "label": "Personal check-in (quiz) page",
+                          "value": "quiz"
+                        },
+                        {
+                          "label": "Glossary page",
+                          "value": "glossary"
+                        },
+                        {
+                          "label": "Care on a budget page",
+                          "value": "budget"
+                        },
+                        {
+                          "label": "When to see a doctor page",
+                          "value": "urgent"
+                        },
+                        {
+                          "label": "Privacy page",
+                          "value": "privacy"
+                        },
+                        {
+                          "label": "Articles about Perimenopause",
+                          "value": "category:perimenopause"
+                        },
+                        {
+                          "label": "Articles about Menopause",
+                          "value": "category:menopause"
+                        },
+                        {
+                          "label": "Articles about Exercise",
+                          "value": "category:exercise"
+                        },
+                        {
+                          "label": "Articles about Nutrition",
+                          "value": "category:nutrition"
+                        },
+                        {
+                          "label": "Articles about Mental Health",
+                          "value": "category:mental-health"
+                        },
+                        {
+                          "label": "The \"Book a consultation\" section on this page",
+                          "value": "book"
+                        },
+                        {
+                          "label": "Another website (type the address below)",
+                          "value": "link"
+                        }
+                      ],
+                      "hint": "Only used if you write button text below.",
+                      "required": false
+                    },
+                    {
+                      "name": "buttonLink",
+                      "label": "Other website address",
+                      "widget": "string",
+                      "hint": "Only used when \"Another website\" is picked above. Starts with https://",
+                      "required": false
+                    },
+                    {
+                      "name": "en",
+                      "label": "English",
+                      "widget": "object",
+                      "collapsed": false,
+                      "fields": [
+                        {
+                          "name": "eyebrow",
+                          "label": "Small label above the title",
+                          "widget": "string",
+                          "hint": "Optional. Short, in capital letters.",
+                          "required": false
+                        },
+                        {
+                          "name": "title",
+                          "label": "Title",
+                          "widget": "string",
+                          "hint": "Put `*stars*` around words to make them italic, `**double stars**` for bold, and write `[link text](https://example.com)` for a link.",
+                          "required": false
+                        },
+                        {
+                          "name": "body",
+                          "label": "Text",
+                          "widget": "text",
+                          "hint": "Put `*stars*` around words to make them italic, `**double stars**` for bold, and write `[link text](https://example.com)` for a link. Leave a blank line between paragraphs.",
+                          "required": false
+                        },
+                        {
+                          "name": "button",
+                          "label": "Button text",
+                          "widget": "string",
+                          "hint": "Optional. Leave empty for no button.",
+                          "required": false
+                        }
+                      ]
+                    },
+                    {
+                      "name": "es",
+                      "label": "Español",
+                      "widget": "object",
+                      "collapsed": false,
+                      "fields": [
+                        {
+                          "name": "eyebrow",
+                          "label": "Small label above the title",
+                          "widget": "string",
+                          "hint": "Optional. Short, in capital letters.",
+                          "required": false
+                        },
+                        {
+                          "name": "title",
+                          "label": "Title",
+                          "widget": "string",
+                          "hint": "Put `*stars*` around words to make them italic, `**double stars**` for bold, and write `[link text](https://example.com)` for a link.",
+                          "required": false
+                        },
+                        {
+                          "name": "body",
+                          "label": "Text",
+                          "widget": "text",
+                          "hint": "Put `*stars*` around words to make them italic, `**double stars**` for bold, and write `[link text](https://example.com)` for a link. Leave a blank line between paragraphs.",
+                          "required": false
+                        },
+                        {
+                          "name": "button",
+                          "label": "Button text",
+                          "widget": "string",
+                          "hint": "Optional. Leave empty for no button.",
+                          "required": false
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "name": "imageText",
+                  "label": "Photo with text",
+                  "widget": "object",
+                  "summary": "{{en.title}}",
+                  "hint": "A photo next to a title and text. Good for \"About Jessica\" or explaining a service.",
+                  "fields": [
+                    {
+                      "name": "hidden",
+                      "label": "Hide this section",
+                      "widget": "boolean",
+                      "hint": "Turn on to take the section off the page without deleting it.",
+                      "default": false,
+                      "required": false
+                    },
+                    {
+                      "name": "background",
+                      "label": "Background",
+                      "widget": "select",
+                      "options": [
+                        {
+                          "label": "Page background",
+                          "value": "page"
+                        },
+                        {
+                          "label": "Alternate (slightly different shade)",
+                          "value": "alternate"
+                        },
+                        {
+                          "label": "Card color",
+                          "value": "card"
+                        },
+                        {
+                          "label": "Dark band",
+                          "value": "dark"
+                        }
+                      ],
+                      "hint": "The colors themselves are set in Settings → Colors & fonts.",
+                      "default": "page",
+                      "required": false
+                    },
+                    {
+                      "name": "photo",
+                      "label": "Photo from the site",
+                      "widget": "select",
+                      "options": [
+                        {
+                          "label": "Hands holding a flower",
+                          "value": "assets/photos/hands-flower.jpg"
+                        },
+                        {
+                          "label": "Portrait in the studio",
+                          "value": "assets/photos/portrait-studio.jpg"
+                        },
+                        {
+                          "label": "Portrait on a terrace",
+                          "value": "assets/photos/portrait-terrace.jpg"
+                        },
+                        {
+                          "label": "Calm, relaxed moment",
+                          "value": "assets/photos/calm-boho.jpg"
+                        },
+                        {
+                          "label": "Thoughtful moment",
+                          "value": "assets/photos/reflective.jpg"
+                        },
+                        {
+                          "label": "Cooking in the kitchen",
+                          "value": "assets/photos/nutrition-kitchen.jpg"
+                        },
+                        {
+                          "label": "Fresh greens",
+                          "value": "assets/photos/nutrition-greens.jpg"
+                        },
+                        {
+                          "label": "Exercising",
+                          "value": "assets/photos/exercise-situps.jpg"
+                        }
+                      ],
+                      "hint": "Pick one of the site's photos, or upload your own below.",
+                      "required": false
+                    },
+                    {
+                      "name": "image",
+                      "label": "Or upload your own photo",
+                      "widget": "image",
+                      "hint": "If you upload a photo here, it is used instead of the one picked above. Wide, bright photos work best.",
+                      "required": false
+                    },
+                    {
+                      "name": "side",
+                      "label": "Photo side",
+                      "widget": "select",
+                      "options": [
+                        {
+                          "label": "Photo on the left",
+                          "value": "left"
+                        },
+                        {
+                          "label": "Photo on the right",
+                          "value": "right"
+                        }
+                      ],
+                      "hint": "On phones the photo is always on top.",
+                      "default": "left"
+                    },
+                    {
+                      "name": "buttonTarget",
+                      "label": "Button goes to",
+                      "widget": "select",
+                      "options": [
+                        {
+                          "label": "Home page",
+                          "value": "home"
+                        },
+                        {
+                          "label": "Articles page",
+                          "value": "articles"
+                        },
+                        {
+                          "label": "Symptoms page",
+                          "value": "symptoms"
+                        },
+                        {
+                          "label": "Supplements page",
+                          "value": "supplements"
+                        },
+                        {
+                          "label": "Nutrition page",
+                          "value": "nutrition"
+                        },
+                        {
+                          "label": "Resources page",
+                          "value": "resources"
+                        },
+                        {
+                          "label": "Personal check-in (quiz) page",
+                          "value": "quiz"
+                        },
+                        {
+                          "label": "Glossary page",
+                          "value": "glossary"
+                        },
+                        {
+                          "label": "Care on a budget page",
+                          "value": "budget"
+                        },
+                        {
+                          "label": "When to see a doctor page",
+                          "value": "urgent"
+                        },
+                        {
+                          "label": "Privacy page",
+                          "value": "privacy"
+                        },
+                        {
+                          "label": "Articles about Perimenopause",
+                          "value": "category:perimenopause"
+                        },
+                        {
+                          "label": "Articles about Menopause",
+                          "value": "category:menopause"
+                        },
+                        {
+                          "label": "Articles about Exercise",
+                          "value": "category:exercise"
+                        },
+                        {
+                          "label": "Articles about Nutrition",
+                          "value": "category:nutrition"
+                        },
+                        {
+                          "label": "Articles about Mental Health",
+                          "value": "category:mental-health"
+                        },
+                        {
+                          "label": "The \"Book a consultation\" section on this page",
+                          "value": "book"
+                        },
+                        {
+                          "label": "Another website (type the address below)",
+                          "value": "link"
+                        }
+                      ],
+                      "hint": "Only used if you write button text below.",
+                      "required": false
+                    },
+                    {
+                      "name": "buttonLink",
+                      "label": "Other website address",
+                      "widget": "string",
+                      "hint": "Only used when \"Another website\" is picked above. Starts with https://",
+                      "required": false
+                    },
+                    {
+                      "name": "en",
+                      "label": "English",
+                      "widget": "object",
+                      "collapsed": false,
+                      "fields": [
+                        {
+                          "name": "imageAlt",
+                          "label": "Photo description",
+                          "widget": "string",
+                          "hint": "A few words describing the photo, read aloud to people who cannot see it.",
+                          "required": false
+                        },
+                        {
+                          "name": "eyebrow",
+                          "label": "Small label above the title",
+                          "widget": "string",
+                          "hint": "Optional. Short, in capital letters.",
+                          "required": false
+                        },
+                        {
+                          "name": "title",
+                          "label": "Title",
+                          "widget": "string",
+                          "hint": "Put `*stars*` around words to make them italic, `**double stars**` for bold, and write `[link text](https://example.com)` for a link.",
+                          "required": false
+                        },
+                        {
+                          "name": "body",
+                          "label": "Text",
+                          "widget": "text",
+                          "hint": "Put `*stars*` around words to make them italic, `**double stars**` for bold, and write `[link text](https://example.com)` for a link. Leave a blank line between paragraphs.",
+                          "required": false
+                        },
+                        {
+                          "name": "button",
+                          "label": "Button text",
+                          "widget": "string",
+                          "hint": "Optional. Leave empty for no button.",
+                          "required": false
+                        }
+                      ]
+                    },
+                    {
+                      "name": "es",
+                      "label": "Español",
+                      "widget": "object",
+                      "collapsed": false,
+                      "fields": [
+                        {
+                          "name": "imageAlt",
+                          "label": "Photo description",
+                          "widget": "string",
+                          "hint": "A few words describing the photo, read aloud to people who cannot see it.",
+                          "required": false
+                        },
+                        {
+                          "name": "eyebrow",
+                          "label": "Small label above the title",
+                          "widget": "string",
+                          "hint": "Optional. Short, in capital letters.",
+                          "required": false
+                        },
+                        {
+                          "name": "title",
+                          "label": "Title",
+                          "widget": "string",
+                          "hint": "Put `*stars*` around words to make them italic, `**double stars**` for bold, and write `[link text](https://example.com)` for a link.",
+                          "required": false
+                        },
+                        {
+                          "name": "body",
+                          "label": "Text",
+                          "widget": "text",
+                          "hint": "Put `*stars*` around words to make them italic, `**double stars**` for bold, and write `[link text](https://example.com)` for a link. Leave a blank line between paragraphs.",
+                          "required": false
+                        },
+                        {
+                          "name": "button",
+                          "label": "Button text",
+                          "widget": "string",
+                          "hint": "Optional. Leave empty for no button.",
+                          "required": false
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "name": "quotes",
+                  "label": "Quotes / testimonials",
+                  "widget": "object",
+                  "summary": "{{en.title}}",
+                  "hint": "Kind words from women you have helped. Only use real quotes, with permission.",
+                  "fields": [
+                    {
+                      "name": "hidden",
+                      "label": "Hide this section",
+                      "widget": "boolean",
+                      "hint": "Turn on to take the section off the page without deleting it.",
+                      "default": false,
+                      "required": false
+                    },
+                    {
+                      "name": "background",
+                      "label": "Background",
+                      "widget": "select",
+                      "options": [
+                        {
+                          "label": "Page background",
+                          "value": "page"
+                        },
+                        {
+                          "label": "Alternate (slightly different shade)",
+                          "value": "alternate"
+                        },
+                        {
+                          "label": "Card color",
+                          "value": "card"
+                        },
+                        {
+                          "label": "Dark band",
+                          "value": "dark"
+                        }
+                      ],
+                      "hint": "The colors themselves are set in Settings → Colors & fonts.",
+                      "default": "page",
+                      "required": false
+                    },
+                    {
+                      "name": "en",
+                      "label": "English",
+                      "widget": "object",
+                      "collapsed": false,
+                      "fields": [
+                        {
+                          "name": "eyebrow",
+                          "label": "Small label above the title",
+                          "widget": "string",
+                          "hint": "Optional. Short, in capital letters.",
+                          "required": false
+                        },
+                        {
+                          "name": "title",
+                          "label": "Title",
+                          "widget": "string",
+                          "hint": "Put `*stars*` around words to make them italic, `**double stars**` for bold, and write `[link text](https://example.com)` for a link.",
+                          "required": false
+                        },
+                        {
+                          "name": "quotes",
+                          "label": "Quotes",
+                          "widget": "list",
+                          "fields": [
+                            {
+                              "name": "quote",
+                              "label": "Quote",
+                              "widget": "text",
+                              "hint": "1 to 3 sentences."
+                            },
+                            {
+                              "name": "name",
+                              "label": "Name",
+                              "widget": "string",
+                              "hint": "For example \"María, 52\". A first name is enough.",
+                              "required": false
+                            },
+                            {
+                              "name": "detail",
+                              "label": "Detail",
+                              "widget": "string",
+                              "hint": "Optional, for example a city.",
+                              "required": false
+                            }
+                          ],
+                          "hint": "Drag to reorder.",
+                          "label_singular": "quote",
+                          "summary": "{{fields.name}}: {{fields.quote}}"
+                        }
+                      ]
+                    },
+                    {
+                      "name": "es",
+                      "label": "Español",
+                      "widget": "object",
+                      "collapsed": false,
+                      "fields": [
+                        {
+                          "name": "eyebrow",
+                          "label": "Small label above the title",
+                          "widget": "string",
+                          "hint": "Optional. Short, in capital letters.",
+                          "required": false
+                        },
+                        {
+                          "name": "title",
+                          "label": "Title",
+                          "widget": "string",
+                          "hint": "Put `*stars*` around words to make them italic, `**double stars**` for bold, and write `[link text](https://example.com)` for a link.",
+                          "required": false
+                        },
+                        {
+                          "name": "quotes",
+                          "label": "Quotes",
+                          "widget": "list",
+                          "fields": [
+                            {
+                              "name": "quote",
+                              "label": "Quote",
+                              "widget": "text",
+                              "hint": "1 to 3 sentences."
+                            },
+                            {
+                              "name": "name",
+                              "label": "Name",
+                              "widget": "string",
+                              "hint": "For example \"María, 52\". A first name is enough.",
+                              "required": false
+                            },
+                            {
+                              "name": "detail",
+                              "label": "Detail",
+                              "widget": "string",
+                              "hint": "Optional, for example a city.",
+                              "required": false
+                            }
+                          ],
+                          "hint": "Drag to reorder.",
+                          "label_singular": "quote",
+                          "summary": "{{fields.name}}: {{fields.quote}}"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "name": "cta",
+                  "label": "Button banner",
+                  "widget": "object",
+                  "summary": "{{en.title}}",
+                  "hint": "A colored band with a short message and one big button. Good for a newsletter, an event or a new article.",
+                  "fields": [
+                    {
+                      "name": "hidden",
+                      "label": "Hide this section",
+                      "widget": "boolean",
+                      "hint": "Turn on to take the section off the page without deleting it.",
+                      "default": false,
+                      "required": false
+                    },
+                    {
+                      "name": "background",
+                      "label": "Background",
+                      "widget": "select",
+                      "options": [
+                        {
+                          "label": "Page background",
+                          "value": "page"
+                        },
+                        {
+                          "label": "Alternate (slightly different shade)",
+                          "value": "alternate"
+                        },
+                        {
+                          "label": "Card color",
+                          "value": "card"
+                        },
+                        {
+                          "label": "Dark band",
+                          "value": "dark"
+                        }
+                      ],
+                      "hint": "The colors themselves are set in Settings → Colors & fonts.",
+                      "default": "page",
+                      "required": false
+                    },
+                    {
+                      "name": "buttonTarget",
+                      "label": "Button goes to",
+                      "widget": "select",
+                      "options": [
+                        {
+                          "label": "Home page",
+                          "value": "home"
+                        },
+                        {
+                          "label": "Articles page",
+                          "value": "articles"
+                        },
+                        {
+                          "label": "Symptoms page",
+                          "value": "symptoms"
+                        },
+                        {
+                          "label": "Supplements page",
+                          "value": "supplements"
+                        },
+                        {
+                          "label": "Nutrition page",
+                          "value": "nutrition"
+                        },
+                        {
+                          "label": "Resources page",
+                          "value": "resources"
+                        },
+                        {
+                          "label": "Personal check-in (quiz) page",
+                          "value": "quiz"
+                        },
+                        {
+                          "label": "Glossary page",
+                          "value": "glossary"
+                        },
+                        {
+                          "label": "Care on a budget page",
+                          "value": "budget"
+                        },
+                        {
+                          "label": "When to see a doctor page",
+                          "value": "urgent"
+                        },
+                        {
+                          "label": "Privacy page",
+                          "value": "privacy"
+                        },
+                        {
+                          "label": "Articles about Perimenopause",
+                          "value": "category:perimenopause"
+                        },
+                        {
+                          "label": "Articles about Menopause",
+                          "value": "category:menopause"
+                        },
+                        {
+                          "label": "Articles about Exercise",
+                          "value": "category:exercise"
+                        },
+                        {
+                          "label": "Articles about Nutrition",
+                          "value": "category:nutrition"
+                        },
+                        {
+                          "label": "Articles about Mental Health",
+                          "value": "category:mental-health"
+                        },
+                        {
+                          "label": "The \"Book a consultation\" section on this page",
+                          "value": "book"
+                        },
+                        {
+                          "label": "Another website (type the address below)",
+                          "value": "link"
+                        }
+                      ],
+                      "hint": "Where people go when they click it."
+                    },
+                    {
+                      "name": "buttonLink",
+                      "label": "Other website address",
+                      "widget": "string",
+                      "hint": "Only used when \"Another website\" is picked above. Starts with https://",
+                      "required": false
+                    },
+                    {
+                      "name": "en",
+                      "label": "English",
+                      "widget": "object",
+                      "collapsed": false,
+                      "fields": [
+                        {
+                          "name": "eyebrow",
+                          "label": "Small label above the title",
+                          "widget": "string",
+                          "hint": "Optional. Short, in capital letters.",
+                          "required": false
+                        },
+                        {
+                          "name": "title",
+                          "label": "Title",
+                          "widget": "string",
+                          "hint": "Put `*stars*` around words to make them italic, `**double stars**` for bold, and write `[link text](https://example.com)` for a link."
+                        },
+                        {
+                          "name": "text",
+                          "label": "Text",
+                          "widget": "text",
+                          "hint": "Optional. One or two sentences. Put `*stars*` around words to make them italic, `**double stars**` for bold, and write `[link text](https://example.com)` for a link.",
+                          "required": false
+                        },
+                        {
+                          "name": "button",
+                          "label": "Button text",
+                          "widget": "string",
+                          "hint": "1 to 4 words."
+                        }
+                      ]
+                    },
+                    {
+                      "name": "es",
+                      "label": "Español",
+                      "widget": "object",
+                      "collapsed": false,
+                      "fields": [
+                        {
+                          "name": "eyebrow",
+                          "label": "Small label above the title",
+                          "widget": "string",
+                          "hint": "Optional. Short, in capital letters.",
+                          "required": false
+                        },
+                        {
+                          "name": "title",
+                          "label": "Title",
+                          "widget": "string",
+                          "hint": "Put `*stars*` around words to make them italic, `**double stars**` for bold, and write `[link text](https://example.com)` for a link."
+                        },
+                        {
+                          "name": "text",
+                          "label": "Text",
+                          "widget": "text",
+                          "hint": "Optional. One or two sentences. Put `*stars*` around words to make them italic, `**double stars**` for bold, and write `[link text](https://example.com)` for a link.",
+                          "required": false
+                        },
+                        {
+                          "name": "button",
+                          "label": "Button text",
+                          "widget": "string",
+                          "hint": "1 to 4 words."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "name": "faq",
+                  "label": "Questions & answers",
+                  "widget": "object",
+                  "summary": "{{en.title}}",
+                  "hint": "Questions people can click to open the answer.",
+                  "fields": [
+                    {
+                      "name": "hidden",
+                      "label": "Hide this section",
+                      "widget": "boolean",
+                      "hint": "Turn on to take the section off the page without deleting it.",
+                      "default": false,
+                      "required": false
+                    },
+                    {
+                      "name": "background",
+                      "label": "Background",
+                      "widget": "select",
+                      "options": [
+                        {
+                          "label": "Page background",
+                          "value": "page"
+                        },
+                        {
+                          "label": "Alternate (slightly different shade)",
+                          "value": "alternate"
+                        },
+                        {
+                          "label": "Card color",
+                          "value": "card"
+                        },
+                        {
+                          "label": "Dark band",
+                          "value": "dark"
+                        }
+                      ],
+                      "hint": "The colors themselves are set in Settings → Colors & fonts.",
+                      "default": "page",
+                      "required": false
+                    },
+                    {
+                      "name": "en",
+                      "label": "English",
+                      "widget": "object",
+                      "collapsed": false,
+                      "fields": [
+                        {
+                          "name": "eyebrow",
+                          "label": "Small label above the title",
+                          "widget": "string",
+                          "hint": "Optional. Short, in capital letters.",
+                          "required": false
+                        },
+                        {
+                          "name": "title",
+                          "label": "Title",
+                          "widget": "string",
+                          "hint": "Put `*stars*` around words to make them italic, `**double stars**` for bold, and write `[link text](https://example.com)` for a link.",
+                          "required": false
+                        },
+                        {
+                          "name": "intro",
+                          "label": "Text under the title",
+                          "widget": "text",
+                          "hint": "Optional. Put `*stars*` around words to make them italic, `**double stars**` for bold, and write `[link text](https://example.com)` for a link. Leave a blank line between paragraphs.",
+                          "required": false
+                        },
+                        {
+                          "name": "items",
+                          "label": "Questions",
+                          "widget": "list",
+                          "fields": [
+                            {
+                              "name": "question",
+                              "label": "Question",
+                              "widget": "string"
+                            },
+                            {
+                              "name": "answer",
+                              "label": "Answer",
+                              "widget": "text",
+                              "hint": "Put `*stars*` around words to make them italic, `**double stars**` for bold, and write `[link text](https://example.com)` for a link. Leave a blank line between paragraphs."
+                            }
+                          ],
+                          "hint": "Drag to reorder.",
+                          "label_singular": "question",
+                          "summary": "{{fields.question}}"
+                        }
+                      ]
+                    },
+                    {
+                      "name": "es",
+                      "label": "Español",
+                      "widget": "object",
+                      "collapsed": false,
+                      "fields": [
+                        {
+                          "name": "eyebrow",
+                          "label": "Small label above the title",
+                          "widget": "string",
+                          "hint": "Optional. Short, in capital letters.",
+                          "required": false
+                        },
+                        {
+                          "name": "title",
+                          "label": "Title",
+                          "widget": "string",
+                          "hint": "Put `*stars*` around words to make them italic, `**double stars**` for bold, and write `[link text](https://example.com)` for a link.",
+                          "required": false
+                        },
+                        {
+                          "name": "intro",
+                          "label": "Text under the title",
+                          "widget": "text",
+                          "hint": "Optional. Put `*stars*` around words to make them italic, `**double stars**` for bold, and write `[link text](https://example.com)` for a link. Leave a blank line between paragraphs.",
+                          "required": false
+                        },
+                        {
+                          "name": "items",
+                          "label": "Questions",
+                          "widget": "list",
+                          "fields": [
+                            {
+                              "name": "question",
+                              "label": "Question",
+                              "widget": "string"
+                            },
+                            {
+                              "name": "answer",
+                              "label": "Answer",
+                              "widget": "text",
+                              "hint": "Put `*stars*` around words to make them italic, `**double stars**` for bold, and write `[link text](https://example.com)` for a link. Leave a blank line between paragraphs."
+                            }
+                          ],
+                          "hint": "Drag to reorder.",
+                          "label_singular": "question",
+                          "summary": "{{fields.question}}"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "name": "photo",
+                  "label": "Photo",
+                  "widget": "object",
+                  "summary": "{{en.caption}}",
+                  "hint": "One large photo with an optional caption.",
+                  "fields": [
+                    {
+                      "name": "hidden",
+                      "label": "Hide this section",
+                      "widget": "boolean",
+                      "hint": "Turn on to take the section off the page without deleting it.",
+                      "default": false,
+                      "required": false
+                    },
+                    {
+                      "name": "background",
+                      "label": "Background",
+                      "widget": "select",
+                      "options": [
+                        {
+                          "label": "Page background",
+                          "value": "page"
+                        },
+                        {
+                          "label": "Alternate (slightly different shade)",
+                          "value": "alternate"
+                        },
+                        {
+                          "label": "Card color",
+                          "value": "card"
+                        },
+                        {
+                          "label": "Dark band",
+                          "value": "dark"
+                        }
+                      ],
+                      "hint": "The colors themselves are set in Settings → Colors & fonts.",
+                      "default": "page",
+                      "required": false
+                    },
+                    {
+                      "name": "photo",
+                      "label": "Photo from the site",
+                      "widget": "select",
+                      "options": [
+                        {
+                          "label": "Hands holding a flower",
+                          "value": "assets/photos/hands-flower.jpg"
+                        },
+                        {
+                          "label": "Portrait in the studio",
+                          "value": "assets/photos/portrait-studio.jpg"
+                        },
+                        {
+                          "label": "Portrait on a terrace",
+                          "value": "assets/photos/portrait-terrace.jpg"
+                        },
+                        {
+                          "label": "Calm, relaxed moment",
+                          "value": "assets/photos/calm-boho.jpg"
+                        },
+                        {
+                          "label": "Thoughtful moment",
+                          "value": "assets/photos/reflective.jpg"
+                        },
+                        {
+                          "label": "Cooking in the kitchen",
+                          "value": "assets/photos/nutrition-kitchen.jpg"
+                        },
+                        {
+                          "label": "Fresh greens",
+                          "value": "assets/photos/nutrition-greens.jpg"
+                        },
+                        {
+                          "label": "Exercising",
+                          "value": "assets/photos/exercise-situps.jpg"
+                        }
+                      ],
+                      "hint": "Pick one of the site's photos, or upload your own below.",
+                      "required": false
+                    },
+                    {
+                      "name": "image",
+                      "label": "Or upload your own photo",
+                      "widget": "image",
+                      "hint": "If you upload a photo here, it is used instead of the one picked above. Wide, bright photos work best.",
+                      "required": false
+                    },
+                    {
+                      "name": "size",
+                      "label": "Size",
+                      "widget": "select",
+                      "options": [
+                        {
+                          "label": "Same width as the text",
+                          "value": "contained"
+                        },
+                        {
+                          "label": "Edge to edge",
+                          "value": "full"
+                        }
+                      ],
+                      "default": "contained"
+                    },
+                    {
+                      "name": "en",
+                      "label": "English",
+                      "widget": "object",
+                      "collapsed": false,
+                      "fields": [
+                        {
+                          "name": "alt",
+                          "label": "Photo description",
+                          "widget": "string",
+                          "hint": "A few words describing the photo, read aloud to people who cannot see it.",
+                          "required": false
+                        },
+                        {
+                          "name": "caption",
+                          "label": "Caption",
+                          "widget": "string",
+                          "hint": "Optional. Shown under the photo.",
+                          "required": false
+                        }
+                      ]
+                    },
+                    {
+                      "name": "es",
+                      "label": "Español",
+                      "widget": "object",
+                      "collapsed": false,
+                      "fields": [
+                        {
+                          "name": "alt",
+                          "label": "Photo description",
+                          "widget": "string",
+                          "hint": "A few words describing the photo, read aloud to people who cannot see it.",
+                          "required": false
+                        },
+                        {
+                          "name": "caption",
+                          "label": "Caption",
+                          "widget": "string",
+                          "hint": "Optional. Shown under the photo.",
+                          "required": false
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
           "name": "articles",
           "label": "Articles page",
           "file": "content/pages/articles.json",
