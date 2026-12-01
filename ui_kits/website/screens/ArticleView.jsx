@@ -2,6 +2,8 @@
 // health-blog format: category → title → lede → author byline → meta →
 // share → cover → key takeaways → numbered TOC → body → disclaimer →
 // author card → references → keep reading.
+// Words: the article itself is content/articles/<id>.json; the labels around
+// it are content/pages/article.json (dashboard: Pages → Article page labels).
 
 function slugify(s) {
   return String(s).toLowerCase()
@@ -11,9 +13,8 @@ function slugify(s) {
 }
 
 export function ArticleView({ lang, setRoute, articleId, setArticleId }) {
-  const t = useT(lang);
-  const isEs = lang === 'es';
-  const article = getArticle(articleId || 'protein-after-45', lang);
+  const c = ellaContent('pages.article', lang);
+  const article = getArticle(articleId, lang);
   const [copied, setCopied] = React.useState(false);
   const [activeId, setActiveId] = React.useState(null);
 
@@ -64,27 +65,27 @@ export function ArticleView({ lang, setRoute, articleId, setArticleId }) {
             <a className="ella-article-back" href={(window.ellaHref ? window.ellaHref(lang, 'articles') : '#')}
               onClick={(e) => { e.preventDefault(); setRoute('articles'); }}>
               <IconChevron width="16" height="16" style={{ transform: 'rotate(180deg)' }} />
-              {t('article_back')}
+              {c.back}
             </a>
 
             <div className="ella-eyebrow" style={{ color: toneColor }}>
               {article.category.toUpperCase()}
             </div>
             <h1>{article.title}</h1>
-            <p className="ella-article-lede">{article.lede}</p>
+            <p className="ella-article-lede"><Rich text={article.lede} /></p>
 
 
             <div className="ella-article-metarow">
             <div className="ella-article-meta">
               <span>{article.published}</span>
-              {article.updated && article.updated !== article.published ? (<><span className="dot" /><span>{isEs ? 'Actualizado ' : 'Updated '}{article.updated}</span></>) : null}
+              {article.updated && article.updated !== article.published ? (<><span className="dot" /><span>{c.updated + ' ' + article.updated}</span></>) : null}
               <span className="dot" />
               <span>{article.readTime}</span>
             </div>
 
             {/* Share row */}
             <div className="ella-share-row">
-              <span className="ella-share-lbl">{isEs ? 'Compartir' : 'Share'}</span>
+              <span className="ella-share-lbl">{c.share}</span>
               <a className="ella-share-btn" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer"
                 href={'https://wa.me/?text=' + encodeURIComponent(article.title + ' ' + window.location.href)}>
                 <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 1.67c2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.42 5.82c0 4.54-3.7 8.23-8.24 8.23-1.48 0-2.93-.4-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.16 8.16 0 0 1-1.26-4.37c0-4.54 3.7-8.24 8.24-8.24z"/></svg>
@@ -97,27 +98,27 @@ export function ArticleView({ lang, setRoute, articleId, setArticleId }) {
                 href={'mailto:?subject=' + encodeURIComponent(article.title) + '&body=' + encodeURIComponent(window.location.href)}>
                 <IconMail width="17" height="17" />
               </a>
-              <button type="button" className="ella-share-btn" onClick={copyLink} aria-label={isEs ? 'Copiar enlace' : 'Copy link'}>
+              <button type="button" className="ella-share-btn" onClick={copyLink} aria-label={c.copyLink}>
                 <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
               </button>
-              {copied ? <span className="ella-share-copied">{isEs ? '¡Copiado!' : 'Copied!'}</span> : null}
+              {copied ? <span className="ella-share-copied">{c.copied}</span> : null}
             </div>
             </div>
 
             {/* Key takeaways */}
             {article.takeaways && article.takeaways.length ? (
               <aside className="ella-takeaways">
-                <div className="ella-takeaways-hd">{isEs ? 'Lo importante en 30 segundos' : 'The short version'}</div>
+                <div className="ella-takeaways-hd">{c.takeaways}</div>
                 <ul>
-                  {article.takeaways.map((k, i) => <li key={i}>{k}</li>)}
+                  {article.takeaways.map((k, i) => <li key={i}><Rich text={k} /></li>)}
                 </ul>
               </aside>
             ) : null}
 
             {/* Table of contents */}
             {sections.length > 2 ? (
-              <nav className="ella-toc" aria-label={isEs ? 'En este artículo' : 'In this article'}>
-                <div className="ella-toc-hd">{isEs ? 'En este artículo' : 'In this article'}</div>
+              <nav className="ella-toc" aria-label={c.contents}>
+                <div className="ella-toc-hd">{c.contents}</div>
                 <ol>
                   {sections.map((s, i) => (
                     <li key={s.id}>
@@ -133,14 +134,14 @@ export function ArticleView({ lang, setRoute, articleId, setArticleId }) {
 
             <div className="ella-article-body">
               {article.body.map((block, i) => {
-                if (block.kind === 'p')    return <p key={i}>{block.text}</p>;
+                if (block.kind === 'p')    return <p key={i}><Rich text={block.text} /></p>;
                 if (block.kind === 'h2')   return <h2 key={i} id={slugify(block.text)}>{block.text}</h2>;
-                if (block.kind === 'pull') return <div key={i} className="ella-article-pull">{block.text}</div>;
+                if (block.kind === 'pull') return <div key={i} className="ella-article-pull"><Rich text={block.text} /></div>;
                 if (block.kind === 'ul') {
                   const short = block.items.every((it) => String(it).length <= 34);
                   return (
                     <ul key={i} className={short ? 'ella-article-chips' : 'ella-article-list'}>
-                      {block.items.map((it, j) => <li key={j}>{it}</li>)}
+                      {block.items.map((it, j) => <li key={j}><Rich text={it} /></li>)}
                     </ul>
                   );
                 }
@@ -158,18 +159,14 @@ export function ArticleView({ lang, setRoute, articleId, setArticleId }) {
 
             {/* Medical disclaimer */}
             <aside className="ella-disclaimer">
-              <div className="ella-disclaimer-hd">{isEs ? 'Aviso médico' : 'Medical notice'}</div>
-              <p>
-                {isEs
-                  ? 'Este contenido es solo informativo. No sustituye la consulta, el diagnóstico ni el tratamiento de un profesional de la salud. Habla con tu médico antes de tomar decisiones sobre tu salud, sobre todo si tomas medicamentos.'
-                  : 'This content is informational and educational. It does not replace consultation, diagnosis, or treatment by a healthcare professional. Always talk to your own doctor before making decisions about your health, especially if you take medication.'}
-              </p>
+              <div className="ella-disclaimer-hd">{c.disclaimerHeading}</div>
+              <p><Rich text={c.disclaimer} /></p>
             </aside>
 
             {/* References */}
             {article.references && article.references.length ? (
               <details className="ella-refs">
-                <summary className="ella-refs-hd">{isEs ? 'Referencias' : 'References'} ({article.references.length})<IconDown width="16" height="16" /></summary>
+                <summary className="ella-refs-hd">{c.references} ({article.references.length})<IconDown width="16" height="16" /></summary>
                 <ol>
                   {article.references.map((r, i) => (
                     <li key={i}>
@@ -186,7 +183,7 @@ export function ArticleView({ lang, setRoute, articleId, setArticleId }) {
 
             {/* Share again */}
             <div className="ella-share-row" style={{ marginTop: 36 }}>
-              <span className="ella-share-lbl">{isEs ? '¿Te sirvió? Compártelo' : 'Was this useful? Share it'}</span>
+              <span className="ella-share-lbl">{c.shareAgain}</span>
               <a className="ella-share-btn" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer"
                 href={'https://wa.me/?text=' + encodeURIComponent(article.title + ' ' + window.location.href)}>
                 <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 1.67c2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.42 5.82c0 4.54-3.7 8.23-8.24 8.23-1.48 0-2.93-.4-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.16 8.16 0 0 1-1.26-4.37c0-4.54 3.7-8.24 8.24-8.24z"/></svg>
@@ -199,7 +196,7 @@ export function ArticleView({ lang, setRoute, articleId, setArticleId }) {
 
             {/* More to read */}
             <div className="ella-keepreading">
-              <div className="ella-eyebrow" style={{ marginBottom: 16 }}>{isEs ? 'SIGUE LEYENDO' : 'KEEP READING'}</div>
+              <div className="ella-eyebrow" style={{ marginBottom: 16 }}>{c.keepReading}</div>
               <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: 16 }}>
                 {getArticles(lang).filter(a => a.id !== article.id).slice(0, 3).map((a) => (
                   <a key={a.id} href={(window.ellaHref ? window.ellaHref(lang, 'article', a.id) : '#')} className="ella-article-mini"
@@ -213,8 +210,8 @@ export function ArticleView({ lang, setRoute, articleId, setArticleId }) {
           </div>
 
           {sections.length > 1 ? (
-            <aside className="ella-toc-rail" aria-label={isEs ? 'En este artículo' : 'In this article'}>
-              <div className="ella-toc-rail-hd">{isEs ? 'En este artículo' : 'In this article'}</div>
+            <aside className="ella-toc-rail" aria-label={c.contents}>
+              <div className="ella-toc-rail-hd">{c.contents}</div>
               <ol>
                 {sections.map((s, i) => (
                   <li key={s.id}>

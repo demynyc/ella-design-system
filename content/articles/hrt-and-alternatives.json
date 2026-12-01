@@ -1,0 +1,208 @@
+{
+  "id": "hrt-and-alternatives",
+  "order": 60,
+  "categoryKey": "menopause",
+  "tone": "plum",
+  "en": {
+    "title": "HRT and natural alternatives.",
+    "lede": "Hormone therapy is the most effective and best-studied treatment for menopause symptoms. Here are the forms, the timing that matters, and one critical safety point.",
+    "readTime": "7 min read",
+    "published": "August 2026",
+    "updated": "August 2026",
+    "takeaways": [
+      "HRT is the most effective and best-studied treatment for perimenopause and menopause symptoms.",
+      "It is safest and most effective started during perimenopause or within 10 years of menopause onset.",
+      "Critical: if you still have a uterus and take estrogen, you must also take progesterone to protect against uterine cancer.",
+      "Phytoestrogens (soy, flax, legumes) and adaptogens (Rhodiola, Ashwagandha) are alternatives worth discussing with your doctor."
+    ],
+    "references": [
+      {
+        "source": "The Menopause Society",
+        "title": "Menopause information for women",
+        "href": "https://www.menopause.org/for-women"
+      },
+      {
+        "source": "National Institute on Aging (NIH)",
+        "title": "What Is Menopause?",
+        "href": "https://www.nia.nih.gov/health/menopause"
+      },
+      {
+        "source": "American College of Obstetricians and Gynecologists",
+        "title": "Women’s Health",
+        "href": "https://www.acog.org/womens-health"
+      },
+      {
+        "source": "The Menopause Society",
+        "title": "Find a Menopause Society certified practitioner",
+        "href": "https://www.menopause.org/for-women/find-a-menopause-practitioner"
+      }
+    ],
+    "body": [
+      {
+        "kind": "p",
+        "text": "Hormone replacement therapy, or HRT, is the most effective and well-studied treatment for perimenopause and menopause symptoms. It comes in multiple delivery options and has a strong safety profile when tailored to your individual health needs."
+      },
+      {
+        "kind": "h2",
+        "text": "Timing matters"
+      },
+      {
+        "kind": "p",
+        "text": "HRT is most effective and safest when started during perimenopause, or within ten years of menopause onset. This window is one of the most important things to know, because it is often the difference between HRT being a straightforward option and a more complicated conversation."
+      },
+      {
+        "kind": "h2",
+        "text": "Forms of estrogen"
+      },
+      {
+        "kind": "ul",
+        "items": [
+          "Pills",
+          "Creams and other topicals",
+          "Patches"
+        ]
+      },
+      {
+        "kind": "h2",
+        "text": "The critical safety point"
+      },
+      {
+        "kind": "pull",
+        "text": "“If you still have a uterus and you are taking estrogen, it is critical to also take progesterone. This protects you from developing uterine cancer.”"
+      },
+      {
+        "kind": "p",
+        "text": "This is not optional and it is not a detail. If a provider offers you estrogen alone and you still have a uterus, ask about progesterone."
+      },
+      {
+        "kind": "h2",
+        "text": "Forms of progesterone"
+      },
+      {
+        "kind": "ul",
+        "items": [
+          "Pills",
+          "Creams and other topicals",
+          "An IUD that contains progesterone"
+        ]
+      },
+      {
+        "kind": "h2",
+        "text": "Natural alternatives"
+      },
+      {
+        "kind": "p",
+        "text": "Natural alternatives to hormone replacement therapy include phytoestrogens and adaptogens, which offer symptom relief through distinct but complementary mechanisms."
+      },
+      {
+        "kind": "p",
+        "text": "Phytoestrogens, found in soy, flax seeds, and legumes, modulate estrogen receptors and may reduce hot flashes and bone loss. Adaptogens like Rhodiola and Ashwagandha improve stress resilience and hormonal balance."
+      },
+      {
+        "kind": "p",
+        "text": "These options support holistic, individualized care, with an emphasis on safety and monitoring. They are worth discussing with your doctor rather than starting alone."
+      }
+    ]
+  },
+  "es": {
+    "title": "TRH y alternativas naturales.",
+    "lede": "La terapia hormonal es el tratamiento que mejor funciona y el más estudiado para los síntomas de la menopausia. Aquí te explico las opciones, por qué importa cuándo empezar y algo muy importante de seguridad.",
+    "readTime": "7 min de lectura",
+    "published": "Agosto 2026",
+    "updated": "Agosto 2026",
+    "takeaways": [
+      "La terapia de reemplazo hormonal (TRH) es el tratamiento que mejor funciona y el más estudiado para los síntomas de la perimenopausia y la menopausia.",
+      "Es más segura y funciona mejor si la empiezas en la perimenopausia o en los primeros 10 años de la menopausia.",
+      "Muy importante: si todavía tienes útero y tomas estrógeno, también tienes que tomar progesterona para protegerte del cáncer de útero.",
+      "Los fitoestrógenos (soya, linaza, frijoles y lentejas) y los adaptógenos (rhodiola, ashwagandha) son alternativas que vale la pena platicar con tu médico."
+    ],
+    "references": [
+      {
+        "source": "The Menopause Society",
+        "title": "Menopause information for women",
+        "href": "https://www.menopause.org/for-women"
+      },
+      {
+        "source": "National Institute on Aging (NIH)",
+        "title": "What Is Menopause?",
+        "href": "https://www.nia.nih.gov/health/menopause"
+      },
+      {
+        "source": "American College of Obstetricians and Gynecologists",
+        "title": "Women’s Health",
+        "href": "https://www.acog.org/womens-health"
+      },
+      {
+        "source": "The Menopause Society",
+        "title": "Find a Menopause Society certified practitioner",
+        "href": "https://www.menopause.org/for-women/find-a-menopause-practitioner"
+      }
+    ],
+    "body": [
+      {
+        "kind": "p",
+        "text": "La terapia de reemplazo hormonal, o TRH, es el tratamiento que mejor funciona y el más estudiado para los síntomas de la perimenopausia y la menopausia. Hay varias formas de usarla, y es segura cuando se ajusta a tu salud y a tus necesidades."
+      },
+      {
+        "kind": "h2",
+        "text": "El momento importa"
+      },
+      {
+        "kind": "p",
+        "text": "La TRH funciona mejor y es más segura cuando se empieza en la perimenopausia, o en los primeros diez años de la menopausia. Este momento es una de las cosas más importantes que debes saber, porque muchas veces es la diferencia entre que la TRH sea una opción sencilla o una conversación más complicada."
+      },
+      {
+        "kind": "h2",
+        "text": "Tipos de estrógeno"
+      },
+      {
+        "kind": "ul",
+        "items": [
+          "Pastillas",
+          "Cremas y otros productos para la piel",
+          "Parches"
+        ]
+      },
+      {
+        "kind": "h2",
+        "text": "Lo más importante de seguridad"
+      },
+      {
+        "kind": "pull",
+        "text": "«Si todavía tienes útero y estás tomando estrógeno, es muy importante que también tomes progesterona. Esto te protege del cáncer de útero.»"
+      },
+      {
+        "kind": "p",
+        "text": "Esto no es opcional ni es un detalle. Si te ofrecen solo estrógeno y todavía tienes útero, pregunta por la progesterona."
+      },
+      {
+        "kind": "h2",
+        "text": "Tipos de progesterona"
+      },
+      {
+        "kind": "ul",
+        "items": [
+          "Pastillas",
+          "Cremas y otros productos para la piel",
+          "Un DIU con progesterona"
+        ]
+      },
+      {
+        "kind": "h2",
+        "text": "Alternativas naturales"
+      },
+      {
+        "kind": "p",
+        "text": "Las alternativas naturales a la terapia hormonal incluyen los fitoestrógenos y los adaptógenos, que ayudan con los síntomas de formas distintas y se pueden complementar."
+      },
+      {
+        "kind": "p",
+        "text": "Los fitoestrógenos, que están en la soya, la linaza, los frijoles y las lentejas, actúan sobre los receptores de estrógeno y pueden bajar los bochornos y la pérdida de hueso. Los adaptógenos como la rhodiola y la ashwagandha ayudan a manejar mejor el estrés y a equilibrar las hormonas."
+      },
+      {
+        "kind": "p",
+        "text": "Estas opciones son parte de un cuidado completo y hecho a tu medida, siempre con seguridad y seguimiento. Vale la pena platicarlas con tu médico en vez de empezarlas por tu cuenta."
+      }
+    ]
+  }
+}

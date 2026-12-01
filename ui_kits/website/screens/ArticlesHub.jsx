@@ -1,14 +1,18 @@
 // ArticlesHub, grid of all Ella articles, filterable by category.
+// Words: content/pages/articles.json (dashboard: Pages → Articles page). The
+// category buttons are its `filters` list, in order; labels come from
+// content/settings/categories.json. The filter itself works on the category's
+// label in the current language (that is what the homepage and menu pass in).
 
 export function ArticlesHub({ lang, setRoute, setArticleId, initialCategory }) {
-  const isEs = lang === 'es';
+  const c = ellaContent('pages.articles', lang);
+  const filterKeys = (ellaContent('pages.articles') || {}).filters;
   const articles = getArticles(lang);
-  const CATEGORY_ORDER = isEs
-    ? ['Perimenopausia', 'Menopausia', 'Nutrici\u00f3n', 'Ejercicio', 'Salud mental']
-    : ['Perimenopause', 'Menopause', 'Nutrition', 'Exercise', 'Mental Health'];
+  const CATEGORY_ORDER = (Array.isArray(filterKeys) ? filterKeys : ellaCategories(lang).map((x) => x.key))
+    .map((k) => ellaCategoryLabel(k, lang));
   const present = new Set(articles.map(a => a.category));
   const categories = ['All', ...CATEGORY_ORDER];
-  const allLabel = isEs ? 'Todos' : 'All';
+  const allLabel = c.all;
 
   const [filter, setFilter] = React.useState(initialCategory || 'All');
   React.useEffect(() => { if (initialCategory) setFilter(initialCategory); }, [initialCategory]);
@@ -40,7 +44,7 @@ export function ArticlesHub({ lang, setRoute, setArticleId, initialCategory }) {
         <div className="ella-container">
           <div style={{ maxWidth: 820, marginBottom: 32 }}>
             <h1 className="ella-h2-italic ella-page-title" style={{ marginTop: 12 }}>
-              {filter === 'All' ? (isEs ? 'Artículos' : 'The Library') : filter}
+              {filter === 'All' ? c.title : filter}
             </h1>
           </div>
 
@@ -63,9 +67,9 @@ export function ArticlesHub({ lang, setRoute, setArticleId, initialCategory }) {
                 <button type="button" className="ella-article-card-inner" onClick={() => open(a.id)}>
                   <div className="ella-article-card-cat">{a.category} · {a.readTime}</div>
                   <h3 className="ella-article-card-title">{a.title}</h3>
-                  <p className="ella-article-card-lede">{a.lede}</p>
+                  <p className="ella-article-card-lede"><Rich text={a.lede} /></p>
                   <span className="ella-article-card-cta">
-                    {isEs ? 'Leer' : 'Read'} <IconArrow width="14" height="14" />
+                    {c.read} <IconArrow width="14" height="14" />
                   </span>
                 </button>
               </article>
@@ -73,13 +77,13 @@ export function ArticlesHub({ lang, setRoute, setArticleId, initialCategory }) {
           </div>
 
           {matching.length > 0 ? (
-            <nav className="ella-pager" aria-label={isEs ? 'Paginación' : 'Pagination'}>
+            <nav className="ella-pager" aria-label={c.pagination}>
               <button
                 type="button"
                 className="ella-pager-arrow"
                 onClick={() => goPage(current - 1)}
                 disabled={current === 1}
-                aria-label={isEs ? 'Página anterior' : 'Previous page'}
+                aria-label={c.previous}
               >
                 <IconChevron width="15" height="15" style={{ transform: 'rotate(180deg)' }} />
               </button>
@@ -101,29 +105,25 @@ export function ArticlesHub({ lang, setRoute, setArticleId, initialCategory }) {
                 className="ella-pager-arrow"
                 onClick={() => goPage(current + 1)}
                 disabled={current === pageCount}
-                aria-label={isEs ? 'Página siguiente' : 'Next page'}
+                aria-label={c.next}
               >
                 <IconChevron width="15" height="15" />
               </button>
 
               <span className="ella-pager-count">
-                {isEs
-                  ? 'Página ' + current + ' de ' + pageCount
-                  : 'Page ' + current + ' of ' + pageCount}
+                {String(c.pageCount || '').replace('{page}', current).replace('{total}', pageCount)}
               </span>
             </nav>
           ) : null}
 
           {shown.length === 0 ? (
             <div className="ella-empty-cat">
-              <h2>{isEs ? 'Todavía no hay artículos aquí.' : 'Nothing here yet.'}</h2>
+              <h2>{c.emptyTitle}</h2>
               <p>
-                {isEs
-                  ? 'Jessica está escribiendo sobre ' + filter.toLowerCase() + '. Regresa pronto.'
-                  : 'Jessica is writing about ' + filter.toLowerCase() + '. Check back soon.'}
+                {String(c.emptyText || '').replace('{category}', filter.toLowerCase())}
               </p>
               <button type="button" className="ella-btn ella-btn-secondary" onClick={() => setFilter('All')}>
-                {isEs ? 'Ver todos los artículos' : 'See all articles'}
+                {c.emptyButton}
               </button>
             </div>
           ) : null}

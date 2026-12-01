@@ -1,0 +1,170 @@
+{
+  "id": "heart-health-menopause",
+  "order": 50,
+  "categoryKey": "menopause",
+  "tone": "rose",
+  "en": {
+    "title": "Heart health after menopause.",
+    "lede": "Cardiovascular risk rises meaningfully after menopause, because you have lost years of estrogen’s protective effect. This is the most actionable part.",
+    "readTime": "6 min read",
+    "published": "August 2026",
+    "updated": "August 2026",
+    "takeaways": [
+      "Cardiovascular risk rises after menopause because you lose 5 to 10 years of estrogen’s protective effect.",
+      "A Mediterranean-style eating pattern is the best-supported dietary approach.",
+      "Target 150 minutes of vigorous exercise weekly, with strength training on alternate days.",
+      "Strength training is about combating muscle loss, not bodybuilding. It also protects bone.",
+      "10,000 steps daily has been shown to reduce belly fat."
+    ],
+    "references": [
+      {
+        "source": "American Heart Association",
+        "title": "Menopause and Heart Disease",
+        "href": "https://www.goredforwomen.org/en/know-your-risk/menopause/menopause-and-cardiovascular-risk"
+      },
+      {
+        "source": "National Heart, Lung, and Blood Institute (NIH)",
+        "title": "Heart-healthy eating patterns",
+        "href": "https://www.nhlbi.nih.gov/education/dash-eating-plan"
+      },
+      {
+        "source": "U.S. Department of Health and Human Services",
+        "title": "Physical Activity Guidelines for Americans",
+        "href": "https://health.gov/our-work/nutrition-physical-activity/physical-activity-guidelines"
+      },
+      {
+        "source": "NIH Office of Dietary Supplements",
+        "title": "Omega-3 Fatty Acids: Consumer Fact Sheet",
+        "href": "https://ods.od.nih.gov/factsheets/Omega3FattyAcids-Consumer/"
+      }
+    ],
+    "body": [
+      {
+        "kind": "p",
+        "text": "Menopause increases your risk of cardiovascular events, like a heart attack, significantly. The reason is straightforward: you have lost five to ten years of the protective effect of estrogen. Estrogen protects our heart and our blood vessels, and once it is gone, that protection goes with it."
+      },
+      {
+        "kind": "h2",
+        "text": "Diet"
+      },
+      {
+        "kind": "p",
+        "text": "A heart-healthy diet, such as the Mediterranean diet, is the most well-supported dietary pattern here. It is not a restrictive plan, it is a shift toward olive oil, fish, legumes, vegetables, and whole grains."
+      },
+      {
+        "kind": "h2",
+        "text": "Supplements"
+      },
+      {
+        "kind": "p",
+        "text": "Omega-3 reduces inflammation and supports heart health. Vitamin D also plays a role. Both are covered in more detail in the supplements section."
+      },
+      {
+        "kind": "h2",
+        "text": "Exercise"
+      },
+      {
+        "kind": "p",
+        "text": "The recommendation is 150 minutes of vigorous exercise each week. That should include moderate to high intensity aerobic activity at least three times a week, combined with strength training on other days."
+      },
+      {
+        "kind": "pull",
+        "text": "“Strength training is not about powerlifting or bodybuilding. It is about combating muscle loss so you can stay active and keep doing everyday things as you age.”"
+      },
+      {
+        "kind": "p",
+        "text": "It has also been shown that muscle strength protects our skeletal system and our bones, so strength work is doing double duty."
+      },
+      {
+        "kind": "h2",
+        "text": "Walking"
+      },
+      {
+        "kind": "p",
+        "text": "At least 10,000 steps daily has been shown to reduce belly fat. It is the most accessible intervention on this page, and it requires nothing but time."
+      }
+    ]
+  },
+  "es": {
+    "title": "Salud del corazón después de la menopausia.",
+    "lede": "Después de la menopausia, el riesgo de problemas del corazón sube bastante, porque pierdes años de la protección que te daba el estrógeno.",
+    "readTime": "6 min de lectura",
+    "published": "Agosto 2026",
+    "updated": "Agosto 2026",
+    "takeaways": [
+      "Después de la menopausia el riesgo del corazón sube porque pierdes de 5 a 10 años de la protección del estrógeno.",
+      "La dieta mediterránea es la forma de comer con más respaldo científico.",
+      "La meta es 150 minutos de ejercicio intenso a la semana, con pesas en días alternos.",
+      "Las pesas sirven para no perder músculo, no para ser fisicoculturista. También protegen los huesos.",
+      "Está comprobado que caminar 10,000 pasos al día ayuda a bajar la grasa del abdomen."
+    ],
+    "references": [
+      {
+        "source": "American Heart Association",
+        "title": "Menopause and Heart Disease",
+        "href": "https://www.goredforwomen.org/en/know-your-risk/menopause/menopause-and-cardiovascular-risk"
+      },
+      {
+        "source": "National Heart, Lung, and Blood Institute (NIH)",
+        "title": "Heart-healthy eating patterns",
+        "href": "https://www.nhlbi.nih.gov/education/dash-eating-plan"
+      },
+      {
+        "source": "U.S. Department of Health and Human Services",
+        "title": "Physical Activity Guidelines for Americans",
+        "href": "https://health.gov/our-work/nutrition-physical-activity/physical-activity-guidelines"
+      },
+      {
+        "source": "NIH Office of Dietary Supplements",
+        "title": "Omega-3 Fatty Acids: Consumer Fact Sheet",
+        "href": "https://ods.od.nih.gov/factsheets/Omega3FattyAcids-Consumer/"
+      }
+    ],
+    "body": [
+      {
+        "kind": "p",
+        "text": "La menopausia aumenta bastante el riesgo de problemas del corazón, como un infarto. La razón es sencilla: pierdes de cinco a diez años de la protección del estrógeno. El estrógeno cuida el corazón y las venas, y cuando se va, esa protección se va con él."
+      },
+      {
+        "kind": "h2",
+        "text": "Dieta"
+      },
+      {
+        "kind": "p",
+        "text": "Una dieta buena para el corazón, como la mediterránea, es la que tiene más respaldo. No es una dieta estricta, es comer más aceite de oliva, pescado, frijoles y lentejas, verduras y granos enteros."
+      },
+      {
+        "kind": "h2",
+        "text": "Suplementos"
+      },
+      {
+        "kind": "p",
+        "text": "El omega-3 baja la inflamación y cuida el corazón. La vitamina D también ayuda. Los dos los explico con más detalle en la sección de suplementos."
+      },
+      {
+        "kind": "h2",
+        "text": "Ejercicio"
+      },
+      {
+        "kind": "p",
+        "text": "Lo recomendado son 150 minutos de ejercicio intenso a la semana. Eso incluye ejercicio aeróbico de intensidad moderada a alta al menos tres veces por semana, y pesas los otros días."
+      },
+      {
+        "kind": "pull",
+        "text": "«Hacer pesas no es para ser fisicoculturista. Es para no perder músculo, seguir activa y poder hacer tus cosas del día a día conforme pasan los años.»"
+      },
+      {
+        "kind": "p",
+        "text": "Además, está comprobado que tener músculos fuertes protege los huesos, así que las pesas te ayudan por partida doble."
+      },
+      {
+        "kind": "h2",
+        "text": "Caminar"
+      },
+      {
+        "kind": "p",
+        "text": "Está comprobado que caminar al menos 10,000 pasos al día ayuda a bajar la grasa del abdomen. Es lo más fácil de toda esta página, y solo necesitas tiempo."
+      }
+    ]
+  }
+}

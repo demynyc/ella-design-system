@@ -1,0 +1,21 @@
+{
+  "categories": ["nutrition", "exercise"],
+  "en": {
+    "eyebrow": "FOOD AND MOVEMENT",
+    "title": "Caring for your body now",
+    "intro": "After 45 we lose muscle faster, and muscle is what protects your bones, your metabolism, and your independence. No meal plans, just what your body needs more of now.",
+    "readingHeading": "Reading",
+    "read": "Read",
+    "supplementsButton": "See recommended supplements",
+    "resourcesButton": "Resources and links →"
+  },
+  "es": {
+    "eyebrow": "ALIMENTACIÓN Y MOVIMIENTO",
+    "title": "Cómo cuidar tu cuerpo ahora",
+    "intro": "Después de los 45 perdemos músculo más rápido, y el músculo es lo que protege tus huesos, tu metabolismo y tu independencia. Sin dietas, solo lo que tu cuerpo necesita más en esta etapa.",
+    "readingHeading": "Artículos",
+    "read": "Leer",
+    "supplementsButton": "Ver suplementos recomendados",
+    "resourcesButton": "Recursos y enlaces →"
+  }
+}

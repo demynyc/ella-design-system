@@ -1,0 +1,30 @@
+{
+  "en": {
+    "back": "All articles",
+    "updated": "Updated",
+    "share": "Share",
+    "copyLink": "Copy link",
+    "copied": "Copied!",
+    "takeaways": "The short version",
+    "contents": "In this article",
+    "disclaimerHeading": "Medical notice",
+    "disclaimer": "This content is informational and educational. It does not replace consultation, diagnosis, or treatment by a healthcare professional. Always talk to your own doctor before making decisions about your health, especially if you take medication.",
+    "references": "References",
+    "shareAgain": "Was this useful? Share it",
+    "keepReading": "KEEP READING"
+  },
+  "es": {
+    "back": "Todos los artículos",
+    "updated": "Actualizado",
+    "share": "Compartir",
+    "copyLink": "Copiar enlace",
+    "copied": "¡Copiado!",
+    "takeaways": "Lo importante en 30 segundos",
+    "contents": "En este artículo",
+    "disclaimerHeading": "Aviso médico",
+    "disclaimer": "Este contenido es solo informativo. No sustituye la consulta, el diagnóstico ni el tratamiento de un profesional de la salud. Habla con tu médico antes de tomar decisiones sobre tu salud, sobre todo si tomas medicamentos.",
+    "references": "Referencias",
+    "shareAgain": "¿Te sirvió? Compártelo",
+    "keepReading": "SIGUE LEYENDO"
+  }
+}
