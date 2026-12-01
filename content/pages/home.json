@@ -1,0 +1,240 @@
+{
+  "sections": [
+    {
+      "type": "hero",
+      "hidden": false,
+      "photo": "assets/photos/hands-flower.jpg",
+      "image": "",
+      "primaryTarget": "articles",
+      "primaryLink": "",
+      "secondaryTarget": "quiz",
+      "secondaryLink": "",
+      "steps": [
+        {
+          "target": "category:perimenopause",
+          "link": "",
+          "en": {
+            "label": "Know your stage"
+          },
+          "es": {
+            "label": "Conoce tu etapa"
+          }
+        },
+        {
+          "target": "symptoms",
+          "link": "",
+          "en": {
+            "label": "Find your symptoms"
+          },
+          "es": {
+            "label": "Encuentra tus síntomas"
+          }
+        },
+        {
+          "target": "quiz",
+          "link": "",
+          "en": {
+            "label": "Take the check-in"
+          },
+          "es": {
+            "label": "Haz el cuestionario"
+          }
+        },
+        {
+          "target": "articles",
+          "link": "",
+          "en": {
+            "label": "Read what helps"
+          },
+          "es": {
+            "label": "Lee lo que ayuda"
+          }
+        },
+        {
+          "target": "book",
+          "link": "",
+          "en": {
+            "label": "Book a consultation"
+          },
+          "es": {
+            "label": "Haz una cita"
+          }
+        }
+      ],
+      "en": {
+        "headline": [
+          "By women,",
+          "for women."
+        ],
+        "subtitle": "Trusted information and resources on menopause, in English and Spanish.",
+        "primaryButton": "Start reading",
+        "secondaryButton": "Take the check-in",
+        "stepsLabel": "How to use Ella"
+      },
+      "es": {
+        "headline": [
+          "De mujeres,",
+          "para mujeres."
+        ],
+        "subtitle": "Información y recursos confiables sobre la menopausia, en español y en inglés.",
+        "primaryButton": "Empieza a leer",
+        "secondaryButton": "Haz el cuestionario",
+        "stepsLabel": "Cómo usar Ella"
+      }
+    },
+    {
+      "type": "topics",
+      "hidden": false,
+      "background": "default",
+      "cards": [
+        {
+          "target": "category:perimenopause",
+          "link": "",
+          "icon": "leaf",
+          "tone": "rose",
+          "en": {
+            "label": "Perimenopause"
+          },
+          "es": {
+            "label": "Perimenopausia"
+          }
+        },
+        {
+          "target": "category:menopause",
+          "link": "",
+          "icon": "sparkle",
+          "tone": "rose",
+          "en": {
+            "label": "Menopause"
+          },
+          "es": {
+            "label": "Menopausia"
+          }
+        },
+        {
+          "target": "category:exercise",
+          "link": "",
+          "icon": "dumbbell",
+          "tone": "sage",
+          "en": {
+            "label": "Exercise"
+          },
+          "es": {
+            "label": "Ejercicio"
+          }
+        },
+        {
+          "target": "category:nutrition",
+          "link": "",
+          "icon": "apple",
+          "tone": "sage",
+          "en": {
+            "label": "Nutrition"
+          },
+          "es": {
+            "label": "Nutrición"
+          }
+        },
+        {
+          "target": "category:mental-health",
+          "link": "",
+          "icon": "brain",
+          "tone": "plum",
+          "en": {
+            "label": "Mental health"
+          },
+          "es": {
+            "label": "Salud mental"
+          }
+        },
+        {
+          "target": "supplements",
+          "link": "",
+          "icon": "droplet",
+          "tone": "plum",
+          "en": {
+            "label": "Supplements"
+          },
+          "es": {
+            "label": "Suplementos"
+          }
+        }
+      ],
+      "showSymptoms": true,
+      "browseTarget": "articles",
+      "browseLink": "",
+      "en": {
+        "eyebrow": "EXPLORE BY TOPIC",
+        "title": "Where should I *start?*",
+        "intro": "Pick the one that fits what you’re going through. You don’t have to read everything, or in order.",
+        "symptomsHeading": "Or start with a symptom",
+        "symptomsText": "What it is, why it happens, what helps, and when to see a doctor.",
+        "seeAll": "See all",
+        "browseButton": "Browse the whole library",
+        "article": "article",
+        "articles": "articles",
+        "supplements": "supplements",
+        "comingSoon": "Coming soon"
+      },
+      "es": {
+        "eyebrow": "EXPLORA POR TEMA",
+        "title": "¿Por dónde *empiezo?*",
+        "intro": "Elige el tema que más tenga que ver contigo ahora. No tienes que leerlo todo ni en orden.",
+        "symptomsHeading": "O empieza por un síntoma",
+        "symptomsText": "Qué es, por qué pasa, qué ayuda y cuándo ir al médico.",
+        "seeAll": "Ver todos",
+        "browseButton": "Ver todos los artículos",
+        "article": "artículo",
+        "articles": "artículos",
+        "supplements": "suplementos",
+        "comingSoon": "Pronto"
+      }
+    },
+    {
+      "type": "checkin",
+      "hidden": false,
+      "background": "default",
+      "buttonTarget": "quiz",
+      "buttonLink": "",
+      "en": {
+        "eyebrow": "PERSONAL CHECK-IN",
+        "title": "Want a reading list *made for you?*",
+        "text": "Five questions about your stage, your symptoms, and what you need. At the end you’ll know what to read first.",
+        "button": "Take the check-in",
+        "stepsLabel": "How it works",
+        "steps": [
+          "Tell us what stage you think you’re in",
+          "Check off the symptoms you recognize",
+          "Get your information"
+        ]
+      },
+      "es": {
+        "eyebrow": "CUESTIONARIO",
+        "title": "¿Quieres una lista *hecha para ti?*",
+        "text": "Cinco preguntas sobre tu etapa, tus síntomas y lo que buscas. Al final te digo por dónde empezar a leer.",
+        "button": "Hacer el cuestionario",
+        "stepsLabel": "Cómo funciona",
+        "steps": [
+          "Cuéntame en qué etapa crees que estás",
+          "Marca los síntomas que tienes",
+          "Recibe tus recomendaciones"
+        ]
+      }
+    },
+    {
+      "type": "consultation",
+      "hidden": false,
+      "background": "default",
+      "en": {
+        "title": "Book a consultation",
+        "text": "30 minutes, in English or Spanish.",
+        "button": "Book a consultation"
+      },
+      "es": {
+        "title": "Haz una cita",
+        "text": "30 minutos, en español o en inglés.",
+        "button": "Hacer una cita"
+      }
+    }
+  ]
+}
