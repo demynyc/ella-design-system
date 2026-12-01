@@ -77,7 +77,7 @@ const articles = {
   delete: true,
   slug: '{{fields.id}}',
   identifier_field: 'id',
-  summary: '{{fields.id}}',
+  summary: '{{fields.en.title}}',
   sortable_fields: ['order', 'id'],
   fields: [
     text('id', 'Web address name', 'Used in the web address, like /articles/inflammation/. Lowercase letters, numbers and dashes only. Do not change it after the article is published, or old links will stop working.', { pattern: ['^[a-z0-9]+(-[a-z0-9]+)*$', 'Use lowercase letters, numbers and dashes only, like heart-health'] }),

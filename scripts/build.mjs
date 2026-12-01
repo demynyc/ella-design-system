@@ -43,6 +43,8 @@ const PAGES = Object.fromEntries(Object.keys(SEO.en).map((route) =>
   [route, Object.fromEntries(LANGS.map((l) => { const x = (SEO[l] && SEO[l][route]) || SEO.en[route]; return [l, [x.title, x.description]]; }))]));
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+// Strip the dashboard's text markup (*italic*, **bold**, [link](url)) for <title> and descriptions.
+const plain = (s) => String(s).replace(/\*\*([^*]+)\*\*/g, '$1').replace(/\*([^*]+)\*/g, '$1').replace(/\[([^\]]+)\]\([^)\s]+\)/g, '$1');
 const clip = (s, n = 158) => { s = String(s).replace(/\s+/g, ' ').trim(); return s.length <= n ? s : s.slice(0, n - 1).replace(/\s+\S*$/, '') + '…'; };
 const pathFor = (lang, route, id) => lang + '/' + (route === 'home' ? '' : route === 'article' ? 'articles/' + id + '/' : (route === 'symptoms' && id) ? 'symptoms/' + id + '/' : route + '/');
 
@@ -100,10 +102,10 @@ async function main() {
   for (const lang of LANGS) {
     for (const route of Object.keys(PAGES)) {
       const [t, d] = PAGES[route][lang];
-      pages.push({ lang, route, id: null, title: route === 'home' ? t : t + ' · Ella Bienestar', desc: d, type: 'website' });
+      pages.push({ lang, route, id: null, title: route === 'home' ? plain(t) : plain(t) + ' · Ella Bienestar', desc: plain(d), type: 'website' });
     }
-    for (const a of data.articles[lang]) pages.push({ lang, route: 'article', id: a.id, title: a.title.replace(/\.$/, '') + ' · Ella Bienestar', desc: clip(a.lede), type: 'article' });
-    for (const s of data.symptoms[lang]) pages.push({ lang, route: 'symptoms', id: s.id, title: s.name + ' · Ella Bienestar', desc: clip(s.why), type: 'article' });
+    for (const a of data.articles[lang]) pages.push({ lang, route: 'article', id: a.id, title: plain(a.title).replace(/\.$/, '') + ' · Ella Bienestar', desc: clip(plain(a.lede)), type: 'article' });
+    for (const s of data.symptoms[lang]) pages.push({ lang, route: 'symptoms', id: s.id, title: plain(s.name) + ' · Ella Bienestar', desc: clip(plain(s.why)), type: 'article' });
   }
   for (const p of pages) p.path = pathFor(p.lang, p.route, p.id);
   // Lets the app update the tab title as people move between pages.
