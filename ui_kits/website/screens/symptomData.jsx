@@ -11,7 +11,7 @@ function ellaSymptomList() {
 
 function ellaSymptomsFor(lang) {
   return ellaSymptomList().filter((x) => x && x.id).map((x) => {
-    const t = x[lang] || x.en || {};
+    const t = ellaWords(x, lang);
     const s = {
       id: x.id,
       name: t.name || '',

@@ -47,6 +47,9 @@ async function readDir(dir) {
 
 export async function loadContent() {
   const c = await readDir(CONTENT_DIR);
+  // List folders the dashboard can empty completely. Git drops empty folders,
+  // so deleting the last article must still give an (empty) list.
+  for (const k of ['articles', 'symptoms']) if (!Array.isArray(c[k])) c[k] = [];
   checkEdges(c, 'content');
   return c;
 }

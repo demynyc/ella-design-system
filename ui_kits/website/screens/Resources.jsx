@@ -32,7 +32,7 @@ export function Resources({ lang, setRoute }) {
                 <ul className="ella-resource-list">
                   {(g.links || []).map((l, li) => (
                     <li key={li}>
-                      <a href={l.href} target="_blank" rel="noopener noreferrer">
+                      <a href={ellaSafeUrl(l.href)} target="_blank" rel="noopener noreferrer">
                         <span className="ella-resource-label">
                           {l.label}
                           <IconArrow width="14" height="14" style={{ transform: 'rotate(-45deg)' }} />

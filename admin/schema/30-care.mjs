@@ -1,6 +1,6 @@
 // Dashboard: Pages → When to see a doctor (content/pages/urgent.json, screens/WhenToSeeDoctor.jsx)
 // and Pages → Care on a budget (content/pages/budget.json, screens/CareOnBudget.jsx).
-import { bilingual, fileEntry, text, longText, list, stringList, RICH_HINT } from './_helpers.mjs';
+import { bilingual, fileEntry, text, longText, list, stringList, RICH_HINT, URL_PATTERN } from './_helpers.mjs';
 
 const urgent = fileEntry('urgent', 'When to see a doctor', 'content/pages/urgent.json', bilingual([
   text('eyebrow', 'Small label above the title', 'Short, in capital letters.'),
@@ -29,7 +29,7 @@ const budget = fileEntry('budget', 'Care on a budget', 'content/pages/budget.jso
     stringList('askItems', 'Questions to ask your doctor', 'Optional. One question per item.', { required: false, label_singular: 'Question' }),
     list('links', 'Links', [
       text('label', 'Link words', 'What the reader sees, for example "GoodRx (pharmacy coupons)".'),
-      text('href', 'Web address', 'The full link, starting with https://'),
+      text('href', 'Web address', 'The full link, starting with https://', { pattern: URL_PATTERN }),
     ], 'Optional. Helpful websites for this section.', { required: false, label_singular: 'Link', summary: '{{fields.label}}' }),
   ], 'Drag to reorder. Each section is one way to save money on care.', { label_singular: 'Section', summary: '{{fields.heading}}' }),
   longText('footnote', 'Note at the bottom', RICH_HINT),

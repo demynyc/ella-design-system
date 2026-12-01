@@ -34,7 +34,7 @@ export function CareOnBudget({ lang, setRoute }) {
                 {s.links ? (
                   <div className="ella-budget-links">
                     {s.links.map((l, i) => (
-                      <a key={i} href={l.href} target="_blank" rel="noopener noreferrer">
+                      <a key={i} href={ellaSafeUrl(l.href)} target="_blank" rel="noopener noreferrer">
                         {l.label} <IconArrow width="13" height="13" style={{ transform: 'rotate(-45deg)' }} />
                       </a>
                     ))}

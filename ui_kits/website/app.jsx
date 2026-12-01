@@ -7,7 +7,7 @@
 const ELLA_SITE = ellaContent('settings.site') || {};
 const ELLA_EMAIL = ELLA_SITE.email || 'info@ellabienestar.com';
 const ELLA_LINKS = {
-  calendar: ELLA_SITE.bookingLink || '',
+  calendar: ellaSafeUrl(ELLA_SITE.bookingLink),
   email: ELLA_EMAIL,
 };
 // Until a booking link exists, "Book" opens an email to Jessica.

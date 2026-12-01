@@ -35,7 +35,7 @@ const openAnswers = (hintText, { exclusive } = {}) => list('options', 'Answers',
   cardPicker(),
   ...(exclusive ? [toggle('exclusive', 'Clears the other answers', 'Turn on for an answer like "None of these": picking it unticks everything else.', { required: false, default: false })] : []),
   ...bilingual([text('label', 'Answer')]),
-], hintText, { label_singular: 'answer', summary: '{{fields.en.label}}' });
+], hintText, { label_singular: 'answer', summary: '{{fields.en.label}}', allow_duplicate: false });
 
 const LINK_OPTIONS = [{ label: 'An article (choose it below)', value: 'article' }, ...ROUTES];
 const ICON_OPTIONS = [

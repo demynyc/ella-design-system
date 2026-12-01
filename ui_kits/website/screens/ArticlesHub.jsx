@@ -8,7 +8,11 @@ export function ArticlesHub({ lang, setRoute, setArticleId, initialCategory }) {
   const c = ellaContent('pages.articles', lang);
   const filterKeys = (ellaContent('pages.articles') || {}).filters;
   const articles = getArticles(lang);
-  const CATEGORY_ORDER = (Array.isArray(filterKeys) ? filterKeys : ellaCategories(lang).map((x) => x.key))
+  // Buttons in the order set in the dashboard; any other category (e.g. one
+  // added later) follows, so its articles always get a button.
+  const allKeys = ellaCategories(lang).map((x) => x.key);
+  const listed = (Array.isArray(filterKeys) && filterKeys.length ? filterKeys : allKeys).filter((k) => allKeys.includes(k));
+  const CATEGORY_ORDER = [...listed, ...allKeys.filter((k) => !listed.includes(k))]
     .map((k) => ellaCategoryLabel(k, lang));
   const present = new Set(articles.map(a => a.category));
   const categories = ['All', ...CATEGORY_ORDER];

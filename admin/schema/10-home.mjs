@@ -3,7 +3,7 @@
 // The homepage is a list of sections. Jessica can drag them into a new order,
 // hide or delete them, and add new ones from the "Add section" menu.
 import { readFileSync } from 'node:fs';
-import { bilingual, fileEntry, text, longText, optionalText, image, toggle, select, list, stringList, ROUTES, RICH_HINT, PARAS_HINT } from './_helpers.mjs';
+import { bilingual, fileEntry, text, longText, optionalText, image, toggle, select, list, stringList, ROUTES, RICH_HINT, PARAS_HINT, URL_PATTERN } from './_helpers.mjs';
 
 const categories = JSON.parse(readFileSync(new URL('../../content/settings/categories.json', import.meta.url), 'utf8')).categories || [];
 
@@ -15,7 +15,7 @@ const TARGETS = [
   { label: 'Another website (type the address below)', value: 'link' },
 ];
 const target = (name, label, hint, extra = {}) => select(name, label, TARGETS, hint || 'Where people go when they click it.', extra);
-const link = (name) => optionalText(name, 'Other website address', 'Only used when "Another website" is picked above. Starts with https://');
+const link = (name) => optionalText(name, 'Other website address', 'Only used when "Another website" is picked above. Starts with https://', { pattern: URL_PATTERN });
 
 const PHOTOS = [
   { label: 'Hands holding a flower', value: 'assets/photos/hands-flower.jpg' },

@@ -172,7 +172,7 @@ export function ArticleView({ lang, setRoute, articleId, setArticleId }) {
                     <li key={i}>
                       <span className="ella-ref-src">{r.source}</span>
                       {r.href
-                        ? <a href={r.href} target="_blank" rel="noopener noreferrer">{r.title}<IconArrow width="13" height="13" style={{ transform: 'rotate(-45deg)' }} /></a>
+                        ? <a href={ellaSafeUrl(r.href)} target="_blank" rel="noopener noreferrer">{r.title}<IconArrow width="13" height="13" style={{ transform: 'rotate(-45deg)' }} /></a>
                         : <span>{r.title}</span>}
                       {r.note ? <span className="ella-ref-note">{r.note}</span> : null}
                     </li>

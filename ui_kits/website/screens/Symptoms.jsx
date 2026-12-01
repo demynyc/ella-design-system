@@ -103,7 +103,7 @@ export function Symptoms({ lang, setRoute, symptomId, openSymptom, openArticle }
                 {s.sources.map((r, i) => (
                   <li key={i}>
                     <span className="ella-ref-src">{r.source}</span>{' '}
-                    <a href={r.href} target="_blank" rel="noopener noreferrer">{r.title}</a>
+                    <a href={ellaSafeUrl(r.href)} target="_blank" rel="noopener noreferrer">{r.title}</a>
                   </li>
                 ))}
               </ol>

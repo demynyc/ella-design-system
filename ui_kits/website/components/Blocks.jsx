@@ -21,7 +21,7 @@
 const ELLA_DEFAULT_HERO_PHOTO = 'assets/photos/hands-flower.jpg';
 
 function ellaBlockWords(block, lang) {
-  return (block && (block[lang] || block.en)) || {};
+  return ellaWords(block, lang);
 }
 
 // An uploaded image wins over a picked site photo. Paths are relative to the
@@ -63,7 +63,7 @@ function ellaBlockGo(target, ctx, link) {
 
 function ellaBlockHref(target, ctx, link) {
   const { lang } = ctx;
-  if (target === 'link') return link || '#';
+  if (target === 'link') return ellaSafeUrl(link) || '#';
   if (target === 'book') return '#book';
   const route = !target ? 'home' : target.indexOf('category:') === 0 ? 'articles' : target;
   return window.ellaHref ? window.ellaHref(lang, route) : '#';

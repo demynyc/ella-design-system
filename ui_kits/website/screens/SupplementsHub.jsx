@@ -8,7 +8,7 @@ function buildSupplementItems(isEs) {
   const lang = isEs ? 'es' : 'en';
   const items = (ellaContent('pages.supplements') || {}).items || [];
   return items.map((x) => {
-    const w = x[lang] || x.en || {};
+    const w = ellaWords(x, lang);
     return {
       name: w.name,
       food: w.food,
@@ -37,7 +37,7 @@ export function SupplementsHub({ lang, setRoute }) {
   const items = buildSupplementItems(isEs);
 
   const GROUPS = ((ellaContent('pages.supplements') || {}).groups || []).map((g) => ({
-    key: g.key, tone: g.tone || 'rose', title: ((g[lang] || g.en) || {}).title,
+    key: g.key, tone: g.tone || 'rose', title: ellaWords(g, lang).title,
   }));
   const PRINCIPLES = (c.principles || []).map((t) => ({ t }));
   const FAQS = (c.faqs || []).map((f) => ({ q: f.question, a: f.answer }));
@@ -166,7 +166,7 @@ export function SupplementsHub({ lang, setRoute }) {
               <span className="ella-supp-fact-lbl">{L.evidence}</span>
               <p><Rich text={s.research} /></p>
               {s.source && (
-                <a className="ella-supp-source" href={s.source.href} target="_blank" rel="noopener noreferrer">
+                <a className="ella-supp-source" href={ellaSafeUrl(s.source.href)} target="_blank" rel="noopener noreferrer">
                   {s.source.label}
                   <IconArrow width="15" height="15" style={{ transform: 'rotate(-45deg)' }} />
                 </a>

@@ -1,5 +1,5 @@
 // Dashboard: Pages → Supplements  (content/pages/supplements.json, screens/SupplementsHub.jsx)
-import { bilingual, fileEntry, text, longText, select, list, stringList, group, RICH_HINT } from './_helpers.mjs';
+import { bilingual, fileEntry, text, longText, select, list, stringList, group, RICH_HINT, URL_PATTERN } from './_helpers.mjs';
 
 const TONE_OPTIONS = [{ label: 'Rose', value: 'rose' }, { label: 'Sage green', value: 'sage' }, { label: 'Plum', value: 'plum' }];
 
@@ -38,7 +38,7 @@ const supplements = fileEntry('supplements', 'Supplements', 'content/pages/suppl
     select('tone', 'Card color', TONE_OPTIONS),
     group('source', 'Source', [
       text('label', 'Source name', 'For example "NIH Office of Dietary Supplements".', { required: false }),
-      text('link', 'Source web address', 'Starts with https://. Leave both empty if there is no source to link.', { required: false }),
+      text('link', 'Source web address', 'Starts with https://. Leave both empty if there is no source to link.', { required: false, pattern: URL_PATTERN }),
     ], undefined, { required: false, collapsed: true }),
     ...bilingual([
       text('name', 'Name'),

@@ -41,7 +41,7 @@ export function AwarenessQuiz({ lang, setRoute, openArticle }) {
   const [step, setStep] = React.useState(0);
   const [answers, setAnswers] = React.useState({});
   const fill = (s, vars) => { s = s || ''; for (const k in vars) s = s.replace('{' + k + '}', vars[k]); return s; };
-  const pick = (x) => (x && (x[lang] || x.en)) || {};
+  const pick = (x) => ellaWords(x, lang);
 
   // ---- Question set. The engine matches on stable answer KEYS regardless of
   // language; an answer added in the dashboard gets a key from its position. ----
@@ -53,8 +53,9 @@ export function AwarenessQuiz({ lang, setRoute, openArticle }) {
       id, kind,
       text: words.text,
       help: words.help || undefined,
-      opts: (qc.options || []).map((o, i) => ({
-        key: o.key || (id + '-' + i),
+      opts: (qc.options || []).map((o, i, all) => ({
+        // A missing or repeated key (e.g. a duplicated answer) falls back to its position.
+        key: (o.key && all.findIndex((x) => x.key === o.key) === i) ? o.key : (id + '-' + i),
         label: pick(o).label,
         recap: pick(o).recap,
         card: o.card,

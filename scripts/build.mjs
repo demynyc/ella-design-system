@@ -175,7 +175,7 @@ function pageHtml({ lang, relBase, title, desc, canonicalPath, alternates, type 
   <script>
     window.ELLA_STATIC = true;
     window.ELLA_BASE = new URL(document.baseURI).pathname;
-    window.ELLA_PAGE_META = ${JSON.stringify(titleMap)};
+    window.ELLA_PAGE_META = ${JSON.stringify(titleMap).replace(/</g, '\\u003c')};
     // Links that only point at a spot on the page (#section) scroll there
     // instead of following the <base> to the home page.
     window.addEventListener('click', function (e) {

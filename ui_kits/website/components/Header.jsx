@@ -75,7 +75,7 @@ function blockText(b) {
 // A menu or footer link from the dashboard goes to a site page (`page`) or,
 // when `url` is set, to an outside address in a new tab.
 function ellaNavLinkProps(link, lang, onPage) {
-  if (link && link.url) return { href: link.url, target: '_blank', rel: 'noopener noreferrer' };
+  if (link && link.url && ellaSafeUrl(link.url)) return { href: ellaSafeUrl(link.url), target: '_blank', rel: 'noopener noreferrer' };
   return {
     href: window.ellaHref ? window.ellaHref(lang, link.page) : '#',
     onClick: (e) => { e.preventDefault(); onPage(link.page); },

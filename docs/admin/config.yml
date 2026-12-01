@@ -196,7 +196,11 @@
                       "label": "Other website address",
                       "widget": "string",
                       "hint": "Only used when \"Another website\" is picked above. Starts with https://",
-                      "required": false
+                      "required": false,
+                      "pattern": [
+                        "^(https?://|mailto:|tel:).+",
+                        "Start with https:// (copy the address from your browser bar)"
+                      ]
                     },
                     {
                       "name": "secondaryTarget",
@@ -283,7 +287,11 @@
                       "label": "Other website address",
                       "widget": "string",
                       "hint": "Only used when \"Another website\" is picked above. Starts with https://",
-                      "required": false
+                      "required": false,
+                      "pattern": [
+                        "^(https?://|mailto:|tel:).+",
+                        "Start with https:// (copy the address from your browser bar)"
+                      ]
                     },
                     {
                       "name": "steps",
@@ -375,7 +383,11 @@
                           "label": "Other website address",
                           "widget": "string",
                           "hint": "Only used when \"Another website\" is picked above. Starts with https://",
-                          "required": false
+                          "required": false,
+                          "pattern": [
+                            "^(https?://|mailto:|tel:).+",
+                            "Start with https:// (copy the address from your browser bar)"
+                          ]
                         },
                         {
                           "name": "en",
@@ -637,7 +649,11 @@
                           "label": "Other website address",
                           "widget": "string",
                           "hint": "Only used when \"Another website\" is picked above. Starts with https://",
-                          "required": false
+                          "required": false,
+                          "pattern": [
+                            "^(https?://|mailto:|tel:).+",
+                            "Start with https:// (copy the address from your browser bar)"
+                          ]
                         },
                         {
                           "name": "icon",
@@ -844,7 +860,11 @@
                       "label": "Other website address",
                       "widget": "string",
                       "hint": "Only used when \"Another website\" is picked above. Starts with https://",
-                      "required": false
+                      "required": false,
+                      "pattern": [
+                        "^(https?://|mailto:|tel:).+",
+                        "Start with https:// (copy the address from your browser bar)"
+                      ]
                     },
                     {
                       "name": "en",
@@ -1118,7 +1138,11 @@
                       "label": "Other website address",
                       "widget": "string",
                       "hint": "Only used when \"Another website\" is picked above. Starts with https://",
-                      "required": false
+                      "required": false,
+                      "pattern": [
+                        "^(https?://|mailto:|tel:).+",
+                        "Start with https:// (copy the address from your browser bar)"
+                      ]
                     },
                     {
                       "name": "en",
@@ -1434,7 +1458,11 @@
                       "label": "Other website address",
                       "widget": "string",
                       "hint": "Only used when \"Another website\" is picked above. Starts with https://",
-                      "required": false
+                      "required": false,
+                      "pattern": [
+                        "^(https?://|mailto:|tel:).+",
+                        "Start with https:// (copy the address from your browser bar)"
+                      ]
                     },
                     {
                       "name": "en",
@@ -1702,7 +1730,11 @@
                       "label": "Other website address",
                       "widget": "string",
                       "hint": "Only used when \"Another website\" is picked above. Starts with https://",
-                      "required": false
+                      "required": false,
+                      "pattern": [
+                        "^(https?://|mailto:|tel:).+",
+                        "Start with https:// (copy the address from your browser bar)"
+                      ]
                     },
                     {
                       "name": "en",
@@ -2065,7 +2097,11 @@
                       "label": "Other website address",
                       "widget": "string",
                       "hint": "Only used when \"Another website\" is picked above. Starts with https://",
-                      "required": false
+                      "required": false,
+                      "pattern": [
+                        "^(https?://|mailto:|tel:).+",
+                        "Start with https:// (copy the address from your browser bar)"
+                      ]
                     },
                     {
                       "name": "en",
@@ -3405,7 +3441,11 @@
                           "name": "href",
                           "label": "Web address",
                           "widget": "string",
-                          "hint": "The full link, starting with https://"
+                          "hint": "The full link, starting with https://",
+                          "pattern": [
+                            "^(https?://|mailto:|tel:).+",
+                            "Start with https:// (copy the address from your browser bar)"
+                          ]
                         }
                       ],
                       "hint": "Optional. Helpful websites for this section.",
@@ -3500,7 +3540,11 @@
                           "name": "href",
                           "label": "Web address",
                           "widget": "string",
-                          "hint": "The full link, starting with https://"
+                          "hint": "The full link, starting with https://",
+                          "pattern": [
+                            "^(https?://|mailto:|tel:).+",
+                            "Start with https:// (copy the address from your browser bar)"
+                          ]
                         }
                       ],
                       "hint": "Optional. Helpful websites for this section.",
@@ -3954,7 +3998,8 @@
                       ],
                       "hint": "Add, remove or drag answers. Keep an answer that clears the others, like \"None of these right now\". The safety note relies on the \"Irregular or heavy periods\" answer.",
                       "label_singular": "answer",
-                      "summary": "{{fields.en.label}}"
+                      "summary": "{{fields.en.label}}",
+                      "allow_duplicate": false
                     }
                   ],
                   "collapsed": true
@@ -4162,7 +4207,8 @@
                       ],
                       "hint": "Add, remove or drag answers.",
                       "label_singular": "answer",
-                      "summary": "{{fields.en.label}}"
+                      "summary": "{{fields.en.label}}",
+                      "allow_duplicate": false
                     }
                   ],
                   "collapsed": true
@@ -4858,7 +4904,11 @@
                       "label": "Source web address",
                       "widget": "string",
                       "hint": "Starts with https://. Leave both empty if there is no source to link.",
-                      "required": false
+                      "required": false,
+                      "pattern": [
+                        "^(https?://|mailto:|tel:).+",
+                        "Start with https:// (copy the address from your browser bar)"
+                      ]
                     }
                   ],
                   "required": false,
@@ -5691,6 +5741,10 @@
                   "name": "href",
                   "label": "Link",
                   "widget": "string",
+                  "pattern": [
+                    "^(https?://|mailto:|tel:).+",
+                    "Start with https:// (copy the address from your browser bar)"
+                  ],
                   "hint": "The full web address, starting with https://",
                   "required": false
                 }
@@ -5872,6 +5926,10 @@
                   "name": "href",
                   "label": "Link",
                   "widget": "string",
+                  "pattern": [
+                    "^(https?://|mailto:|tel:).+",
+                    "Start with https:// (copy the address from your browser bar)"
+                  ],
                   "hint": "The full web address, starting with https://",
                   "required": false
                 }
@@ -6166,7 +6224,11 @@
                   "name": "href",
                   "label": "Web address",
                   "widget": "string",
-                  "hint": "The full link, starting with https://"
+                  "hint": "The full link, starting with https://",
+                  "pattern": [
+                    "^(https?://|mailto:|tel:).+",
+                    "Start with https:// (copy the address from your browser bar)"
+                  ]
                 }
               ],
               "hint": "Trusted sites this page is based on. Shown at the bottom of the page. Leave empty to hide.",
@@ -6186,19 +6248,22 @@
               "name": "name",
               "label": "Symptom name",
               "widget": "string",
-              "hint": "For example \"Hot flashes & night sweats\". Shown on the card and as the page title."
+              "hint": "For example \"Hot flashes & night sweats\". Shown on the card and as the page title.",
+              "required": false
             },
             {
               "name": "short",
               "label": "One-line description",
               "widget": "string",
-              "hint": "Shown on the symptom card. About 5 to 10 words, like \"Sudden heat, sweating, and waking up drenched.\""
+              "hint": "Shown on the symptom card. About 5 to 10 words, like \"Sudden heat, sweating, and waking up drenched.\"",
+              "required": false
             },
             {
               "name": "why",
               "label": "Why it happens",
               "widget": "text",
-              "hint": "2 or 3 plain sentences. Put `*stars*` around words to make them italic, `**double stars**` for bold, and write `[link text](https://example.com)` for a link."
+              "hint": "2 or 3 plain sentences. Put `*stars*` around words to make them italic, `**double stars**` for bold, and write `[link text](https://example.com)` for a link.",
+              "required": false
             },
             {
               "name": "habits",
@@ -6273,7 +6338,11 @@
                   "name": "href",
                   "label": "Web address",
                   "widget": "string",
-                  "hint": "The full link, starting with https://"
+                  "hint": "The full link, starting with https://",
+                  "pattern": [
+                    "^(https?://|mailto:|tel:).+",
+                    "Start with https:// (copy the address from your browser bar)"
+                  ]
                 }
               ],
               "hint": "Trusted sites this page is based on. Shown at the bottom of the page. Leave empty to hide.",
@@ -6281,7 +6350,9 @@
               "label_singular": "Source",
               "summary": "{{fields.source}}: {{fields.title}}"
             }
-          ]
+          ],
+          "required": false,
+          "hint": "You can save the symptom before the Spanish version is ready. Empty Spanish fields show the English text."
         }
       ],
       "editor": {
@@ -7429,6 +7500,10 @@
               "name": "bookingLink",
               "label": "Booking link",
               "widget": "string",
+              "pattern": [
+                "^(https?://|mailto:|tel:).+",
+                "Start with https:// (copy the address from your browser bar)"
+              ],
               "hint": "Where \"Book a consultation\" goes, for example your Google Calendar booking page. Leave empty and the button will open an email to you instead.",
               "required": false
             }

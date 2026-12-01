@@ -18,7 +18,10 @@ export function bilingual(fields, { hintEs } = {}) {
 export const text = (name, label, hint, extra = {}) => ({ name, label, widget: 'string', ...(hint ? { hint } : {}), ...extra });
 export const longText = (name, label, hint, extra = {}) => ({ name, label, widget: 'text', ...(hint ? { hint } : {}), ...extra });
 export const optionalText = (name, label, hint, extra = {}) => text(name, label, hint, { required: false, ...extra });
-export const url = (name, label, hint, extra = {}) => ({ name, label, widget: 'string', ...(hint ? { hint } : {}), ...extra });
+// Web addresses must start with https:// (or mailto:/tel:): a bare "calendar.app.google/x"
+// would point inside this site, and other schemes are unsafe.
+export const URL_PATTERN = ['^(https?://|mailto:|tel:).+', 'Start with https:// (copy the address from your browser bar)'];
+export const url = (name, label, hint, extra = {}) => ({ name, label, widget: 'string', pattern: URL_PATTERN, ...(hint ? { hint } : {}), ...extra });
 export const image = (name, label, hint, extra = {}) => ({ name, label, widget: 'image', ...(hint ? { hint } : {}), ...extra });
 export const toggle = (name, label, hint, extra = {}) => ({ name, label, widget: 'boolean', ...(hint ? { hint } : {}), ...extra });
 export const number = (name, label, hint, extra = {}) => ({ name, label, widget: 'number', value_type: 'int', ...(hint ? { hint } : {}), ...extra });

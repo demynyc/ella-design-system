@@ -27,23 +27,57 @@ function ellaContent(path, lang) {
     if (typeof console !== 'undefined') console.warn('[ella] missing content: ' + path);
     return lang ? {} : undefined;
   }
-  if (lang) return v[lang] || v.en || {};
+  if (lang) return ellaWords(v, lang);
   return v;
+}
+
+// One language's half of a bilingual object, falling back to English field by
+// field: an empty Spanish field (the dashboard saves untouched fields as "")
+// shows the English text instead of a blank.
+function ellaMergeLang(en, other) {
+  if (other == null || other === '') return en;
+  if (Array.isArray(other)) return other.length ? other : (en != null ? en : other);
+  if (typeof other === 'object' && en && typeof en === 'object' && !Array.isArray(en)) {
+    const out = { ...en };
+    for (const k of Object.keys(other)) out[k] = ellaMergeLang(en[k], other[k]);
+    return out;
+  }
+  return other;
+}
+function ellaWords(obj, lang) {
+  if (!obj) return {};
+  const en = obj.en || {};
+  return lang === 'en' ? en : ellaMergeLang(en, obj[lang]) || {};
+}
+
+// Links typed in the dashboard: only web, email and phone links, in-page
+// anchors and site-relative paths are allowed. Anything else (javascript:,
+// a bare "calendar.app.google/x" that would resolve against the site) is
+// fixed up or dropped.
+function ellaSafeUrl(u) {
+  const s = String(u == null ? '' : u).trim();
+  if (!s) return '';
+  if (/^(https?:|mailto:|tel:)/i.test(s)) return s;
+  if (/^(#|\/|\.\.?\/)/.test(s)) return s;
+  if (/^[a-z][a-z0-9+.-]*:/i.test(s)) return '';            // other schemes: javascript:, data:, ...
+  if (/^[\w-]+(\.[\w-]+)+(\/|$)/.test(s)) return 'https://' + s; // looks like a domain
+  return s;
 }
 
 // Inline markup → React nodes. Unknown or unbalanced markers stay as text.
 function ellaRichInline(text, keyBase) {
   const out = [];
   const s = String(text == null ? '' : text);
-  const re = /\*\*([^*]+)\*\*|\*([^*]+)\*|\[([^\]]+)\]\(([^)\s]+)\)/g;
+  const re = /\*\*([^*]+)\*\*|\*([^*]+)\*|\[([^\]]+)\]\(((?:[^()\s]|\([^()\s]*\))+)\)/g;
   let last = 0, m, i = 0;
   while ((m = re.exec(s))) {
     if (m.index > last) out.push(s.slice(last, m.index));
     const key = (keyBase || 'r') + i++;
     if (m[1] != null) out.push(<strong key={key}>{m[1]}</strong>);
     else if (m[2] != null) out.push(<em key={key}>{m[2]}</em>);
+    else if (!ellaSafeUrl(m[4])) out.push(m[3]);
     else {
-      const href = m[4];
+      const href = ellaSafeUrl(m[4]);
       const external = /^https?:/i.test(href);
       out.push(<a key={key} href={href} {...(external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}>{m[3]}</a>);
     }
@@ -64,10 +98,12 @@ function Rich({ text, block, className }) {
 // Plain text with the markup stripped (for aria-labels, <title>, alt text).
 function ellaPlain(text) {
   return String(text == null ? '' : text)
-    .replace(/\*\*([^*]+)\*\*/g, '$1').replace(/\*([^*]+)\*/g, '$1').replace(/\[([^\]]+)\]\([^)\s]+\)/g, '$1');
+    .replace(/\*\*([^*]+)\*\*/g, '$1').replace(/\*([^*]+)\*/g, '$1').replace(/\[([^\]]+)\]\(((?:[^()\s]|\([^()\s]*\))+)\)/g, '$1');
 }
 
 window.ellaContent = ellaContent;
+window.ellaWords = ellaWords;
+window.ellaSafeUrl = ellaSafeUrl;
 window.ellaRichInline = ellaRichInline;
 window.ellaPlain = ellaPlain;
 window.Rich = Rich;
@@ -78,7 +114,7 @@ window.Rich = Rich;
 //   ellaCategoryLabel('menopause', 'es') → 'Menopausia'
 function ellaCategories(lang) {
   const list = (ellaContent('settings.categories') || {}).categories || [];
-  return list.map((c) => ({ key: c.key, label: c[lang] || c.en || c.key }));
+  return list.map((c) => ({ key: c.key, label: (lang !== 'en' && c[lang]) || c.en || c.key }));
 }
 function ellaCategoryLabel(key, lang) {
   const c = ellaCategories(lang).find((x) => x.key === key);

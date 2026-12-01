@@ -59,7 +59,9 @@ function ellaBuildArticles() {
     seen.add(f.id);
     for (const lang of ELLA_ARTICLE_LANGS) {
       const other = lang === 'en' ? 'es' : 'en';
-      const half = ellaHasArticleText(f[lang]) ? f[lang] : ellaHasArticleText(f[other]) ? f[other] : null;
+      // A half-translated article fills its empty fields from the other language.
+      const half = ellaHasArticleText(f[lang]) ? ellaWords({ en: f[other], [lang]: f[lang] }, lang)
+        : ellaHasArticleText(f[other]) ? f[other] : null;
       if (!half) continue;
       out[lang].push({
         id: f.id,

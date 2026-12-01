@@ -1,6 +1,6 @@
 // Dashboard: Symptoms (content/symptoms/<id>.json, screens/symptomData.jsx)
 // and Pages → Symptoms (content/pages/symptoms.json, screens/Symptoms.jsx).
-import { bilingual, fileEntry, text, longText, list, stringList, number, select, toggle, RICH_HINT } from './_helpers.mjs';
+import { bilingual, fileEntry, text, longText, list, stringList, number, select, toggle, RICH_HINT, URL_PATTERN } from './_helpers.mjs';
 
 const TONES = [
   { label: 'Rose', value: 'rose' },
@@ -19,7 +19,7 @@ const symptomText = [
   list('sources', 'Sources', [
     text('source', 'Organization', 'For example "National Institute on Aging (NIH)".'),
     text('title', 'Page title', 'The name of the page you are citing. This becomes the link.'),
-    text('href', 'Web address', 'The full link, starting with https://'),
+    text('href', 'Web address', 'The full link, starting with https://', { pattern: URL_PATTERN }),
   ], 'Trusted sites this page is based on. Shown at the bottom of the page. Leave empty to hide.', { required: false, label_singular: 'Source', summary: '{{fields.source}}: {{fields.title}}' }),
 ];
 
@@ -50,9 +50,15 @@ const symptoms = {
       hint: 'Shows a "Read: …" button at the bottom of the symptom page. Leave empty for none.',
     },
     toggle('showSupplements', 'Show "See supplements" button', 'Turn on if the Supplements page has something useful for this symptom.', { default: false, required: false }),
-    ...bilingual(symptomText),
+    ...spanishOptional(bilingual(symptomText)),
   ],
 };
+
+// The Spanish half can wait: until it is filled in, the Spanish site shows the English text.
+function spanishOptional([en, es]) {
+  const optional = (f) => ({ ...f, required: false });
+  return [en, { ...es, required: false, hint: 'You can save the symptom before the Spanish version is ready. Empty Spanish fields show the English text.', fields: es.fields.map(optional) }];
+}
 
 const page = fileEntry('symptoms', 'Symptoms', 'content/pages/symptoms.json', bilingual([
   text('eyebrow', 'Small label above the title', 'Short, in capital letters. This page lists the symptoms; the symptoms themselves are edited under Symptoms in the sidebar.'),
