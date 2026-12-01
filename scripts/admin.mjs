@@ -40,6 +40,8 @@ export async function adminConfig(siteConfig) {
       ...(settings.length ? [{ name: 'settings', label: 'Settings', label_singular: 'Setting', icon: 'settings', description: 'Colors, fonts, contact details and other site-wide settings.', files: settings }] : []),
     ],
   };
+  // No live-preview pane: this site's preview would be blank, which only confuses.
+  for (const c of config.collections) c.editor = { preview: false, ...(c.editor || {}) };
   checkUnique(config.collections.map((c) => c.name), 'collection');
   for (const c of config.collections) if (c.files) checkUnique(c.files.map((x) => x.name), `file in ${c.name}`);
   return config;

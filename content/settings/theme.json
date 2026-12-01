@@ -1,4 +1,5 @@
 {
+  "useOriginalColors": false,
   "primary": "#8a5d72",
   "dark": "#6a4f5f",
   "darkText": "#f6ece9",
@@ -14,6 +15,5 @@
   "accent2": "#7e5266",
   "border": "#e6ddd6",
   "headlineFont": "DM Serif Display",
-  "bodyFont": "Nunito",
-  "showOrnaments": true
+  "bodyFont": "Nunito"
 }

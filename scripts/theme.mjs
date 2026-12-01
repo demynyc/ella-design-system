@@ -51,6 +51,7 @@ export function darken(hex, amt) {
 
 export function checkTheme(theme) {
   const problems = [];
+  if (theme.useOriginalColors) return;
   for (const k of Object.keys(THEME_FIELDS)) {
     if (theme[k] != null && !HEX.test(theme[k])) problems.push(`theme.${k} must be a color like #8a5d72 (got ${JSON.stringify(theme[k])})`);
   }
@@ -64,7 +65,8 @@ export function themeCss(theme) {
   const root = [];
   const extra = [];
   for (const [k, f] of Object.entries(THEME_FIELDS)) {
-    const v = theme[k];
+    // "Go back to the original colors" switch: ignore every color override.
+    const v = theme.useOriginalColors ? null : theme[k];
     if (!v || v.toLowerCase() === f.default) continue;
     for (const name of f.vars) root.push(`${name}:${v}`);
     for (const name of f.dark || []) root.push(`${name}:${darken(v, 25)}`);

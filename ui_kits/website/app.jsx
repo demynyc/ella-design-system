@@ -18,7 +18,7 @@ window.ELLA_LINKS = ELLA_LINKS;
 // Colors, fonts and ornaments come from the dashboard (Settings → Colors & fonts).
 const ELLA_THEME = ellaContent('settings.theme') || {};
 const ELLA_TWEAK_DEFAULTS = {
-  "primary": ELLA_THEME.primary || "#8a5d72",
+  "primary": (!ELLA_THEME.useOriginalColors && ELLA_THEME.primary) || "#8a5d72",
   "displayFont": ELLA_THEME.headlineFont || "DM Serif Display",
   "bodyFont": ELLA_THEME.bodyFont || "Nunito",
   "heroVariant": "default",

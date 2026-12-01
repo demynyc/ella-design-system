@@ -5,6 +5,7 @@ import { FONTS } from '../../scripts/theme.mjs';
 const fontOptions = (set) => Object.keys(set).map((f) => ({ label: f, value: f }));
 
 const theme = fileEntry('theme', 'Colors & fonts', 'content/settings/theme.json', [
+  toggle('useOriginalColors', 'Use the original Ella colors', 'Turn this on to undo all color changes below at once (your choices are kept, just not used). Turn it off to use them again.', { required: false, default: false }),
   color('primary', 'Main brand color', 'Buttons, links and highlights. A slightly darker shade for hover is made automatically.'),
   color('dark', 'Dark band color', 'The top menu bar, the booking section and the footer.'),
   color('darkText', 'Text on dark bands', 'Should be light so it is easy to read on the dark band color.'),
@@ -21,7 +22,6 @@ const theme = fileEntry('theme', 'Colors & fonts', 'content/settings/theme.json'
   color('border', 'Borders and dividers'),
   select('headlineFont', 'Headline font', fontOptions(FONTS.display)),
   select('bodyFont', 'Body text font', fontOptions(FONTS.body)),
-  toggle('showOrnaments', 'Show botanical ornaments', 'The small leaf drawings on some sections.'),
 ], { description: 'The colors and fonts used across the whole site. Tip: change one thing at a time and check the site after it updates.' });
 
 const site = fileEntry('site', 'Contact & booking', 'content/settings/site.json', [

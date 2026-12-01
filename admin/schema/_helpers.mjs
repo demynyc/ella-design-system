@@ -31,7 +31,7 @@ export const group = (name, label, fields, hint, extra = {}) => ({ name, label, 
 export const hidden = (name, extra = {}) => ({ name, widget: 'hidden', ...extra });
 
 // Hint for any field that accepts the site's small text markup.
-export const RICH_HINT = 'Put *stars* around words to make them italic, **double stars** for bold, and [link text](https://example.com) for a link.';
+export const RICH_HINT = 'Put `*stars*` around words to make them italic, `**double stars**` for bold, and write `[link text](https://example.com)` for a link.';
 export const PARAS_HINT = RICH_HINT + ' Leave a blank line between paragraphs.';
 
 // The pages of the site, for "where does this button go?" menus.
@@ -49,7 +49,9 @@ export const ROUTES = [
   { label: 'Privacy', value: 'privacy' },
 ];
 
-// A JSON file shown under Pages or Settings.
+// A JSON file shown under Pages or Settings. Sveltia rejects `description`
+// on files, so `extra.description` is accepted for documentation and dropped.
 export function fileEntry(name, label, file, fields, extra = {}) {
-  return { name, label, file, format: 'json', fields, ...extra };
+  const { description, ...rest } = extra;
+  return { name, label, file, format: 'json', fields, ...rest };
 }

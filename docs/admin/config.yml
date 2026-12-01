@@ -15,11 +15,13 @@
   "publish_mode": "simple",
   "media_folder": "ui_kits/website/assets/uploads",
   "public_folder": "assets/uploads",
-  "logo_url": "../assets/favicon.svg",
   "slug": {
     "encoding": "ascii",
     "clean_accents": true,
     "sanitize_replacement": "-"
+  },
+  "logo": {
+    "src": "../assets/favicon.svg"
   },
   "site_url": "https://demynyc.github.io/ella-design-system/",
   "display_url": "https://demynyc.github.io/ella-design-system/",
@@ -53,7 +55,7 @@
                   "name": "title",
                   "label": "Page title",
                   "widget": "string",
-                  "hint": "Put *stars* around words to make them italic, **double stars** for bold, and [link text](https://example.com) for a link."
+                  "hint": "Put `*stars*` around words to make them italic, `**double stars**` for bold, and write `[link text](https://example.com)` for a link."
                 },
                 {
                   "name": "sections",
@@ -69,7 +71,7 @@
                       "name": "body",
                       "label": "Text",
                       "widget": "text",
-                      "hint": "Put *stars* around words to make them italic, **double stars** for bold, and [link text](https://example.com) for a link."
+                      "hint": "Put `*stars*` around words to make them italic, `**double stars**` for bold, and write `[link text](https://example.com)` for a link."
                     }
                   ],
                   "hint": "Drag to reorder. Each section is a heading with a short paragraph.",
@@ -106,7 +108,7 @@
                   "name": "title",
                   "label": "Page title",
                   "widget": "string",
-                  "hint": "Put *stars* around words to make them italic, **double stars** for bold, and [link text](https://example.com) for a link."
+                  "hint": "Put `*stars*` around words to make them italic, `**double stars**` for bold, and write `[link text](https://example.com)` for a link."
                 },
                 {
                   "name": "sections",
@@ -122,7 +124,7 @@
                       "name": "body",
                       "label": "Text",
                       "widget": "text",
-                      "hint": "Put *stars* around words to make them italic, **double stars** for bold, and [link text](https://example.com) for a link."
+                      "hint": "Put `*stars*` around words to make them italic, `**double stars**` for bold, and write `[link text](https://example.com)` for a link."
                     }
                   ],
                   "hint": "Drag to reorder. Each section is a heading with a short paragraph.",
@@ -143,10 +145,12 @@
                 }
               ]
             }
-          ],
-          "description": "The privacy note linked from the footer."
+          ]
         }
-      ]
+      ],
+      "editor": {
+        "preview": false
+      }
     },
     {
       "name": "settings",
@@ -161,6 +165,14 @@
           "file": "content/settings/theme.json",
           "format": "json",
           "fields": [
+            {
+              "name": "useOriginalColors",
+              "label": "Use the original Ella colors",
+              "widget": "boolean",
+              "hint": "Turn this on to undo all color changes below at once (your choices are kept, just not used). Turn it off to use them again.",
+              "required": false,
+              "default": false
+            },
             {
               "name": "primary",
               "label": "Main brand color",
@@ -306,15 +318,8 @@
                   "value": "Source Sans 3"
                 }
               ]
-            },
-            {
-              "name": "showOrnaments",
-              "label": "Show botanical ornaments",
-              "widget": "boolean",
-              "hint": "The small leaf drawings on some sections."
             }
-          ],
-          "description": "The colors and fonts used across the whole site. Tip: change one thing at a time and check the site after it updates."
+          ]
         },
         {
           "name": "site",
@@ -339,8 +344,7 @@
               "hint": "Where \"Book a consultation\" goes, for example your Google Calendar booking page. Leave empty and the button will open an email to you instead.",
               "required": false
             }
-          ],
-          "description": "Your email address and booking link, used everywhere on the site."
+          ]
         },
         {
           "name": "seo",
@@ -782,10 +786,12 @@
                 }
               ]
             }
-          ],
-          "description": "How each page appears in Google results and when someone shares a link. Articles and symptoms use their own title and summary."
+          ]
         }
-      ]
+      ],
+      "editor": {
+        "preview": false
+      }
     }
   ]
 }
