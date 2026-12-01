@@ -14,7 +14,7 @@ const urgent = fileEntry('urgent', 'When to see a doctor', 'content/pages/urgent
   text('crisisPhone', 'Crisis box: phone number the button calls', 'Numbers only, for example 988.', { pattern: ['^[0-9+ ()-]+$', 'Numbers only, for example 988'] }),
   text('soonHeading', 'Appointment-soon box: heading'),
   stringList('soonItems', 'Appointment-soon box: warning signs', 'One sign per item. Drag to reorder.', { label_singular: 'Warning sign' }),
-  text('footText', 'Bottom line: words before the link', 'For example "No insurance or doctor? " (keep the space at the end).'),
+  text('footText', 'Bottom line: words before the link', 'For example "No insurance or doctor?". The link follows it.'),
   text('footLink', 'Bottom line: link to Care on a budget'),
 ]));
 

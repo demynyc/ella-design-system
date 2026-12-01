@@ -37,7 +37,7 @@ export function WhenToSeeDoctor({ lang, setRoute }) {
           </div>
 
           <p className="ella-urgent-foot">
-            {c.footText}
+            {c.footText ? c.footText + ' ' : ''}
             <a href={(window.ellaHref ? window.ellaHref(lang, 'budget') : '#')} onClick={(e) => { e.preventDefault(); setRoute('budget'); window.scrollTo({ top: 0 }); }}>
               {c.footLink}
             </a>

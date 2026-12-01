@@ -83,7 +83,7 @@ export function Symptoms({ lang, setRoute, symptomId, openSymptom, openArticle }
             <div className="ella-sym-next">
               {related ? (
                 <button type="button" className="ella-btn ella-btn-primary" onClick={() => openArticle(related.id)}>
-                  {c.readPrefix}{related.title.replace(/\.$/, '')}
+                  {c.readPrefix ? c.readPrefix + ' ' : ''}{related.title.replace(/\.$/, '')}
                   <IconArrow width="17" height="17" />
                 </button>
               ) : null}
