@@ -1,7 +1,9 @@
 // Symptoms: hub (list) when no symptomId, detail page otherwise.
+// Words: content/pages/symptoms.json (dashboard: Pages → Symptoms) and
+// content/symptoms/<id>.json (dashboard: Symptoms).
 
 export function Symptoms({ lang, setRoute, symptomId, openSymptom, openArticle }) {
-  const isEs = lang === 'es';
+  const c = ellaContent('pages.symptoms', lang);
   const list = getSymptoms(lang);
   const s = symptomId ? list.find((x) => x.id === symptomId) : null;
   const articles = typeof getArticles === 'function' ? getArticles(lang) : [];
@@ -12,12 +14,10 @@ export function Symptoms({ lang, setRoute, symptomId, openSymptom, openArticle }
         <section className="ella-section-tight">
           <div className="ella-container">
             <div style={{ maxWidth: 720 }}>
-              <div className="ella-eyebrow">{isEs ? 'SÍNTOMAS' : 'SYMPTOMS'}</div>
-              <h1 className="ella-page-title">{isEs ? '¿Qué es lo que más te está afectando?' : 'What’s bothering you most?'}</h1>
+              <div className="ella-eyebrow">{c.eyebrow}</div>
+              <h1 className="ella-page-title"><Rich text={c.title} /></h1>
               <p className="ella-sym-lede">
-                {isEs
-                  ? 'Elige un síntoma. Te explico por qué pasa, qué ayuda y cuándo ir al médico.'
-                  : 'Pick a symptom. You’ll see why it happens, what helps, and when to see a doctor.'}
+                <Rich text={c.intro} />
               </p>
             </div>
             <div className="ella-sym-grid">
@@ -25,13 +25,13 @@ export function Symptoms({ lang, setRoute, symptomId, openSymptom, openArticle }
                 <button key={x.id} type="button" className="ella-sym-card" data-tone={x.tone} onClick={() => openSymptom(x.id)}>
                   <span className="ella-sym-card-name">{x.name}</span>
                   <span className="ella-sym-card-short">{x.short}</span>
-                  <span className="ella-sym-card-cta">{isEs ? 'Ver qué ayuda' : 'See what helps'} <IconArrow width="14" height="14" /></span>
+                  <span className="ella-sym-card-cta">{c.cardButton} <IconArrow width="14" height="14" /></span>
                 </button>
               ))}
             </div>
             <a href={(window.ellaHref ? window.ellaHref(lang, 'urgent') : '#')} className="ella-urgent-strip" onClick={(e) => { e.preventDefault(); setRoute('urgent'); window.scrollTo({ top: 0 }); }}>
               <IconHeart width="18" height="18" />
-              <span>{isEs ? 'Algunos síntomas no pueden esperar. Ve cuándo ir al médico de inmediato.' : 'Some symptoms can’t wait. See when to get care right away.'}</span>
+              <span>{c.urgentStrip}</span>
               <IconArrow width="15" height="15" />
             </a>
           </div>
@@ -44,7 +44,7 @@ export function Symptoms({ lang, setRoute, symptomId, openSymptom, openArticle }
   const block = (title, items) => items && items.length ? (
     <div className="ella-sym-block">
       <h3>{title}</h3>
-      <ul>{items.map((t, i) => <li key={i}>{t}</li>)}</ul>
+      <ul>{items.map((t, i) => <li key={i}><Rich text={t} /></li>)}</ul>
     </div>
   ) : null;
 
@@ -55,50 +55,50 @@ export function Symptoms({ lang, setRoute, symptomId, openSymptom, openArticle }
           <div className="ella-sym-detail">
             <a href={(window.ellaHref ? window.ellaHref(lang, 'symptoms') : '#')} className="ella-article-back" onClick={(e) => { e.preventDefault(); openSymptom(null); }}>
               <IconChevron width="16" height="16" style={{ transform: 'rotate(180deg)' }} />
-              {isEs ? 'Todos los síntomas' : 'All symptoms'}
+              {c.backLink}
             </a>
-            <div className="ella-eyebrow" style={{ marginTop: 14 }}>{isEs ? 'SÍNTOMA' : 'SYMPTOM'}</div>
+            <div className="ella-eyebrow" style={{ marginTop: 14 }}>{c.detailEyebrow}</div>
             <h1 className="ella-page-title">{s.name}</h1>
 
             <div className="ella-sym-why">
-              <h2>{isEs ? 'Por qué pasa' : 'Why it happens'}</h2>
-              <p>{s.why}</p>
+              <h2>{c.whyHeading}</h2>
+              <p><Rich text={s.why} /></p>
             </div>
 
-            <h2 className="ella-sym-sub">{isEs ? 'Qué ayuda' : 'What helps'}</h2>
+            <h2 className="ella-sym-sub">{c.helpsHeading}</h2>
             <div className="ella-sym-blocks">
-              {block(isEs ? 'En tu día a día' : 'Day to day', s.habits)}
-              {block(isEs ? 'Opciones naturales' : 'Natural options', s.natural)}
-              {block(isEs ? 'Tratamientos para hablar con tu médico' : 'Treatments to ask about', s.treatment)}
+              {block(c.habitsHeading, s.habits)}
+              {block(c.naturalHeading, s.natural)}
+              {block(c.treatmentHeading, s.treatment)}
             </div>
 
-            <div className="ella-sym-doctor">
-              <h2>{isEs ? 'Ve al médico si…' : 'See a doctor if…'}</h2>
-              <ul>{s.doctor.map((t, i) => <li key={i}>{t}</li>)}</ul>
+            {s.doctor.length ? <div className="ella-sym-doctor">
+              <h2>{c.doctorHeading}</h2>
+              <ul>{s.doctor.map((t, i) => <li key={i}><Rich text={t} /></li>)}</ul>
               <a href={(window.ellaHref ? window.ellaHref(lang, 'urgent') : '#')} onClick={(e) => { e.preventDefault(); setRoute('urgent'); window.scrollTo({ top: 0 }); }}>
-                {isEs ? 'Cuándo ir de inmediato →' : 'When to get care right away →'}
+                {c.urgentLink}
               </a>
-            </div>
+            </div> : null}
 
             <div className="ella-sym-next">
               {related ? (
                 <button type="button" className="ella-btn ella-btn-primary" onClick={() => openArticle(related.id)}>
-                  {isEs ? 'Leer: ' : 'Read: '}{related.title.replace(/\.$/, '')}
+                  {c.readPrefix}{related.title.replace(/\.$/, '')}
                   <IconArrow width="17" height="17" />
                 </button>
               ) : null}
               {s.supp ? (
                 <button type="button" className="ella-btn ella-btn-secondary" onClick={() => { setRoute('supplements'); window.scrollTo({ top: 0 }); }}>
-                  {isEs ? 'Ver suplementos' : 'See supplements'}
+                  {c.supplementsButton}
                 </button>
               ) : null}
               <button type="button" className="ella-btn ella-btn-text" onClick={() => { setRoute('glossary'); window.scrollTo({ top: 0 }); }}>
-                {isEs ? 'Glosario de términos →' : 'Spanish–English glossary →'}
+                {c.glossaryButton}
               </button>
             </div>
 
-            <section className="ella-refs">
-              <h2 className="ella-refs-hd">{isEs ? 'Fuentes' : 'Sources'}</h2>
+            {s.sources.length ? <section className="ella-refs">
+              <h2 className="ella-refs-hd">{c.sourcesHeading}</h2>
               <ol>
                 {s.sources.map((r, i) => (
                   <li key={i}>
@@ -107,13 +107,11 @@ export function Symptoms({ lang, setRoute, symptomId, openSymptom, openArticle }
                   </li>
                 ))}
               </ol>
-            </section>
+            </section> : null}
 
             <aside className="ella-disclaimer" style={{ marginTop: 24 }}>
               <p>
-                {isEs
-                  ? 'Esto es información general, no consejo médico. Para tu caso, habla con tu médico.'
-                  : 'This is general information, not medical advice. For your situation, talk to your doctor.'}
+                <Rich text={c.disclaimer} />
               </p>
             </aside>
           </div>

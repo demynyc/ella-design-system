@@ -1,0 +1,54 @@
+{
+  "en": {
+    "eyebrow": "WHEN TO SEE A DOCTOR",
+    "title": "These symptoms can’t wait.",
+    "intro": "Most menopause changes aren’t an emergency. These need attention.",
+    "emergencyHeading": "Call 911 or go to the ER",
+    "emergencyItems": [
+      "Chest pain or pressure, shortness of breath, or pain spreading to your arm, back, or jaw.",
+      "Sudden weakness on one side of your body, a drooping face, or trouble speaking.",
+      "A sudden, severe headache, the worst of your life.",
+      "Bleeding so heavy you soak a pad every hour for more than two hours, or you feel dizzy or faint."
+    ],
+    "crisisHeading": "If you’re thinking of hurting yourself",
+    "crisisText": "Call or text 988, any time of day. Help is available in Spanish. You are not alone.",
+    "crisisButton": "Call 988",
+    "crisisPhone": "988",
+    "soonHeading": "Make an appointment soon (days, not weeks)",
+    "soonItems": [
+      "Any bleeding after 12 months without a period. It’s usually not serious, but it always needs to be checked.",
+      "Pain, swelling, or warmth in one leg, especially if you take hormone therapy.",
+      "A new breast lump, or changes in the skin or nipple.",
+      "Heart palpitations with dizziness or fainting.",
+      "Feeling down or losing interest in things for more than two weeks."
+    ],
+    "footText": "No insurance or doctor? ",
+    "footLink": "Here’s how to find low-cost care →"
+  },
+  "es": {
+    "eyebrow": "CUÁNDO IR AL MÉDICO",
+    "title": "Estos síntomas no pueden esperar.",
+    "intro": "La mayoría de los cambios de la menopausia no son una emergencia. Estos sí necesitan atención.",
+    "emergencyHeading": "Llama al 911 o ve a urgencias",
+    "emergencyItems": [
+      "Dolor u opresión en el pecho, falta de aire, o dolor que se pasa al brazo, la espalda o la mandíbula.",
+      "Debilidad repentina en un lado del cuerpo, la cara caída, o no poder hablar bien.",
+      "Dolor de cabeza muy fuerte y repentino, el peor de tu vida.",
+      "Sangrado tan fuerte que empapas una toalla femenina cada hora por más de dos horas, o te sientes mareada o débil."
+    ],
+    "crisisHeading": "Si piensas en hacerte daño",
+    "crisisText": "Llama o manda mensaje al 988, a cualquier hora. Hay atención en español. No estás sola.",
+    "crisisButton": "Llamar al 988",
+    "crisisPhone": "988",
+    "soonHeading": "Haz una cita pronto (en días, no semanas)",
+    "soonItems": [
+      "Cualquier sangrado después de llevar 12 meses sin regla. Casi siempre no es grave, pero siempre hay que revisarlo.",
+      "Dolor, hinchazón o calor en una pierna, sobre todo si tomas terapia hormonal.",
+      "Una bolita nueva en el seno, o cambios en la piel o el pezón.",
+      "Palpitaciones con mareo o desmayo.",
+      "Tristeza o falta de ganas de todo por más de dos semanas."
+    ],
+    "footText": "¿No tienes seguro o médico? ",
+    "footLink": "Así puedes conseguir atención de bajo costo →"
+  }
+}

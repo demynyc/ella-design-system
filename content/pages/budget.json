@@ -1,0 +1,142 @@
+{
+  "en": {
+    "eyebrow": "CARE ON A BUDGET",
+    "title": "Getting care without overspending.",
+    "intro": "Not having insurance, or not having much money, shouldn’t keep you from care. Here’s where to start.",
+    "askLabel": "ASK YOUR DOCTOR",
+    "sections": [
+      {
+        "heading": "Community health centers",
+        "body": "They see everyone, with or without insurance, and charge based on what you earn (sliding scale). Many have Spanish-speaking staff.",
+        "askItems": [],
+        "links": [
+          {
+            "label": "Find a center near you (HRSA)",
+            "href": "https://findahealthcenter.hrsa.gov/"
+          }
+        ]
+      },
+      {
+        "heading": "Cheaper prescriptions",
+        "body": "Many menopause prescriptions come in a generic version that costs much less. Before you pay, compare prices: they can vary a lot between pharmacies.",
+        "askItems": [
+          "Is there a generic version?",
+          "Can you write it for 90 days? It’s often cheaper."
+        ],
+        "links": [
+          {
+            "label": "GoodRx (pharmacy coupons)",
+            "href": "https://www.goodrx.com/"
+          },
+          {
+            "label": "Mark Cuban Cost Plus Drug Company",
+            "href": "https://costplusdrugs.com/"
+          }
+        ]
+      },
+      {
+        "heading": "Low-cost insurance",
+        "body": "Depending on your income, you may qualify for Medicaid or a plan with government help.",
+        "askItems": [],
+        "links": [
+          {
+            "label": "HealthCare.gov",
+            "href": "https://www.healthcare.gov/"
+          },
+          {
+            "label": "Medicaid",
+            "href": "https://www.medicaid.gov/"
+          }
+        ]
+      },
+      {
+        "heading": "Online visits",
+        "body": "There are menopause telehealth services with flat self-pay prices, no insurance needed. Before booking, ask what the visit costs and what the prescriptions cost.",
+        "askItems": [],
+        "links": []
+      },
+      {
+        "heading": "Your right to an interpreter",
+        "body": "Most U.S. clinics and hospitals that receive federal funding must give you an interpreter for free. Ask for one when you book.",
+        "askItems": [],
+        "links": [
+          {
+            "label": "Learn more (HHS)",
+            "href": "https://www.hhs.gov/civil-rights/for-individuals/special-topics/limited-english-proficiency/index.html"
+          }
+        ]
+      }
+    ],
+    "footnote": "Ella earns nothing from recommending these. Prices and requirements change; confirm directly with each one."
+  },
+  "es": {
+    "eyebrow": "ATENCIÓN DE BAJO COSTO",
+    "title": "Atención médica sin gastar de más.",
+    "intro": "No tener seguro o tener poco dinero no debería impedirte recibir atención. Aquí tienes por dónde empezar.",
+    "askLabel": "PREGÚNTALE A TU MÉDICO",
+    "sections": [
+      {
+        "heading": "Centros de salud comunitarios",
+        "body": "Atienden a todos, tengas o no seguro, y cobran según lo que ganas (tarifa variable). Muchos tienen personal que habla español.",
+        "askItems": [],
+        "links": [
+          {
+            "label": "Busca un centro cerca de ti (HRSA)",
+            "href": "https://findahealthcenter.hrsa.gov/?language=es"
+          }
+        ]
+      },
+      {
+        "heading": "Medicamentos más baratos",
+        "body": "Muchas recetas de menopausia vienen en versión genérica, que cuesta mucho menos. Antes de pagar, compara precios: pueden cambiar mucho de una farmacia a otra.",
+        "askItems": [
+          "¿Hay una versión genérica?",
+          "¿Me puede dar una receta para 90 días? Muchas veces sale más barato."
+        ],
+        "links": [
+          {
+            "label": "GoodRx (cupones de farmacia)",
+            "href": "https://www.goodrx.com/"
+          },
+          {
+            "label": "Mark Cuban Cost Plus Drug Company",
+            "href": "https://costplusdrugs.com/"
+          }
+        ]
+      },
+      {
+        "heading": "Seguro médico de bajo costo",
+        "body": "Según tus ingresos, puedes calificar para Medicaid o para un plan con ayuda del gobierno.",
+        "askItems": [],
+        "links": [
+          {
+            "label": "CuidadoDeSalud.gov",
+            "href": "https://www.cuidadodesalud.gov/es/"
+          },
+          {
+            "label": "Medicaid",
+            "href": "https://www.medicaid.gov/"
+          }
+        ]
+      },
+      {
+        "heading": "Consultas por internet",
+        "body": "Hay servicios de telemedicina para la menopausia con precio fijo, sin seguro. Antes de agendar, pregunta cuánto cuesta la consulta y cuánto cuestan las recetas.",
+        "askItems": [],
+        "links": []
+      },
+      {
+        "heading": "Tu derecho a un intérprete",
+        "body": "La mayoría de las clínicas y hospitales de EE. UU. que reciben fondos federales tienen que darte un intérprete gratis. Pídelo al hacer tu cita.",
+        "askItems": [],
+        "links": [
+          {
+            "label": "Más información (HHS)",
+            "href": "https://www.hhs.gov/civil-rights/for-individuals/special-topics/limited-english-proficiency/index.html"
+          }
+        ]
+      }
+    ],
+    "footnote": "Ella no gana nada por recomendar estos sitios. Los precios y requisitos cambian; confirma directamente con cada uno."
+  }
+}
