@@ -1,0 +1,372 @@
+{
+  "en": {
+    "eyebrow": "GLOSSARY",
+    "title": "The words you’ll hear at the doctor.",
+    "lede": "If your doctor speaks English, here is each term in both languages, with a plain explanation.",
+    "searchPlaceholder": "Search a word in Spanish or English…",
+    "searchLabel": "Search the glossary",
+    "noResults": "That word isn’t in the glossary yet.",
+    "phrasesTitle": "Useful phrases for your visit"
+  },
+  "es": {
+    "eyebrow": "GLOSARIO",
+    "title": "Las palabras que vas a escuchar en la cita.",
+    "lede": "Si tu médico habla inglés, aquí tienes cada término en los dos idiomas, con una explicación sencilla.",
+    "searchPlaceholder": "Busca una palabra en español o en inglés…",
+    "searchLabel": "Buscar en el glosario",
+    "noResults": "No encontré esa palabra todavía.",
+    "phrasesTitle": "Frases útiles para la cita"
+  },
+  "groups": [
+    {
+      "en": "Stages",
+      "es": "Etapas",
+      "terms": [
+        {
+          "es": "Menopausia",
+          "en": "Menopause",
+          "meaningEs": "Cuando llevas 12 meses seguidos sin regla.",
+          "meaningEn": "When you have gone 12 months in a row without a period."
+        },
+        {
+          "es": "Perimenopausia",
+          "en": "Perimenopause",
+          "meaningEs": "Los años antes de la menopausia, cuando las hormonas suben y bajan.",
+          "meaningEn": "The years before menopause, when hormones rise and fall."
+        },
+        {
+          "es": "Posmenopausia",
+          "en": "Postmenopause",
+          "meaningEs": "Todo lo que viene después de la menopausia.",
+          "meaningEn": "Everything after menopause."
+        },
+        {
+          "es": "Menopausia quirúrgica",
+          "en": "Surgical menopause",
+          "meaningEs": "Menopausia causada por una cirugía en la que se quitan los ovarios.",
+          "meaningEn": "Menopause caused by surgery that removes the ovaries."
+        },
+        {
+          "es": "Menopausia prematura",
+          "en": "Early menopause",
+          "meaningEs": "Menopausia antes de los 45 años.",
+          "meaningEn": "Menopause before age 45."
+        }
+      ]
+    },
+    {
+      "en": "Symptoms",
+      "es": "Síntomas",
+      "terms": [
+        {
+          "es": "Bochornos",
+          "en": "Hot flashes",
+          "meaningEs": "Calor repentino en la cara, el cuello o el pecho, a veces con sudor.",
+          "meaningEn": "Sudden heat in the face, neck, or chest, sometimes with sweating."
+        },
+        {
+          "es": "Sudores nocturnos",
+          "en": "Night sweats",
+          "meaningEs": "Bochornos mientras duermes que te despiertan sudando.",
+          "meaningEn": "Hot flashes during sleep that wake you up sweaty."
+        },
+        {
+          "es": "Mente nublada",
+          "en": "Brain fog",
+          "meaningEs": "Olvidos y dificultad para concentrarte.",
+          "meaningEn": "Forgetfulness and trouble concentrating."
+        },
+        {
+          "es": "Insomnio",
+          "en": "Insomnia",
+          "meaningEs": "Dificultad para dormirte o para seguir dormida.",
+          "meaningEn": "Trouble falling asleep or staying asleep."
+        },
+        {
+          "es": "Palpitaciones",
+          "en": "Heart palpitations",
+          "meaningEs": "Sentir el corazón acelerado o latiendo fuerte.",
+          "meaningEn": "Feeling your heart race or pound."
+        },
+        {
+          "es": "Resequedad vaginal",
+          "en": "Vaginal dryness",
+          "meaningEs": "Menos humedad vaginal, que puede causar molestia o dolor.",
+          "meaningEn": "Less vaginal moisture, which can cause discomfort or pain."
+        },
+        {
+          "es": "Dolor en las relaciones",
+          "en": "Painful sex",
+          "meaningEs": "Dolor durante las relaciones sexuales. El término médico es dispareunia.",
+          "meaningEn": "Pain during sex. The medical term is dyspareunia."
+        },
+        {
+          "es": "Deseo sexual bajo",
+          "en": "Low libido",
+          "meaningEs": "Menos ganas de tener relaciones.",
+          "meaningEn": "Less interest in sex."
+        },
+        {
+          "es": "Regla irregular",
+          "en": "Irregular periods",
+          "meaningEs": "Reglas que llegan antes, después, más o menos abundantes.",
+          "meaningEn": "Periods that come earlier, later, heavier, or lighter."
+        },
+        {
+          "es": "Sangrado después de la menopausia",
+          "en": "Postmenopausal bleeding",
+          "meaningEs": "Cualquier sangrado después de 12 meses sin regla. Siempre díselo a tu médico.",
+          "meaningEn": "Any bleeding after 12 months without a period. Always tell your doctor."
+        },
+        {
+          "es": "Dolor de articulaciones",
+          "en": "Joint pain",
+          "meaningEs": "Dolor o rigidez en rodillas, manos, hombros u otras articulaciones.",
+          "meaningEn": "Pain or stiffness in knees, hands, shoulders, or other joints."
+        }
+      ]
+    },
+    {
+      "en": "Hormones & body",
+      "es": "Hormonas y cuerpo",
+      "terms": [
+        {
+          "es": "Estrógeno",
+          "en": "Estrogen",
+          "meaningEs": "La hormona principal que baja en la menopausia.",
+          "meaningEn": "The main hormone that drops in menopause."
+        },
+        {
+          "es": "Progesterona",
+          "en": "Progesterone",
+          "meaningEs": "Hormona que protege el útero cuando tomas estrógeno.",
+          "meaningEn": "A hormone that protects the uterus when you take estrogen."
+        },
+        {
+          "es": "Testosterona",
+          "en": "Testosterone",
+          "meaningEs": "Hormona que también tienen las mujeres; influye en el deseo y la energía.",
+          "meaningEn": "A hormone women have too; it affects desire and energy."
+        },
+        {
+          "es": "FSH (hormona foliculoestimulante)",
+          "en": "FSH (follicle-stimulating hormone)",
+          "meaningEs": "Hormona que a veces se mide, aunque en la perimenopausia cambia mucho de un día a otro.",
+          "meaningEn": "A hormone sometimes tested, though in perimenopause it changes a lot from day to day."
+        },
+        {
+          "es": "Ovarios",
+          "en": "Ovaries",
+          "meaningEs": "Los órganos que producen estrógeno y progesterona.",
+          "meaningEn": "The organs that make estrogen and progesterone."
+        },
+        {
+          "es": "Útero (matriz)",
+          "en": "Uterus (womb)",
+          "meaningEs": "El órgano donde se forma la regla.",
+          "meaningEn": "The organ where your period comes from."
+        },
+        {
+          "es": "Tiroides",
+          "en": "Thyroid",
+          "meaningEs": "Glándula del cuello. Sus problemas pueden parecerse a la menopausia.",
+          "meaningEn": "A gland in the neck. Its problems can look like menopause."
+        },
+        {
+          "es": "Inflamación",
+          "en": "Inflammation",
+          "meaningEs": "La reacción de defensa del cuerpo. Sube cuando baja el estrógeno.",
+          "meaningEn": "The body’s defense reaction. It rises when estrogen drops."
+        }
+      ]
+    },
+    {
+      "en": "Treatments",
+      "es": "Tratamientos",
+      "terms": [
+        {
+          "es": "Terapia de reemplazo hormonal (TRH)",
+          "en": "Hormone replacement therapy (HRT)",
+          "meaningEs": "Tratamiento que repone el estrógeno, y a veces la progesterona.",
+          "meaningEn": "Treatment that replaces estrogen, and sometimes progesterone."
+        },
+        {
+          "es": "Terapia hormonal",
+          "en": "Hormone therapy (HT / MHT)",
+          "meaningEs": "Otra forma de decir TRH. Los médicos usan los dos nombres.",
+          "meaningEn": "Another name for HRT. Doctors use both."
+        },
+        {
+          "es": "Estrógeno vaginal",
+          "en": "Vaginal estrogen",
+          "meaningEs": "Crema, anillo o tableta que actúa solo en la zona vaginal.",
+          "meaningEn": "A cream, ring, or tablet that works only in the vaginal area."
+        },
+        {
+          "es": "Parche",
+          "en": "Patch",
+          "meaningEs": "Estrógeno que se pega en la piel.",
+          "meaningEn": "Estrogen that sticks to the skin."
+        },
+        {
+          "es": "DIU hormonal",
+          "en": "Hormonal IUD",
+          "meaningEs": "Dispositivo en el útero que libera progesterona.",
+          "meaningEn": "A device in the uterus that releases progesterone."
+        },
+        {
+          "es": "Fitoestrógenos",
+          "en": "Phytoestrogens",
+          "meaningEs": "Sustancias de plantas, como la soya y la linaza, parecidas al estrógeno.",
+          "meaningEn": "Plant substances, like soy and flax, similar to estrogen."
+        },
+        {
+          "es": "Anticoagulante",
+          "en": "Blood thinner",
+          "meaningEs": "Medicamento que hace la sangre más líquida, como la warfarina.",
+          "meaningEn": "A medication that thins the blood, like warfarin."
+        },
+        {
+          "es": "Efectos secundarios",
+          "en": "Side effects",
+          "meaningEs": "Reacciones no deseadas de un medicamento.",
+          "meaningEn": "Unwanted reactions to a medication."
+        },
+        {
+          "es": "Receta",
+          "en": "Prescription",
+          "meaningEs": "La orden del médico para un medicamento.",
+          "meaningEn": "A doctor’s order for a medication."
+        }
+      ]
+    },
+    {
+      "en": "Tests & results",
+      "es": "Estudios y resultados",
+      "terms": [
+        {
+          "es": "Análisis de sangre",
+          "en": "Blood test",
+          "meaningEs": "Muestra de sangre para medir hormonas, vitaminas u otros valores.",
+          "meaningEn": "A blood sample to check hormones, vitamins, or other levels."
+        },
+        {
+          "es": "Densitometría ósea",
+          "en": "Bone density scan (DEXA)",
+          "meaningEs": "Estudio que mide qué tan fuertes están tus huesos.",
+          "meaningEn": "A scan that measures how strong your bones are."
+        },
+        {
+          "es": "Osteoporosis",
+          "en": "Osteoporosis",
+          "meaningEs": "Huesos débiles que se rompen con más facilidad.",
+          "meaningEn": "Weak bones that break more easily."
+        },
+        {
+          "es": "Mamografía",
+          "en": "Mammogram",
+          "meaningEs": "Radiografía de los senos para detectar cáncer.",
+          "meaningEn": "An X-ray of the breasts to check for cancer."
+        },
+        {
+          "es": "Papanicolaou",
+          "en": "Pap smear",
+          "meaningEs": "Prueba del cuello del útero para detectar cambios o cáncer.",
+          "meaningEn": "A test of the cervix to find changes or cancer."
+        },
+        {
+          "es": "Presión arterial",
+          "en": "Blood pressure",
+          "meaningEs": "La fuerza de la sangre en las arterias.",
+          "meaningEn": "The force of blood in your arteries."
+        },
+        {
+          "es": "Colesterol",
+          "en": "Cholesterol",
+          "meaningEs": "Grasa en la sangre. Alto, aumenta el riesgo del corazón.",
+          "meaningEn": "Fat in the blood. High levels raise heart risk."
+        },
+        {
+          "es": "Triglicéridos",
+          "en": "Triglycerides",
+          "meaningEs": "Otro tipo de grasa en la sangre.",
+          "meaningEn": "Another type of fat in the blood."
+        }
+      ]
+    },
+    {
+      "en": "At the appointment",
+      "es": "En la cita",
+      "terms": [
+        {
+          "es": "Ginecólogo",
+          "en": "OB-GYN",
+          "meaningEs": "Médico especialista en la salud de la mujer.",
+          "meaningEn": "A doctor who specializes in women’s health."
+        },
+        {
+          "es": "Médico de cabecera",
+          "en": "Primary care doctor",
+          "meaningEs": "Tu médico general.",
+          "meaningEn": "Your general doctor."
+        },
+        {
+          "es": "Especialista certificado en menopausia",
+          "en": "Certified menopause practitioner (MSCP)",
+          "meaningEs": "Profesional con formación especial en menopausia.",
+          "meaningEn": "A clinician with special training in menopause."
+        },
+        {
+          "es": "Referencia (pase)",
+          "en": "Referral",
+          "meaningEs": "Cuando tu médico te manda con un especialista.",
+          "meaningEn": "When your doctor sends you to a specialist."
+        },
+        {
+          "es": "Intérprete",
+          "en": "Interpreter",
+          "meaningEs": "Persona que traduce en la cita. En muchas clínicas de EE. UU. lo puedes pedir sin costo.",
+          "meaningEn": "A person who translates at your visit. Many U.S. clinics provide one free if you ask."
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "es": "Creo que estoy en la perimenopausia.",
+      "en": "I think I’m in perimenopause."
+    },
+    {
+      "es": "Mi regla ha cambiado.",
+      "en": "My periods have changed."
+    },
+    {
+      "es": "Tengo bochornos y sudores nocturnos.",
+      "en": "I’m having hot flashes and night sweats."
+    },
+    {
+      "es": "No estoy durmiendo bien.",
+      "en": "I’m not sleeping well."
+    },
+    {
+      "es": "Me gustaría hablar de la terapia hormonal.",
+      "en": "I’d like to talk about hormone therapy."
+    },
+    {
+      "es": "¿Me puede mandar con un especialista en menopausia?",
+      "en": "Can you refer me to a menopause specialist?"
+    },
+    {
+      "es": "¿Qué riesgos tiene esto para mí?",
+      "en": "What are the risks for me?"
+    },
+    {
+      "es": "¿Me lo puede explicar más despacio?",
+      "en": "Could you explain that more slowly?"
+    },
+    {
+      "es": "Necesito un intérprete, por favor.",
+      "en": "I need an interpreter, please."
+    }
+  ]
+}

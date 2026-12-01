@@ -1,0 +1,358 @@
+{
+  "brandName": "Ella",
+  "byline": "Jessica Zavala",
+  "en": {
+    "menu": [
+      {
+        "label": "Home",
+        "page": "home",
+        "url": ""
+      },
+      {
+        "label": "Symptoms",
+        "page": "symptoms",
+        "url": ""
+      },
+      {
+        "label": "Articles",
+        "page": "articles",
+        "url": ""
+      },
+      {
+        "label": "Supplements",
+        "page": "supplements",
+        "url": ""
+      },
+      {
+        "label": "Resources",
+        "page": "resources",
+        "url": ""
+      }
+    ],
+    "bookButton": "Book a call",
+    "menuButton": "Menu",
+    "search": {
+      "buttonLabel": "Search",
+      "placeholder": "Search symptoms, articles, supplements…",
+      "startHint": "Start typing to search.",
+      "suggestions": [
+        "Hot flashes",
+        "Sleep",
+        "Vitamin D",
+        "Magnesium",
+        "Brain fog",
+        "Protein"
+      ],
+      "tabs": {
+        "all": "All",
+        "articles": "Articles",
+        "symptoms": "Symptoms",
+        "supplements": "Supplements",
+        "glossary": "Glossary"
+      },
+      "groups": {
+        "articles": "ARTICLES",
+        "symptoms": "SYMPTOMS",
+        "supplements": "SUPPLEMENTS",
+        "glossary": "GLOSSARY",
+        "pages": "PAGES"
+      },
+      "noResults": "Nothing yet for “{query}.”",
+      "relatedIntro": "Also showing related topics:",
+      "relatedLabel": "Related · mentions “{word}”",
+      "mentions": "{count} mentions",
+      "openHint": "open",
+      "closeHint": "close",
+      "pages": [
+        {
+          "label": "Supplements",
+          "page": "supplements",
+          "blurb": "The ones I researched for myself, and the form to look for on the label."
+        },
+        {
+          "label": "Resources",
+          "page": "resources",
+          "blurb": "Sources worth trusting when you want to read further."
+        },
+        {
+          "label": "Articles",
+          "page": "articles",
+          "blurb": "The full library."
+        },
+        {
+          "label": "Nutrition",
+          "page": "nutrition",
+          "blurb": "Food and movement at this stage."
+        },
+        {
+          "label": "Glossary",
+          "page": "glossary",
+          "blurb": "Medical terms in Spanish and English."
+        },
+        {
+          "label": "When to see a doctor",
+          "page": "urgent",
+          "blurb": "Symptoms that can’t wait."
+        },
+        {
+          "label": "Care on a budget",
+          "page": "budget",
+          "blurb": "Health centers, cheaper prescriptions, and insurance."
+        },
+        {
+          "label": "Privacy",
+          "page": "privacy",
+          "blurb": "What we keep, and what we don’t."
+        }
+      ]
+    },
+    "footer": {
+      "ctaTitle": "Book a consultation",
+      "ctaText": "30 minutes, in English or Spanish.",
+      "ctaButton": "Book a consultation",
+      "tagline": "Clear menopause information, in English and Spanish.",
+      "columns": [
+        {
+          "title": "Explore",
+          "links": [
+            {
+              "label": "Home",
+              "page": "home",
+              "url": ""
+            },
+            {
+              "label": "Symptoms",
+              "page": "symptoms",
+              "url": ""
+            },
+            {
+              "label": "Articles",
+              "page": "articles",
+              "url": ""
+            },
+            {
+              "label": "Supplements",
+              "page": "supplements",
+              "url": ""
+            },
+            {
+              "label": "Resources",
+              "page": "resources",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "title": "Help",
+          "links": [
+            {
+              "label": "Personal check-in",
+              "page": "quiz",
+              "url": ""
+            },
+            {
+              "label": "Glossary",
+              "page": "glossary",
+              "url": ""
+            },
+            {
+              "label": "Care on a budget",
+              "page": "budget",
+              "url": ""
+            },
+            {
+              "label": "When to see a doctor",
+              "page": "urgent",
+              "url": ""
+            }
+          ]
+        }
+      ],
+      "contactTitle": "Reach us",
+      "contactBookLink": "Book a consultation",
+      "legal": [
+        "This website shares general information about menopause. It does not replace consultation, diagnosis, or treatment by a healthcare professional.",
+        "If you have a medical emergency, call 911 or go to the nearest emergency room."
+      ],
+      "copyright": "Ella Bienestar. All rights reserved.",
+      "privacyLink": "Privacy policy"
+    }
+  },
+  "es": {
+    "menu": [
+      {
+        "label": "Inicio",
+        "page": "home",
+        "url": ""
+      },
+      {
+        "label": "Síntomas",
+        "page": "symptoms",
+        "url": ""
+      },
+      {
+        "label": "Artículos",
+        "page": "articles",
+        "url": ""
+      },
+      {
+        "label": "Suplementos",
+        "page": "supplements",
+        "url": ""
+      },
+      {
+        "label": "Recursos",
+        "page": "resources",
+        "url": ""
+      }
+    ],
+    "bookButton": "Haz una cita",
+    "menuButton": "Menú",
+    "search": {
+      "buttonLabel": "Buscar",
+      "placeholder": "Busca síntomas, artículos, suplementos…",
+      "startHint": "Empieza a escribir para buscar.",
+      "suggestions": [
+        "Sofocos",
+        "Insomnio",
+        "Vitamina D",
+        "Magnesio",
+        "Niebla mental",
+        "Proteína"
+      ],
+      "tabs": {
+        "all": "Todo",
+        "articles": "Artículos",
+        "symptoms": "Síntomas",
+        "supplements": "Suplementos",
+        "glossary": "Glosario"
+      },
+      "groups": {
+        "articles": "ARTÍCULOS",
+        "symptoms": "SÍNTOMAS",
+        "supplements": "SUPLEMENTOS",
+        "glossary": "GLOSARIO",
+        "pages": "PÁGINAS"
+      },
+      "noResults": "Todavía no hay nada sobre «{query}».",
+      "relatedIntro": "También buscamos temas relacionados:",
+      "relatedLabel": "Relacionado · habla de «{word}»",
+      "mentions": "aparece {count} veces",
+      "openHint": "abrir",
+      "closeHint": "cerrar",
+      "pages": [
+        {
+          "label": "Suplementos",
+          "page": "supplements",
+          "blurb": "Los que investigué para mí, y qué buscar en la etiqueta."
+        },
+        {
+          "label": "Recursos",
+          "page": "resources",
+          "blurb": "Fuentes confiables para leer más."
+        },
+        {
+          "label": "Artículos",
+          "page": "articles",
+          "blurb": "Todos los artículos."
+        },
+        {
+          "label": "Nutrición",
+          "page": "nutrition",
+          "blurb": "Alimentación y movimiento en esta etapa."
+        },
+        {
+          "label": "Glosario",
+          "page": "glossary",
+          "blurb": "Términos médicos en español y en inglés."
+        },
+        {
+          "label": "Cuándo ir al médico",
+          "page": "urgent",
+          "blurb": "Síntomas que no pueden esperar."
+        },
+        {
+          "label": "Atención de bajo costo",
+          "page": "budget",
+          "blurb": "Centros de salud, medicinas más baratas y seguro."
+        },
+        {
+          "label": "Privacidad",
+          "page": "privacy",
+          "blurb": "Qué datos guardamos y cuáles no."
+        }
+      ]
+    },
+    "footer": {
+      "ctaTitle": "Haz una cita",
+      "ctaText": "30 minutos, en español o en inglés.",
+      "ctaButton": "Hacer una cita",
+      "tagline": "Información clara sobre la menopausia, en español y en inglés.",
+      "columns": [
+        {
+          "title": "Explora",
+          "links": [
+            {
+              "label": "Inicio",
+              "page": "home",
+              "url": ""
+            },
+            {
+              "label": "Síntomas",
+              "page": "symptoms",
+              "url": ""
+            },
+            {
+              "label": "Artículos",
+              "page": "articles",
+              "url": ""
+            },
+            {
+              "label": "Suplementos",
+              "page": "supplements",
+              "url": ""
+            },
+            {
+              "label": "Recursos",
+              "page": "resources",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "title": "Ayuda",
+          "links": [
+            {
+              "label": "Cuestionario personal",
+              "page": "quiz",
+              "url": ""
+            },
+            {
+              "label": "Glosario",
+              "page": "glossary",
+              "url": ""
+            },
+            {
+              "label": "Atención de bajo costo",
+              "page": "budget",
+              "url": ""
+            },
+            {
+              "label": "Cuándo ir al médico",
+              "page": "urgent",
+              "url": ""
+            }
+          ]
+        }
+      ],
+      "contactTitle": "Contáctanos",
+      "contactBookLink": "Hacer una cita",
+      "legal": [
+        "Este sitio comparte información general sobre la menopausia. No sustituye la consulta, el diagnóstico ni el tratamiento de un profesional de la salud.",
+        "Si tienes una emergencia médica, llama al 911 o ve a la sala de emergencias más cercana."
+      ],
+      "copyright": "Ella Bienestar. Todos los derechos reservados.",
+      "privacyLink": "Privacidad"
+    }
+  }
+}
